@@ -1,0 +1,9 @@
+﻿season,week,season_type,team,opponent,player_id,player_name,player_display_name,position,position_group,fg_made,fg_att,fg_missed,fg_blocked,fg_long,pat_made,pat_att,pat_missed,pat_blocked,gwfg_made,gwfg_att,gwfg_missed,gwfg_blocked,punt_ret,punt_ret_yds,ko_ret,ko_ret_yds,st_td,punts,punt_yds,punts_inside_20,punts_blocked
+2024,22,POST,KC,PHI,00-0033303,H.Butker,Harrison Butker,K,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2024,22,POST,KC,PHI,00-0037284,M.Araiza,Matt Araiza,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,6.0,311.0,0.0,0.0
+2024,22,POST,KC,PHI,00-0038519,N.Remigio,Nikko Remigio,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,1,5,3,84,0,0.0,0.0,0.0,0.0
+2024,22,POST,PHI,KC,00-0039841,C.DeJean,Cooper DeJean,CB,DB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,3,27,0,0,0,0.0,0.0,0.0,0.0
+2024,22,POST,PHI,KC,00-0033787,J.Elliott,Jake Elliott,K,SPEC,4,4,0,0,50.0,4,4,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2024,22,POST,PHI,KC,00-0031911,R.Lovato,Rick Lovato,LS,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2024,22,POST,PHI,KC,00-0036313,B.Mann,Braden Mann,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,2.0,96.0,2.0,0.0
+2024,22,POST,PHI,KC,00-0039746,W.Shipley,Will Shipley,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,1,25,0,0.0,0.0,0.0,0.0

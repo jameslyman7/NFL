@@ -1,0 +1,19 @@
+﻿season,week,season_type,team,opponent,player_id,player_name,player_display_name,position,position_group,fg_made,fg_att,fg_missed,fg_blocked,fg_long,pat_made,pat_att,pat_missed,pat_blocked,gwfg_made,gwfg_att,gwfg_missed,gwfg_blocked,punt_ret,punt_ret_yds,ko_ret,ko_ret_yds,st_td,punts,punt_yds,punts_inside_20,punts_blocked
+2025,21,POST,DEN,NE,00-0032569,W.Lutz,Wil Lutz,K,SPEC,0,2,1,1,0.0,1,1,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,21,POST,DEN,NE,00-0040223,J.Crawshaw,Jeremy Crawshaw,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,6.0,309.0,3.0,0.0
+2025,21,POST,DEN,NE,00-0037085,T.Badie,Tyler Badie,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,1,20,0,0.0,0.0,0.0,0.0
+2025,21,POST,DEN,NE,00-0038976,M.Mims,Marvin Mims Jr.,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,3,8,0,0,0,0.0,0.0,0.0,0.0
+2025,21,POST,LA,SEA,00-0039498,H.Mevis,Harrison Mevis,K,SPEC,2,2,0,0,50.0,3,3,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,21,POST,LA,SEA,00-0039059,E.Evans,Ethan Evans,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,2.0,84.0,1.0,0.0
+2025,21,POST,LA,SEA,00-0037557,R.Rivers,Ronnie Rivers,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,1,29,0,0.0,0.0,0.0,0.0
+2025,21,POST,LA,SEA,00-0039751,J.Whittington,Jordan Whittington,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,5,116,0,0.0,0.0,0.0,0.0
+2025,21,POST,LA,SEA,00-0038359,X.Smith,Xavier Smith,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,2,0,0,0,0,0.0,0.0,0.0,0.0
+2025,21,POST,NE,DEN,00-0037253,M.Jones,Marcus Jones,CB,DB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,1,2,0,0,0,0.0,0.0,0.0,0.0
+2025,21,POST,NE,DEN,00-0040200,A.Borregales,Andy Borregales,K,SPEC,1,3,2,0,23.0,1,1,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,21,POST,NE,DEN,00-0040246,J.Ashby,Julian Ashby,LS,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,21,POST,NE,DEN,00-0038610,B.Baringer,Bryce Baringer,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,8.0,303.0,1.0,0.0
+2025,21,POST,NE,DEN,00-0035628,D.Johnson,D'Ernest Johnson,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,2,59,0,0.0,0.0,0.0,0.0
+2025,21,POST,SEA,LA,00-0031492,J.Myers,Jason Myers,K,SPEC,1,1,0,0,27.0,4,4,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,21,POST,SEA,LA,00-0038769,C.Stoll,Chris Stoll,LS,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,21,POST,SEA,LA,00-0034160,M.Dickson,Michael Dickson,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,5.0,226.0,5.0,0.0
+2025,21,POST,SEA,LA,00-0037545,R.Shaheed,Rashid Shaheed,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,1,21,0,0.0,0.0,0.0,0.0

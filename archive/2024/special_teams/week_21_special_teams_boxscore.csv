@@ -1,0 +1,19 @@
+﻿season,week,season_type,team,opponent,player_id,player_name,player_display_name,position,position_group,fg_made,fg_att,fg_missed,fg_blocked,fg_long,pat_made,pat_att,pat_missed,pat_blocked,gwfg_made,gwfg_att,gwfg_missed,gwfg_blocked,punt_ret,punt_ret_yds,ko_ret,ko_ret_yds,st_td,punts,punt_yds,punts_inside_20,punts_blocked
+2024,21,POST,BUF,KC,00-0036162,T.Bass,Tyler Bass,K,SPEC,1,1,0,0,53.0,2,2,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2024,21,POST,BUF,KC,00-0030092,S.Martin,Sam Martin,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,2.0,101.0,1.0,0.0
+2024,21,POST,BUF,KC,00-0039875,R.Davis,Ray Davis,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,1,28,0,0.0,0.0,0.0,0.0
+2024,21,POST,BUF,KC,00-0037261,K.Shakir,Khalil Shakir,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,1,6,0,0,0,0.0,0.0,0.0,0.0
+2024,21,POST,KC,BUF,00-0033303,H.Butker,Harrison Butker,K,SPEC,1,1,0,0,35.0,3,3,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2024,21,POST,KC,BUF,00-0037284,M.Araiza,Matt Araiza,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,2.0,93.0,0.0,0.0
+2024,21,POST,KC,BUF,00-0038519,N.Remigio,Nikko Remigio,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,1,41,4,107,0,0.0,0.0,0.0,0.0
+2024,21,POST,PHI,WAS,00-0039841,C.DeJean,Cooper DeJean,CB,DB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,1,10,0,0,0,0.0,0.0,0.0,0.0
+2024,21,POST,PHI,WAS,00-0036222,I.Rodgers,Isaiah Rodgers,CB,DB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,1,24,0,0.0,0.0,0.0,0.0
+2024,21,POST,PHI,WAS,00-0033787,J.Elliott,Jake Elliott,K,SPEC,0,1,1,0,0.0,7,7,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2024,21,POST,PHI,WAS,00-0036313,B.Mann,Braden Mann,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,2.0,83.0,0.0,0.0
+2024,21,POST,PHI,WAS,00-0036919,K.Gainwell,Kenneth Gainwell,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,2,39,0,0.0,0.0,0.0,0.0
+2024,21,POST,PHI,WAS,00-0039746,W.Shipley,Will Shipley,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,3,88,0,0.0,0.0,0.0,0.0
+2024,21,POST,WAS,PHI,00-0033862,Z.Gonzalez,Zane Gonzalez,K,SPEC,3,3,0,0,46.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2024,21,POST,WAS,PHI,00-0030140,T.Way,Tress Way,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.0,45.0,0.0,0.0
+2024,21,POST,WAS,PHI,00-0033699,A.Ekeler,Austin Ekeler,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,1,32,0,0.0,0.0,0.0,0.0
+2024,21,POST,WAS,PHI,00-0033955,J.McNichols,Jeremy McNichols,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,1,17,0,0.0,0.0,0.0,0.0
+2024,21,POST,WAS,PHI,00-0039355,L.McCaffrey,Luke McCaffrey,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,2,49,0,0.0,0.0,0.0,0.0

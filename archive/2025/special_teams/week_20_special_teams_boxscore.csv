@@ -1,0 +1,36 @@
+﻿season,week,season_type,team,opponent,player_id,player_name,player_display_name,position,position_group,fg_made,fg_att,fg_missed,fg_blocked,fg_long,pat_made,pat_att,pat_missed,pat_blocked,gwfg_made,gwfg_att,gwfg_missed,gwfg_blocked,punt_ret,punt_ret_yds,ko_ret,ko_ret_yds,st_td,punts,punt_yds,punts_inside_20,punts_blocked
+2025,20,POST,BUF,DEN,00-0023853,M.Prater,Matt Prater,K,SPEC,3,3,0,0,50.0,3,3,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,20,POST,BUF,DEN,00-0034941,M.Wishnowsky,Mitch Wishnowsky,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,20,POST,BUF,DEN,00-0039875,R.Davis,Ray Davis,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,5,130,0,0.0,0.0,0.0,0.0
+2025,20,POST,BUF,DEN,00-0035140,M.Hardman,Mecole Hardman,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,1,22,0,0.0,0.0,0.0,0.0
+2025,20,POST,CHI,LA,00-0031203,C.Santos,Cairo Santos,K,SPEC,1,1,0,0,48.0,2,2,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,20,POST,CHI,LA,00-0039745,T.Taylor,Tory Taylor,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,3.0,141.0,1.0,0.0
+2025,20,POST,CHI,LA,00-0036331,D.Duvernay,Devin Duvernay,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,3,33,2,58,0,0.0,0.0,0.0,0.0
+2025,20,POST,DEN,BUF,00-0032569,W.Lutz,Wil Lutz,K,SPEC,4,4,0,0,50.0,3,3,0,0,1,1,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,20,POST,DEN,BUF,00-0040223,J.Crawshaw,Jeremy Crawshaw,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,4.0,188.0,2.0,0.0
+2025,20,POST,DEN,BUF,00-0038794,J.McLaughlin,Jaleel McLaughlin,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,3,59,0,0.0,0.0,0.0,0.0
+2025,20,POST,DEN,BUF,00-0037085,T.Badie,Tyler Badie,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,1,27,0,0.0,0.0,0.0,0.0
+2025,20,POST,DEN,BUF,00-0038976,M.Mims,Marvin Mims Jr.,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,2,50,0,0.0,0.0,0.0,0.0
+2025,20,POST,HOU,NE,00-0032726,K.Fairbairn,Ka'imi Fairbairn,K,SPEC,3,3,0,0,51.0,1,1,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,20,POST,HOU,NE,00-0040409,A.Brinkman,Austin Brinkman,LS,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,20,POST,HOU,NE,00-0035889,T.Townsend,Tommy Townsend,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,5.0,294.0,1.0,0.0
+2025,20,POST,HOU,NE,00-0034419,B.Berrios,Braxton Berrios,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,1,19,0,0.0,0.0,0.0,0.0
+2025,20,POST,HOU,NE,00-0040138,J.Noel,Jaylin Noel,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,3,29,3,69,0,0.0,0.0,0.0,0.0
+2025,20,POST,LA,CHI,00-0039498,H.Mevis,Harrison Mevis,K,SPEC,2,2,0,0,42.0,2,2,0,0,1,1,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,20,POST,LA,CHI,00-0028394,J.McQuaide,Jake McQuaide,LS,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,20,POST,LA,CHI,00-0039059,E.Evans,Ethan Evans,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,8.0,380.0,3.0,0.0
+2025,20,POST,LA,CHI,00-0037557,R.Rivers,Ronnie Rivers,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,2,49,0,0.0,0.0,0.0,0.0
+2025,20,POST,LA,CHI,00-0039751,J.Whittington,Jordan Whittington,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,2,39,0,0.0,0.0,0.0,0.0
+2025,20,POST,NE,HOU,00-0037253,M.Jones,Marcus Jones,CB,DB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,4,53,0,0,0,0.0,0.0,0.0,0.0
+2025,20,POST,NE,HOU,00-0040200,A.Borregales,Andy Borregales,K,SPEC,0,0,0,0,0.0,4,4,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,20,POST,NE,HOU,00-0038610,B.Baringer,Bryce Baringer,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,8.0,333.0,3.0,0.0
+2025,20,POST,NE,HOU,00-0035628,D.Johnson,D'Ernest Johnson,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,2,47,0,0.0,0.0,0.0,0.0
+2025,20,POST,NE,HOU,00-0040563,E.Chism,Efton Chism III,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,1,20,0,0.0,0.0,0.0,0.0
+2025,20,POST,NE,HOU,00-0040131,K.Williams,Kyle Williams,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,1,22,0,0.0,0.0,0.0,0.0
+2025,20,POST,SEA,SF,00-0031492,J.Myers,Jason Myers,K,SPEC,2,2,0,0,31.0,5,5,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,20,POST,SEA,SF,00-0034160,M.Dickson,Michael Dickson,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,3.0,149.0,2.0,0.0
+2025,20,POST,SEA,SF,00-0037545,R.Shaheed,Rashid Shaheed,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,2,126,1,0.0,0.0,0.0,0.0
+2025,20,POST,SF,SEA,00-0034173,E.Pineiro,Eddy Pineiro,K,SPEC,2,2,0,0,56.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,0.0
+2025,20,POST,SF,SEA,00-0027114,T.Morstead,Thomas Morstead,P,SPEC,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.0,51.0,1.0,0.0
+2025,20,POST,SF,SEA,00-0037746,B.Robinson,Brian Robinson,RB,RB,0,0,0,0,0.0,0,0,0,0,0,0,0,0,0,0,3,66,0,0.0,0.0,0.0,0.0
+2025,20,POST,SF,SEA,00-0038090,S.Moore,Skyy Moore,WR,WR,0,0,0,0,0.0,0,0,0,0,0,0,0,0,2,4,2,48,0,0.0,0.0,0.0,0.0

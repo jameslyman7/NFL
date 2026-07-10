@@ -1,0 +1,571 @@
+﻿gameday,weekday,gametime,season,season_type,week,team,opponent,home_away,div_game,location,stadium,roof,surface,team_rest,team_spread,total_line,total_points,over_under,team_score,opponent_score,team_qb,opponent_qb,team_coach,opponent_coach,game_id
+2025-09-07,Sunday,13:00,2025,REG,1,ARI,NO,Away,0,Home,Mercedes-Benz Superdome,dome,sportturf,7,-6.0,44.5,33.0,Under,20.0,13.0,Kyler Murray,Spencer Rattler,Jonathan Gannon,Kellen Moore,2025_01_ARI_NO
+2025-09-14,Sunday,16:05,2025,REG,2,ARI,CAR,Home,0,Home,State Farm Stadium,closed,grass,7,-7.0,45.5,49.0,Over,27.0,22.0,Kyler Murray,Bryce Young,Jonathan Gannon,Dave Canales,2025_02_CAR_ARI
+2025-09-21,Sunday,16:25,2025,REG,3,ARI,SF,Away,1,Home,Levi's Stadium,outdoors,grass,7,1.5,44.5,31.0,Under,15.0,16.0,Kyler Murray,Mac Jones,Jonathan Gannon,Kyle Shanahan,2025_03_ARI_SF
+2025-09-25,Thursday,20:15,2025,REG,4,ARI,SEA,Home,1,Home,State Farm Stadium,closed,grass,4,1.5,43.5,43.0,Under,20.0,23.0,Kyler Murray,Sam Darnold,Jonathan Gannon,Mike Macdonald,2025_04_SEA_ARI
+2025-10-05,Sunday,16:05,2025,REG,5,ARI,TEN,Home,0,Home,State Farm Stadium,closed,grass,10,-7.5,41.5,43.0,Over,21.0,22.0,Kyler Murray,Cam Ward,Jonathan Gannon,Brian Callahan,2025_05_TEN_ARI
+2025-10-12,Sunday,13:00,2025,REG,6,ARI,IND,Away,0,Home,Lucas Oil Stadium,closed,fieldturf,7,8.5,46.5,58.0,Over,27.0,31.0,Jacoby Brissett,Daniel Jones,Jonathan Gannon,Shane Steichen,2025_06_ARI_IND
+2025-10-19,Sunday,16:25,2025,REG,7,ARI,GB,Home,0,Home,State Farm Stadium,closed,grass,7,7.0,44.5,50.0,Over,23.0,27.0,Jacoby Brissett,Jordan Love,Jonathan Gannon,Matt LaFleur,2025_07_GB_ARI
+2025-11-03,Monday,20:15,2025,REG,9,ARI,DAL,Away,0,Home,AT&T Stadium,closed,matrixturf,15,3.5,53.5,44.0,Under,27.0,17.0,Jacoby Brissett,Dak Prescott,Jonathan Gannon,Brian Schottenheimer,2025_09_ARI_DAL
+2025-11-09,Sunday,16:05,2025,REG,10,ARI,SEA,Away,1,Home,Lumen Field,outdoors,fieldturf,6,7.0,44.5,66.0,Over,22.0,44.0,Jacoby Brissett,Sam Darnold,Jonathan Gannon,Mike Macdonald,2025_10_ARI_SEA
+2025-11-16,Sunday,16:05,2025,REG,11,ARI,SF,Home,1,Home,State Farm Stadium,closed,grass,7,3.5,48.5,63.0,Over,22.0,41.0,Jacoby Brissett,Brock Purdy,Jonathan Gannon,Kyle Shanahan,2025_11_SF_ARI
+2025-11-23,Sunday,16:05,2025,REG,12,ARI,JAX,Home,0,Home,State Farm Stadium,closed,grass,7,2.5,47.5,51.0,Over,24.0,27.0,Jacoby Brissett,Trevor Lawrence,Jonathan Gannon,Liam Coen,2025_12_JAX_ARI
+2025-11-30,Sunday,13:00,2025,REG,13,ARI,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,7,4.5,44.5,37.0,Under,17.0,20.0,Jacoby Brissett,Baker Mayfield,Jonathan Gannon,Todd Bowles,2025_13_ARI_TB
+2025-12-07,Sunday,16:25,2025,REG,14,ARI,LA,Home,1,Home,State Farm Stadium,closed,grass,7,9.5,49.5,62.0,Over,17.0,45.0,Jacoby Brissett,Matthew Stafford,Jonathan Gannon,Sean McVay,2025_14_LA_ARI
+2025-12-14,Sunday,13:00,2025,REG,15,ARI,HOU,Away,0,Home,NRG Stadium,closed,astroturf,7,10.5,42.5,60.0,Over,20.0,40.0,Jacoby Brissett,C.J. Stroud,Jonathan Gannon,DeMeco Ryans,2025_15_ARI_HOU
+2025-12-21,Sunday,16:05,2025,REG,16,ARI,ATL,Home,0,Home,State Farm Stadium,closed,grass,7,2.5,48.5,45.0,Under,19.0,26.0,Jacoby Brissett,Kirk Cousins,Jonathan Gannon,Raheem Morris,2025_16_ATL_ARI
+2025-12-28,Sunday,13:00,2025,REG,17,ARI,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,7,7.0,52.5,51.0,Under,14.0,37.0,Jacoby Brissett,Joe Burrow,Jonathan Gannon,Zac Taylor,2025_17_ARI_CIN
+2026-01-04,Sunday,16:25,2025,REG,18,ARI,LA,Away,1,Home,SoFi Stadium,dome,matrixturf,7,14.5,49.5,57.0,Over,20.0,37.0,Jacoby Brissett,Matthew Stafford,Jonathan Gannon,Sean McVay,2025_18_ARI_LA
+2025-09-07,Sunday,13:00,2025,REG,1,ATL,TB,Home,1,Home,Mercedes-Benz Stadium,closed,fieldturf,7,1.5,47.5,43.0,Under,20.0,23.0,Michael Penix,Baker Mayfield,Raheem Morris,Todd Bowles,2025_01_TB_ATL
+2025-09-14,Sunday,20:20,2025,REG,2,ATL,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,7,3.5,44.5,28.0,Under,22.0,6.0,Michael Penix,J.J. McCarthy,Raheem Morris,Kevin O'Connell,2025_02_ATL_MIN
+2025-09-21,Sunday,13:00,2025,REG,3,ATL,CAR,Away,1,Home,Bank of America Stadium,outdoors,grass,7,-5.5,44.5,30.0,Under,0.0,30.0,Michael Penix,Bryce Young,Raheem Morris,Dave Canales,2025_03_ATL_CAR
+2025-09-28,Sunday,13:00,2025,REG,4,ATL,WAS,Home,0,Home,Mercedes-Benz Stadium,closed,fieldturf,7,-2.5,43.5,61.0,Over,34.0,27.0,Michael Penix,Jayden Daniels,Raheem Morris,Dan Quinn,2025_04_WAS_ATL
+2025-10-13,Monday,19:15,2025,REG,6,ATL,BUF,Home,0,Home,Mercedes-Benz Stadium,closed,fieldturf,15,3.5,49.5,38.0,Under,24.0,14.0,Michael Penix,Josh Allen,Raheem Morris,Sean McDermott,2025_06_BUF_ATL
+2025-10-19,Sunday,20:20,2025,REG,7,ATL,SF,Away,0,Home,Levi's Stadium,outdoors,grass,6,1.5,46.5,30.0,Under,10.0,20.0,Michael Penix,Mac Jones,Raheem Morris,Kyle Shanahan,2025_07_ATL_SF
+2025-10-26,Sunday,13:00,2025,REG,8,ATL,MIA,Home,0,Home,Mercedes-Benz Stadium,closed,fieldturf,7,-7.0,44.5,44.0,Under,10.0,34.0,Kirk Cousins,Tua Tagovailoa,Raheem Morris,Mike McDaniel,2025_08_MIA_ATL
+2025-11-02,Sunday,13:00,2025,REG,9,ATL,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,7,5.5,45.5,47.0,Over,23.0,24.0,Michael Penix,Drake Maye,Raheem Morris,Mike Vrabel,2025_09_ATL_NE
+2025-11-09,Sunday,09:30,2025,REG,10,ATL,IND,Away,0,Neutral,Lucas Oil Stadium,closed,grass,7,6.5,48.5,56.0,Over,25.0,31.0,Michael Penix,Daniel Jones,Raheem Morris,Shane Steichen,2025_10_ATL_IND
+2025-11-16,Sunday,13:00,2025,REG,11,ATL,CAR,Home,1,Home,Mercedes-Benz Stadium,closed,fieldturf,7,-4.5,42.5,57.0,Over,27.0,30.0,Michael Penix,Bryce Young,Raheem Morris,Dave Canales,2025_11_CAR_ATL
+2025-11-23,Sunday,16:25,2025,REG,12,ATL,NO,Away,1,Home,Mercedes-Benz Superdome,dome,sportturf,7,1.5,41.5,34.0,Under,24.0,10.0,Kirk Cousins,Tyler Shough,Raheem Morris,Kellen Moore,2025_12_ATL_NO
+2025-11-30,Sunday,13:00,2025,REG,13,ATL,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,-3.0,38.5,51.0,Over,24.0,27.0,Kirk Cousins,Tyrod Taylor,Raheem Morris,Aaron Glenn,2025_13_ATL_NYJ
+2025-12-07,Sunday,13:00,2025,REG,14,ATL,SEA,Home,0,Home,Mercedes-Benz Stadium,closed,fieldturf,7,7.0,44.5,46.0,Over,9.0,37.0,Kirk Cousins,Sam Darnold,Raheem Morris,Mike Macdonald,2025_14_SEA_ATL
+2025-12-11,Thursday,20:15,2025,REG,15,ATL,TB,Away,1,Home,Raymond James Stadium,outdoors,grass,4,6.0,43.5,57.0,Over,29.0,28.0,Kirk Cousins,Baker Mayfield,Raheem Morris,Todd Bowles,2025_15_ATL_TB
+2025-12-21,Sunday,16:05,2025,REG,16,ATL,ARI,Away,0,Home,State Farm Stadium,closed,grass,10,-2.5,48.5,45.0,Under,26.0,19.0,Kirk Cousins,Jacoby Brissett,Raheem Morris,Jonathan Gannon,2025_16_ATL_ARI
+2025-12-29,Monday,20:15,2025,REG,17,ATL,LA,Home,0,Home,Mercedes-Benz Stadium,closed,fieldturf,8,7.5,48.5,51.0,Over,27.0,24.0,Kirk Cousins,Matthew Stafford,Raheem Morris,Sean McVay,2025_17_LA_ATL
+2026-01-04,Sunday,13:00,2025,REG,18,ATL,NO,Home,1,Home,Mercedes-Benz Stadium,closed,fieldturf,6,-4.5,43.5,36.0,Under,19.0,17.0,Kirk Cousins,Tyler Shough,Raheem Morris,Kellen Moore,2025_18_NO_ATL
+2025-09-07,Sunday,20:20,2025,REG,1,BAL,BUF,Away,0,Home,New Era Field,outdoors,a_turf,7,-1.5,50.5,81.0,Over,40.0,41.0,Lamar Jackson,Josh Allen,John Harbaugh,Sean McDermott,2025_01_BAL_BUF
+2025-09-14,Sunday,13:00,2025,REG,2,BAL,CLE,Home,1,Home,M&T Bank Stadium,outdoors,grass,7,-12.5,46.5,58.0,Over,41.0,17.0,Lamar Jackson,Joe Flacco,John Harbaugh,Kevin Stefanski,2025_02_CLE_BAL
+2025-09-22,Monday,20:15,2025,REG,3,BAL,DET,Home,0,Home,M&T Bank Stadium,outdoors,grass,8,-4.5,53.5,68.0,Over,30.0,38.0,Lamar Jackson,Jared Goff,John Harbaugh,Dan Campbell,2025_03_DET_BAL
+2025-09-28,Sunday,16:25,2025,REG,4,BAL,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,6,-2.5,48.5,57.0,Over,20.0,37.0,Lamar Jackson,Patrick Mahomes,John Harbaugh,Andy Reid,2025_04_BAL_KC
+2025-10-05,Sunday,13:00,2025,REG,5,BAL,HOU,Home,0,Home,M&T Bank Stadium,outdoors,grass,7,2.5,41.5,54.0,Over,10.0,44.0,Cooper Rush,C.J. Stroud,John Harbaugh,DeMeco Ryans,2025_05_HOU_BAL
+2025-10-12,Sunday,13:00,2025,REG,6,BAL,LA,Home,0,Home,M&T Bank Stadium,outdoors,grass,7,7.0,43.5,20.0,Under,3.0,17.0,Cooper Rush,Matthew Stafford,John Harbaugh,Sean McVay,2025_06_LA_BAL
+2025-10-26,Sunday,13:00,2025,REG,8,BAL,CHI,Home,0,Home,M&T Bank Stadium,outdoors,grass,14,-2.5,45.5,46.0,Over,30.0,16.0,Tyler Huntley,Caleb Williams,John Harbaugh,Ben Johnson,2025_08_CHI_BAL
+2025-10-30,Thursday,20:15,2025,REG,9,BAL,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,4,-7.5,51.5,34.0,Under,28.0,6.0,Lamar Jackson,Tua Tagovailoa,John Harbaugh,Mike McDaniel,2025_09_BAL_MIA
+2025-11-09,Sunday,13:00,2025,REG,10,BAL,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,10,-4.5,48.5,46.0,Under,27.0,19.0,Lamar Jackson,J.J. McCarthy,John Harbaugh,Kevin O'Connell,2025_10_BAL_MIN
+2025-11-16,Sunday,16:25,2025,REG,11,BAL,CLE,Away,1,Home,FirstEnergy Stadium,outdoors,grass,7,-7.5,37.5,39.0,Over,23.0,16.0,Lamar Jackson,Dillon Gabriel,John Harbaugh,Kevin Stefanski,2025_11_BAL_CLE
+2025-11-23,Sunday,13:00,2025,REG,12,BAL,NYJ,Home,0,Home,M&T Bank Stadium,outdoors,grass,7,-14.0,44.5,33.0,Under,23.0,10.0,Lamar Jackson,Tyrod Taylor,John Harbaugh,Aaron Glenn,2025_12_NYJ_BAL
+2025-11-27,Thursday,20:20,2025,REG,13,BAL,CIN,Home,1,Home,M&T Bank Stadium,outdoors,grass,4,-7.0,52.5,46.0,Under,14.0,32.0,Lamar Jackson,Joe Burrow,John Harbaugh,Zac Taylor,2025_13_CIN_BAL
+2025-12-07,Sunday,13:00,2025,REG,14,BAL,PIT,Home,1,Home,M&T Bank Stadium,outdoors,grass,10,-5.5,43.5,49.0,Over,22.0,27.0,Lamar Jackson,Aaron Rodgers,John Harbaugh,Mike Tomlin,2025_14_PIT_BAL
+2025-12-14,Sunday,13:00,2025,REG,15,BAL,CIN,Away,1,Home,Paycor Stadium,outdoors,fieldturf,7,-2.5,51.5,24.0,Under,24.0,0.0,Lamar Jackson,Joe Burrow,John Harbaugh,Zac Taylor,2025_15_BAL_CIN
+2025-12-21,Sunday,20:20,2025,REG,16,BAL,NE,Home,0,Home,M&T Bank Stadium,outdoors,grass,7,-3.5,48.5,52.0,Over,24.0,28.0,Lamar Jackson,Drake Maye,John Harbaugh,Mike Vrabel,2025_16_NE_BAL
+2025-12-27,Saturday,20:00,2025,REG,17,BAL,GB,Away,0,Home,Lambeau Field,outdoors,grass,6,2.5,38.5,65.0,Over,41.0,24.0,Tyler Huntley,Malik Willis,John Harbaugh,Matt LaFleur,2025_17_BAL_GB
+2026-01-04,Sunday,20:20,2025,REG,18,BAL,PIT,Away,1,Home,Acrisure Stadium,outdoors,grass,8,-4.5,41.5,50.0,Over,24.0,26.0,Lamar Jackson,Aaron Rodgers,John Harbaugh,Mike Tomlin,2025_18_BAL_PIT
+2025-09-07,Sunday,20:20,2025,REG,1,BUF,BAL,Home,0,Home,New Era Field,outdoors,a_turf,7,1.5,50.5,81.0,Over,41.0,40.0,Josh Allen,Lamar Jackson,Sean McDermott,John Harbaugh,2025_01_BAL_BUF
+2025-09-14,Sunday,13:00,2025,REG,2,BUF,NYJ,Away,1,Home,MetLife Stadium,outdoors,fieldturf,7,-6.0,47.5,40.0,Under,30.0,10.0,Josh Allen,Justin Fields,Sean McDermott,Aaron Glenn,2025_02_BUF_NYJ
+2025-09-18,Thursday,20:15,2025,REG,3,BUF,MIA,Home,1,Home,New Era Field,outdoors,a_turf,4,-12.5,50.5,52.0,Over,31.0,21.0,Josh Allen,Tua Tagovailoa,Sean McDermott,Mike McDaniel,2025_03_MIA_BUF
+2025-09-28,Sunday,13:00,2025,REG,4,BUF,NO,Home,0,Home,New Era Field,outdoors,a_turf,10,-15.5,48.5,50.0,Over,31.0,19.0,Josh Allen,Spencer Rattler,Sean McDermott,Kellen Moore,2025_04_NO_BUF
+2025-10-05,Sunday,20:20,2025,REG,5,BUF,NE,Home,1,Home,New Era Field,outdoors,a_turf,7,-7.5,49.5,43.0,Under,20.0,23.0,Josh Allen,Drake Maye,Sean McDermott,Mike Vrabel,2025_05_NE_BUF
+2025-10-13,Monday,19:15,2025,REG,6,BUF,ATL,Away,0,Home,Mercedes-Benz Stadium,closed,fieldturf,8,-3.5,49.5,38.0,Under,14.0,24.0,Josh Allen,Michael Penix,Sean McDermott,Raheem Morris,2025_06_BUF_ATL
+2025-10-26,Sunday,13:00,2025,REG,8,BUF,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,13,-7.0,47.5,49.0,Over,40.0,9.0,Josh Allen,Bryce Young,Sean McDermott,Dave Canales,2025_08_BUF_CAR
+2025-11-02,Sunday,16:25,2025,REG,9,BUF,KC,Home,0,Home,New Era Field,outdoors,a_turf,7,2.5,53.5,49.0,Under,28.0,21.0,Josh Allen,Patrick Mahomes,Sean McDermott,Andy Reid,2025_09_KC_BUF
+2025-11-09,Sunday,13:00,2025,REG,10,BUF,MIA,Away,1,Home,Hard Rock Stadium,outdoors,grass,7,-8.5,50.5,43.0,Under,13.0,30.0,Josh Allen,Tua Tagovailoa,Sean McDermott,Mike McDaniel,2025_10_BUF_MIA
+2025-11-16,Sunday,13:00,2025,REG,11,BUF,TB,Home,0,Home,New Era Field,outdoors,a_turf,7,-6.0,46.5,76.0,Over,44.0,32.0,Josh Allen,Baker Mayfield,Sean McDermott,Todd Bowles,2025_11_TB_BUF
+2025-11-20,Thursday,20:15,2025,REG,12,BUF,HOU,Away,0,Home,NRG Stadium,closed,astroturf,4,-5.5,43.5,42.0,Under,19.0,23.0,Josh Allen,Davis Mills,Sean McDermott,DeMeco Ryans,2025_12_BUF_HOU
+2025-11-30,Sunday,16:25,2025,REG,13,BUF,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,10,-3.0,44.5,33.0,Under,26.0,7.0,Josh Allen,Aaron Rodgers,Sean McDermott,Mike Tomlin,2025_13_BUF_PIT
+2025-12-07,Sunday,13:00,2025,REG,14,BUF,CIN,Home,0,Home,New Era Field,outdoors,a_turf,7,-6.0,54.5,73.0,Over,39.0,34.0,Josh Allen,Joe Burrow,Sean McDermott,Zac Taylor,2025_14_CIN_BUF
+2025-12-14,Sunday,13:00,2025,REG,15,BUF,NE,Away,1,Home,Gillette Stadium,outdoors,fieldturf,7,-2.5,49.5,66.0,Over,35.0,31.0,Josh Allen,Drake Maye,Sean McDermott,Mike Vrabel,2025_15_BUF_NE
+2025-12-21,Sunday,13:00,2025,REG,16,BUF,CLE,Away,0,Home,FirstEnergy Stadium,outdoors,grass,7,-10.5,41.5,43.0,Over,23.0,20.0,Josh Allen,Shedeur Sanders,Sean McDermott,Kevin Stefanski,2025_16_BUF_CLE
+2025-12-28,Sunday,16:25,2025,REG,17,BUF,PHI,Home,0,Home,New Era Field,outdoors,a_turf,7,-3.0,45.5,25.0,Under,12.0,13.0,Josh Allen,Jalen Hurts,Sean McDermott,Nick Sirianni,2025_17_PHI_BUF
+2026-01-04,Sunday,16:25,2025,REG,18,BUF,NYJ,Home,1,Home,New Era Field,outdoors,a_turf,7,-12.5,39.5,43.0,Over,35.0,8.0,Mitchell Trubisky,Brady Cook,Sean McDermott,Aaron Glenn,2025_18_NYJ_BUF
+2026-01-11,Sunday,13:00,2025,WC,19,BUF,JAX,Away,0,Home,TIAA Bank Stadium,outdoors,grass,7,1.5,51.5,51.0,Under,27.0,24.0,Josh Allen,Trevor Lawrence,Sean McDermott,Liam Coen,2025_19_BUF_JAX
+2026-01-17,Saturday,16:30,2025,DIV,20,BUF,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,6,1.5,45.5,63.0,Over,30.0,33.0,Josh Allen,Bo Nix,Sean McDermott,Sean Payton,2025_20_BUF_DEN
+2025-09-07,Sunday,13:00,2025,REG,1,CAR,JAX,Away,0,Home,TIAA Bank Stadium,outdoors,grass,7,4.5,45.5,36.0,Under,10.0,26.0,Bryce Young,Trevor Lawrence,Dave Canales,Liam Coen,2025_01_CAR_JAX
+2025-09-14,Sunday,16:05,2025,REG,2,CAR,ARI,Away,0,Home,State Farm Stadium,closed,grass,7,7.0,45.5,49.0,Over,22.0,27.0,Bryce Young,Kyler Murray,Dave Canales,Jonathan Gannon,2025_02_CAR_ARI
+2025-09-21,Sunday,13:00,2025,REG,3,CAR,ATL,Home,1,Home,Bank of America Stadium,outdoors,grass,7,5.5,44.5,30.0,Under,30.0,0.0,Bryce Young,Michael Penix,Dave Canales,Raheem Morris,2025_03_ATL_CAR
+2025-09-28,Sunday,13:00,2025,REG,4,CAR,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,7,5.5,42.5,55.0,Over,13.0,42.0,Bryce Young,Drake Maye,Dave Canales,Mike Vrabel,2025_04_CAR_NE
+2025-10-05,Sunday,13:00,2025,REG,5,CAR,MIA,Home,0,Home,Bank of America Stadium,outdoors,grass,7,1.5,44.5,51.0,Over,27.0,24.0,Bryce Young,Tua Tagovailoa,Dave Canales,Mike McDaniel,2025_05_MIA_CAR
+2025-10-12,Sunday,13:00,2025,REG,6,CAR,DAL,Home,0,Home,Bank of America Stadium,outdoors,grass,7,3.0,47.5,57.0,Over,30.0,27.0,Bryce Young,Dak Prescott,Dave Canales,Brian Schottenheimer,2025_06_DAL_CAR
+2025-10-19,Sunday,13:00,2025,REG,7,CAR,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,1.5,39.5,19.0,Under,13.0,6.0,Bryce Young,Justin Fields,Dave Canales,Aaron Glenn,2025_07_CAR_NYJ
+2025-10-26,Sunday,13:00,2025,REG,8,CAR,BUF,Home,0,Home,Bank of America Stadium,outdoors,grass,7,7.0,47.5,49.0,Over,9.0,40.0,Bryce Young,Josh Allen,Dave Canales,Sean McDermott,2025_08_BUF_CAR
+2025-11-02,Sunday,13:00,2025,REG,9,CAR,GB,Away,0,Home,Lambeau Field,outdoors,grass,7,12.5,43.5,29.0,Under,16.0,13.0,Bryce Young,Jordan Love,Dave Canales,Matt LaFleur,2025_09_CAR_GB
+2025-11-09,Sunday,13:00,2025,REG,10,CAR,NO,Home,1,Home,Bank of America Stadium,outdoors,grass,7,-5.5,38.5,24.0,Under,7.0,17.0,Bryce Young,Tyler Shough,Dave Canales,Kellen Moore,2025_10_NO_CAR
+2025-11-16,Sunday,13:00,2025,REG,11,CAR,ATL,Away,1,Home,Mercedes-Benz Stadium,closed,fieldturf,7,4.5,42.5,57.0,Over,30.0,27.0,Bryce Young,Michael Penix,Dave Canales,Raheem Morris,2025_11_CAR_ATL
+2025-11-24,Monday,20:15,2025,REG,12,CAR,SF,Away,0,Home,Levi's Stadium,outdoors,grass,8,7.5,48.5,29.0,Under,9.0,20.0,Bryce Young,Brock Purdy,Dave Canales,Kyle Shanahan,2025_12_CAR_SF
+2025-11-30,Sunday,13:00,2025,REG,13,CAR,LA,Home,0,Home,Bank of America Stadium,outdoors,grass,6,10.0,44.5,59.0,Over,31.0,28.0,Bryce Young,Matthew Stafford,Dave Canales,Sean McVay,2025_13_LA_CAR
+2025-12-14,Sunday,16:25,2025,REG,15,CAR,NO,Away,1,Home,Mercedes-Benz Superdome,dome,sportturf,14,-2.5,41.5,37.0,Under,17.0,20.0,Bryce Young,Tyler Shough,Dave Canales,Kellen Moore,2025_15_CAR_NO
+2025-12-21,Sunday,13:00,2025,REG,16,CAR,TB,Home,1,Home,Bank of America Stadium,outdoors,grass,7,3.0,44.5,43.0,Under,23.0,20.0,Bryce Young,Baker Mayfield,Dave Canales,Todd Bowles,2025_16_TB_CAR
+2025-12-28,Sunday,13:00,2025,REG,17,CAR,SEA,Home,0,Home,Bank of America Stadium,outdoors,grass,7,6.5,42.5,37.0,Under,10.0,27.0,Bryce Young,Sam Darnold,Dave Canales,Mike Macdonald,2025_17_SEA_CAR
+2026-01-03,Saturday,16:30,2025,REG,18,CAR,TB,Away,1,Home,Raymond James Stadium,outdoors,grass,6,3.0,43.5,30.0,Under,14.0,16.0,Bryce Young,Baker Mayfield,Dave Canales,Todd Bowles,2025_18_CAR_TB
+2026-01-10,Saturday,16:30,2025,WC,19,CAR,LA,Home,0,Home,Bank of America Stadium,outdoors,grass,7,10.0,44.5,65.0,Over,31.0,34.0,Bryce Young,Matthew Stafford,Dave Canales,Sean McVay,2025_19_LA_CAR
+2025-09-08,Monday,20:15,2025,REG,1,CHI,MIN,Home,1,Home,Soldier Field,outdoors,grass,7,1.5,43.5,51.0,Over,24.0,27.0,Caleb Williams,J.J. McCarthy,Ben Johnson,Kevin O'Connell,2025_01_MIN_CHI
+2025-09-14,Sunday,13:00,2025,REG,2,CHI,DET,Away,1,Home,Ford Field,dome,fieldturf,6,6.0,46.5,73.0,Over,21.0,52.0,Caleb Williams,Jared Goff,Ben Johnson,Dan Campbell,2025_02_CHI_DET
+2025-09-21,Sunday,16:25,2025,REG,3,CHI,DAL,Home,0,Home,Soldier Field,outdoors,grass,7,1.5,49.5,45.0,Under,31.0,14.0,Caleb Williams,Dak Prescott,Ben Johnson,Brian Schottenheimer,2025_03_DAL_CHI
+2025-09-28,Sunday,16:25,2025,REG,4,CHI,LV,Away,0,Home,Allegiant Stadium,dome,grass,7,1.5,47.5,49.0,Over,25.0,24.0,Caleb Williams,Geno Smith,Ben Johnson,Pete Carroll,2025_04_CHI_LV
+2025-10-13,Monday,20:15,2025,REG,6,CHI,WAS,Away,0,Home,FedExField,outdoors,grass,15,5.5,49.5,49.0,Under,25.0,24.0,Caleb Williams,Jayden Daniels,Ben Johnson,Dan Quinn,2025_06_CHI_WAS
+2025-10-19,Sunday,13:00,2025,REG,7,CHI,NO,Home,0,Home,Soldier Field,outdoors,grass,6,-4.5,43.5,40.0,Under,26.0,14.0,Caleb Williams,Spencer Rattler,Ben Johnson,Kellen Moore,2025_07_NO_CHI
+2025-10-26,Sunday,13:00,2025,REG,8,CHI,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,7,2.5,45.5,46.0,Over,16.0,30.0,Caleb Williams,Tyler Huntley,Ben Johnson,John Harbaugh,2025_08_CHI_BAL
+2025-11-02,Sunday,13:00,2025,REG,9,CHI,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,7,-3.0,51.5,89.0,Over,47.0,42.0,Caleb Williams,Joe Flacco,Ben Johnson,Zac Taylor,2025_09_CHI_CIN
+2025-11-09,Sunday,13:00,2025,REG,10,CHI,NYG,Home,0,Home,Soldier Field,outdoors,grass,7,-4.5,45.5,44.0,Under,24.0,20.0,Caleb Williams,Jaxson Dart,Ben Johnson,Brian Daboll,2025_10_NYG_CHI
+2025-11-16,Sunday,13:00,2025,REG,11,CHI,MIN,Away,1,Home,U.S. Bank Stadium,dome,sportturf,7,3.0,47.5,36.0,Under,19.0,17.0,Caleb Williams,J.J. McCarthy,Ben Johnson,Kevin O'Connell,2025_11_CHI_MIN
+2025-11-23,Sunday,13:00,2025,REG,12,CHI,PIT,Home,0,Home,Soldier Field,outdoors,grass,7,-3.0,46.5,59.0,Over,31.0,28.0,Caleb Williams,Mason Rudolph,Ben Johnson,Mike Tomlin,2025_12_PIT_CHI
+2025-11-28,Friday,15:00,2025,REG,13,CHI,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,5,7.0,43.5,39.0,Under,24.0,15.0,Caleb Williams,Jalen Hurts,Ben Johnson,Nick Sirianni,2025_13_CHI_PHI
+2025-12-07,Sunday,16:25,2025,REG,14,CHI,GB,Away,1,Home,Lambeau Field,outdoors,grass,9,6.5,44.5,49.0,Over,21.0,28.0,Caleb Williams,Jordan Love,Ben Johnson,Matt LaFleur,2025_14_CHI_GB
+2025-12-14,Sunday,13:00,2025,REG,15,CHI,CLE,Home,0,Home,Soldier Field,outdoors,grass,7,-7.5,38.5,34.0,Under,31.0,3.0,Caleb Williams,Shedeur Sanders,Ben Johnson,Kevin Stefanski,2025_15_CLE_CHI
+2025-12-20,Saturday,20:20,2025,REG,16,CHI,GB,Home,1,Home,Soldier Field,outdoors,grass,6,-1.5,45.5,38.0,Under,22.0,16.0,Caleb Williams,Jordan Love,Ben Johnson,Matt LaFleur,2025_16_GB_CHI
+2025-12-28,Sunday,20:20,2025,REG,17,CHI,SF,Away,0,Home,Levi's Stadium,outdoors,grass,8,3.5,51.5,80.0,Over,38.0,42.0,Caleb Williams,Brock Purdy,Ben Johnson,Kyle Shanahan,2025_17_CHI_SF
+2026-01-04,Sunday,16:25,2025,REG,18,CHI,DET,Home,1,Home,Soldier Field,outdoors,grass,7,-3.5,51.5,35.0,Under,16.0,19.0,Caleb Williams,Jared Goff,Ben Johnson,Dan Campbell,2025_18_DET_CHI
+2026-01-10,Saturday,20:00,2025,WC,19,CHI,GB,Home,1,Home,Soldier Field,outdoors,grass,6,2.5,45.5,58.0,Over,31.0,27.0,Caleb Williams,Jordan Love,Ben Johnson,Matt LaFleur,2025_19_GB_CHI
+2026-01-18,Sunday,18:30,2025,DIV,20,CHI,LA,Home,0,Home,Soldier Field,outdoors,grass,8,3.5,49.5,37.0,Under,17.0,20.0,Caleb Williams,Matthew Stafford,Ben Johnson,Sean McVay,2025_20_LA_CHI
+2025-09-07,Sunday,13:00,2025,REG,1,CIN,CLE,Away,1,Home,FirstEnergy Stadium,outdoors,grass,7,-5.5,47.5,33.0,Under,17.0,16.0,Joe Burrow,Joe Flacco,Zac Taylor,Kevin Stefanski,2025_01_CIN_CLE
+2025-09-14,Sunday,13:00,2025,REG,2,CIN,JAX,Home,0,Home,Paycor Stadium,outdoors,fieldturf,7,-3.5,49.5,58.0,Over,31.0,27.0,Joe Burrow,Trevor Lawrence,Zac Taylor,Liam Coen,2025_02_JAX_CIN
+2025-09-21,Sunday,13:00,2025,REG,3,CIN,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,7,3.0,41.5,58.0,Over,10.0,48.0,Jake Browning,Carson Wentz,Zac Taylor,Kevin O'Connell,2025_03_CIN_MIN
+2025-09-29,Monday,20:15,2025,REG,4,CIN,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,8,7.5,44.5,31.0,Under,3.0,28.0,Jake Browning,Bo Nix,Zac Taylor,Sean Payton,2025_04_CIN_DEN
+2025-10-05,Sunday,16:25,2025,REG,5,CIN,DET,Home,0,Home,Paycor Stadium,outdoors,fieldturf,6,10.5,49.5,61.0,Over,24.0,37.0,Jake Browning,Jared Goff,Zac Taylor,Dan Campbell,2025_05_DET_CIN
+2025-10-12,Sunday,16:25,2025,REG,6,CIN,GB,Away,0,Home,Lambeau Field,outdoors,grass,7,14.0,44.5,45.0,Over,18.0,27.0,Joe Flacco,Jordan Love,Zac Taylor,Matt LaFleur,2025_06_CIN_GB
+2025-10-16,Thursday,20:15,2025,REG,7,CIN,PIT,Home,1,Home,Paycor Stadium,outdoors,fieldturf,4,5.5,45.5,64.0,Over,33.0,31.0,Joe Flacco,Aaron Rodgers,Zac Taylor,Mike Tomlin,2025_07_PIT_CIN
+2025-10-26,Sunday,13:00,2025,REG,8,CIN,NYJ,Home,0,Home,Paycor Stadium,outdoors,fieldturf,10,-5.5,43.5,77.0,Over,38.0,39.0,Joe Flacco,Justin Fields,Zac Taylor,Aaron Glenn,2025_08_NYJ_CIN
+2025-11-02,Sunday,13:00,2025,REG,9,CIN,CHI,Home,0,Home,Paycor Stadium,outdoors,fieldturf,7,3.0,51.5,89.0,Over,42.0,47.0,Joe Flacco,Caleb Williams,Zac Taylor,Ben Johnson,2025_09_CHI_CIN
+2025-11-16,Sunday,13:00,2025,REG,11,CIN,PIT,Away,1,Home,Acrisure Stadium,outdoors,grass,14,5.5,48.5,46.0,Under,12.0,34.0,Joe Flacco,Aaron Rodgers,Zac Taylor,Mike Tomlin,2025_11_CIN_PIT
+2025-11-23,Sunday,13:00,2025,REG,12,CIN,NE,Home,0,Home,Paycor Stadium,outdoors,fieldturf,7,7.5,50.5,46.0,Under,20.0,26.0,Joe Flacco,Drake Maye,Zac Taylor,Mike Vrabel,2025_12_NE_CIN
+2025-11-27,Thursday,20:20,2025,REG,13,CIN,BAL,Away,1,Home,M&T Bank Stadium,outdoors,grass,4,7.0,52.5,46.0,Under,32.0,14.0,Joe Burrow,Lamar Jackson,Zac Taylor,John Harbaugh,2025_13_CIN_BAL
+2025-12-07,Sunday,13:00,2025,REG,14,CIN,BUF,Away,0,Home,New Era Field,outdoors,a_turf,10,6.0,54.5,73.0,Over,34.0,39.0,Joe Burrow,Josh Allen,Zac Taylor,Sean McDermott,2025_14_CIN_BUF
+2025-12-14,Sunday,13:00,2025,REG,15,CIN,BAL,Home,1,Home,Paycor Stadium,outdoors,fieldturf,7,2.5,51.5,24.0,Under,0.0,24.0,Joe Burrow,Lamar Jackson,Zac Taylor,John Harbaugh,2025_15_BAL_CIN
+2025-12-21,Sunday,13:00,2025,REG,16,CIN,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,7,-3.5,48.5,66.0,Over,45.0,21.0,Joe Burrow,Quinn Ewers,Zac Taylor,Mike McDaniel,2025_16_CIN_MIA
+2025-12-28,Sunday,13:00,2025,REG,17,CIN,ARI,Home,0,Home,Paycor Stadium,outdoors,fieldturf,7,-7.0,52.5,51.0,Under,37.0,14.0,Joe Burrow,Jacoby Brissett,Zac Taylor,Jonathan Gannon,2025_17_ARI_CIN
+2026-01-04,Sunday,13:00,2025,REG,18,CIN,CLE,Home,1,Home,Paycor Stadium,outdoors,fieldturf,7,-9.5,47.5,38.0,Under,18.0,20.0,Joe Burrow,Shedeur Sanders,Zac Taylor,Kevin Stefanski,2025_18_CLE_CIN
+2025-09-07,Sunday,13:00,2025,REG,1,CLE,CIN,Home,1,Home,FirstEnergy Stadium,outdoors,grass,7,5.5,47.5,33.0,Under,16.0,17.0,Joe Flacco,Joe Burrow,Kevin Stefanski,Zac Taylor,2025_01_CIN_CLE
+2025-09-14,Sunday,13:00,2025,REG,2,CLE,BAL,Away,1,Home,M&T Bank Stadium,outdoors,grass,7,12.5,46.5,58.0,Over,17.0,41.0,Joe Flacco,Lamar Jackson,Kevin Stefanski,John Harbaugh,2025_02_CLE_BAL
+2025-09-21,Sunday,13:00,2025,REG,3,CLE,GB,Home,0,Home,FirstEnergy Stadium,outdoors,grass,7,8.5,41.5,23.0,Under,13.0,10.0,Joe Flacco,Jordan Love,Kevin Stefanski,Matt LaFleur,2025_03_GB_CLE
+2025-09-28,Sunday,13:00,2025,REG,4,CLE,DET,Away,0,Home,Ford Field,dome,fieldturf,7,10.0,44.5,44.0,Under,10.0,34.0,Joe Flacco,Jared Goff,Kevin Stefanski,Dan Campbell,2025_04_CLE_DET
+2025-10-05,Sunday,09:30,2025,REG,5,CLE,MIN,Home,0,Neutral,FirstEnergy Stadium,outdoors,grass,7,3.5,35.5,38.0,Over,17.0,21.0,Dillon Gabriel,Carson Wentz,Kevin Stefanski,Kevin O'Connell,2025_05_MIN_CLE
+2025-10-12,Sunday,13:00,2025,REG,6,CLE,PIT,Away,1,Home,Acrisure Stadium,outdoors,grass,7,5.5,37.5,32.0,Under,9.0,23.0,Dillon Gabriel,Aaron Rodgers,Kevin Stefanski,Mike Tomlin,2025_06_CLE_PIT
+2025-10-19,Sunday,13:00,2025,REG,7,CLE,MIA,Home,0,Home,FirstEnergy Stadium,outdoors,grass,7,-2.5,34.5,37.0,Over,31.0,6.0,Dillon Gabriel,Tua Tagovailoa,Kevin Stefanski,Mike McDaniel,2025_07_MIA_CLE
+2025-10-26,Sunday,13:00,2025,REG,8,CLE,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,7,7.0,40.5,45.0,Over,13.0,32.0,Dillon Gabriel,Drake Maye,Kevin Stefanski,Mike Vrabel,2025_08_CLE_NE
+2025-11-09,Sunday,13:00,2025,REG,10,CLE,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,14,-1.5,37.5,47.0,Over,20.0,27.0,Dillon Gabriel,Tyrod Taylor,Kevin Stefanski,Aaron Glenn,2025_10_CLE_NYJ
+2025-11-16,Sunday,16:25,2025,REG,11,CLE,BAL,Home,1,Home,FirstEnergy Stadium,outdoors,grass,7,7.5,37.5,39.0,Over,16.0,23.0,Dillon Gabriel,Lamar Jackson,Kevin Stefanski,John Harbaugh,2025_11_BAL_CLE
+2025-11-23,Sunday,16:05,2025,REG,12,CLE,LV,Away,0,Home,Allegiant Stadium,dome,grass,7,3.0,35.5,34.0,Under,24.0,10.0,Shedeur Sanders,Geno Smith,Kevin Stefanski,Pete Carroll,2025_12_CLE_LV
+2025-11-30,Sunday,13:00,2025,REG,13,CLE,SF,Home,0,Home,FirstEnergy Stadium,outdoors,grass,7,5.5,35.5,34.0,Under,8.0,26.0,Shedeur Sanders,Brock Purdy,Kevin Stefanski,Kyle Shanahan,2025_13_SF_CLE
+2025-12-07,Sunday,13:00,2025,REG,14,CLE,TEN,Home,0,Home,FirstEnergy Stadium,outdoors,grass,7,-4.5,33.5,60.0,Over,29.0,31.0,Shedeur Sanders,Cam Ward,Kevin Stefanski,Brian Callahan,2025_14_TEN_CLE
+2025-12-14,Sunday,13:00,2025,REG,15,CLE,CHI,Away,0,Home,Soldier Field,outdoors,grass,7,7.5,38.5,34.0,Under,3.0,31.0,Shedeur Sanders,Caleb Williams,Kevin Stefanski,Ben Johnson,2025_15_CLE_CHI
+2025-12-21,Sunday,13:00,2025,REG,16,CLE,BUF,Home,0,Home,FirstEnergy Stadium,outdoors,grass,7,10.5,41.5,43.0,Over,20.0,23.0,Shedeur Sanders,Josh Allen,Kevin Stefanski,Sean McDermott,2025_16_BUF_CLE
+2025-12-28,Sunday,13:00,2025,REG,17,CLE,PIT,Home,1,Home,FirstEnergy Stadium,outdoors,grass,7,4.5,35.5,19.0,Under,13.0,6.0,Shedeur Sanders,Aaron Rodgers,Kevin Stefanski,Mike Tomlin,2025_17_PIT_CLE
+2026-01-04,Sunday,13:00,2025,REG,18,CLE,CIN,Away,1,Home,Paycor Stadium,outdoors,fieldturf,7,9.5,47.5,38.0,Under,20.0,18.0,Shedeur Sanders,Joe Burrow,Kevin Stefanski,Zac Taylor,2025_18_CLE_CIN
+2025-09-04,Thursday,20:20,2025,REG,1,DAL,PHI,Away,1,Home,Lincoln Financial Field,outdoors,grass,7,8.5,47.5,44.0,Under,20.0,24.0,Dak Prescott,Jalen Hurts,Brian Schottenheimer,Nick Sirianni,2025_01_DAL_PHI
+2025-09-14,Sunday,13:00,2025,REG,2,DAL,NYG,Home,1,Home,AT&T Stadium,closed,matrixturf,10,-4.5,44.5,77.0,Over,40.0,37.0,Dak Prescott,Russell Wilson,Brian Schottenheimer,Brian Daboll,2025_02_NYG_DAL
+2025-09-21,Sunday,16:25,2025,REG,3,DAL,CHI,Away,0,Home,Soldier Field,outdoors,grass,7,-1.5,49.5,45.0,Under,14.0,31.0,Dak Prescott,Caleb Williams,Brian Schottenheimer,Ben Johnson,2025_03_DAL_CHI
+2025-09-28,Sunday,20:20,2025,REG,4,DAL,GB,Home,0,Home,AT&T Stadium,closed,matrixturf,7,7.0,47.5,80.0,Over,40.0,40.0,Dak Prescott,Jordan Love,Brian Schottenheimer,Matt LaFleur,2025_04_GB_DAL
+2025-10-05,Sunday,13:00,2025,REG,5,DAL,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,1.5,48.5,59.0,Over,37.0,22.0,Dak Prescott,Justin Fields,Brian Schottenheimer,Aaron Glenn,2025_05_DAL_NYJ
+2025-10-12,Sunday,13:00,2025,REG,6,DAL,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,7,-3.0,47.5,57.0,Over,27.0,30.0,Dak Prescott,Bryce Young,Brian Schottenheimer,Dave Canales,2025_06_DAL_CAR
+2025-10-19,Sunday,16:25,2025,REG,7,DAL,WAS,Home,1,Home,AT&T Stadium,closed,matrixturf,7,-1.5,54.5,66.0,Over,44.0,22.0,Dak Prescott,Jayden Daniels,Brian Schottenheimer,Dan Quinn,2025_07_WAS_DAL
+2025-10-26,Sunday,16:25,2025,REG,8,DAL,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,7,3.5,51.5,68.0,Over,24.0,44.0,Dak Prescott,Bo Nix,Brian Schottenheimer,Sean Payton,2025_08_DAL_DEN
+2025-11-03,Monday,20:15,2025,REG,9,DAL,ARI,Home,0,Home,AT&T Stadium,closed,matrixturf,8,-3.5,53.5,44.0,Under,17.0,27.0,Dak Prescott,Jacoby Brissett,Brian Schottenheimer,Jonathan Gannon,2025_09_ARI_DAL
+2025-11-17,Monday,20:15,2025,REG,11,DAL,LV,Away,0,Home,Allegiant Stadium,dome,grass,14,-3.5,48.5,49.0,Over,33.0,16.0,Dak Prescott,Geno Smith,Brian Schottenheimer,Pete Carroll,2025_11_DAL_LV
+2025-11-23,Sunday,16:25,2025,REG,12,DAL,PHI,Home,1,Home,AT&T Stadium,closed,matrixturf,6,3.0,47.5,45.0,Under,24.0,21.0,Dak Prescott,Jalen Hurts,Brian Schottenheimer,Nick Sirianni,2025_12_PHI_DAL
+2025-11-27,Thursday,16:30,2025,REG,13,DAL,KC,Home,0,Home,AT&T Stadium,closed,matrixturf,4,3.5,53.5,59.0,Over,31.0,28.0,Dak Prescott,Patrick Mahomes,Brian Schottenheimer,Andy Reid,2025_13_KC_DAL
+2025-12-04,Thursday,20:15,2025,REG,14,DAL,DET,Away,0,Home,Ford Field,dome,fieldturf,7,3.5,55.5,74.0,Over,30.0,44.0,Dak Prescott,Jared Goff,Brian Schottenheimer,Dan Campbell,2025_14_DAL_DET
+2025-12-14,Sunday,20:20,2025,REG,15,DAL,MIN,Home,0,Home,AT&T Stadium,closed,matrixturf,10,-5.5,47.5,60.0,Over,26.0,34.0,Dak Prescott,J.J. McCarthy,Brian Schottenheimer,Kevin O'Connell,2025_15_MIN_DAL
+2025-12-21,Sunday,13:00,2025,REG,16,DAL,LAC,Home,0,Home,AT&T Stadium,closed,matrixturf,7,-1.5,50.5,51.0,Over,17.0,34.0,Dak Prescott,Justin Herbert,Brian Schottenheimer,Jim Harbaugh,2025_16_LAC_DAL
+2025-12-25,Thursday,13:00,2025,REG,17,DAL,WAS,Away,1,Home,FedExField,outdoors,grass,4,-8.5,50.5,53.0,Over,30.0,23.0,Dak Prescott,Josh Johnson,Brian Schottenheimer,Dan Quinn,2025_17_DAL_WAS
+2026-01-04,Sunday,13:00,2025,REG,18,DAL,NYG,Away,1,Home,MetLife Stadium,outdoors,fieldturf,10,-3.0,50.5,51.0,Over,17.0,34.0,Dak Prescott,Jaxson Dart,Brian Schottenheimer,Brian Daboll,2025_18_DAL_NYG
+2025-09-07,Sunday,16:05,2025,REG,1,DEN,TEN,Home,0,Home,Empower Field at Mile High,outdoors,grass,7,-8.5,42.5,32.0,Under,20.0,12.0,Bo Nix,Cam Ward,Sean Payton,Brian Callahan,2025_01_TEN_DEN
+2025-09-14,Sunday,16:05,2025,REG,2,DEN,IND,Away,0,Home,Lucas Oil Stadium,closed,fieldturf,7,-2.5,43.5,57.0,Over,28.0,29.0,Bo Nix,Daniel Jones,Sean Payton,Shane Steichen,2025_02_DEN_IND
+2025-09-21,Sunday,16:05,2025,REG,3,DEN,LAC,Away,1,Home,SoFi Stadium,dome,matrixturf,7,2.5,45.5,43.0,Under,20.0,23.0,Bo Nix,Justin Herbert,Sean Payton,Jim Harbaugh,2025_03_DEN_LAC
+2025-09-29,Monday,20:15,2025,REG,4,DEN,CIN,Home,0,Home,Empower Field at Mile High,outdoors,grass,8,-7.5,44.5,31.0,Under,28.0,3.0,Bo Nix,Jake Browning,Sean Payton,Zac Taylor,2025_04_CIN_DEN
+2025-10-05,Sunday,13:00,2025,REG,5,DEN,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,6,3.5,44.5,38.0,Under,21.0,17.0,Bo Nix,Jalen Hurts,Sean Payton,Nick Sirianni,2025_05_DEN_PHI
+2025-10-12,Sunday,09:30,2025,REG,6,DEN,NYJ,Away,0,Neutral,MetLife Stadium,outdoors,grass,7,-7.5,43.5,24.0,Under,13.0,11.0,Bo Nix,Justin Fields,Sean Payton,Aaron Glenn,2025_06_DEN_NYJ
+2025-10-19,Sunday,16:05,2025,REG,7,DEN,NYG,Home,0,Home,Empower Field at Mile High,outdoors,grass,7,-7.5,39.5,65.0,Over,33.0,32.0,Bo Nix,Jaxson Dart,Sean Payton,Brian Daboll,2025_07_NYG_DEN
+2025-10-26,Sunday,16:25,2025,REG,8,DEN,DAL,Home,0,Home,Empower Field at Mile High,outdoors,grass,7,-3.5,51.5,68.0,Over,44.0,24.0,Bo Nix,Dak Prescott,Sean Payton,Brian Schottenheimer,2025_08_DAL_DEN
+2025-11-02,Sunday,13:00,2025,REG,9,DEN,HOU,Away,0,Home,NRG Stadium,closed,astroturf,7,1.5,40.5,33.0,Under,18.0,15.0,Bo Nix,C.J. Stroud,Sean Payton,DeMeco Ryans,2025_09_DEN_HOU
+2025-11-06,Thursday,20:15,2025,REG,10,DEN,LV,Home,1,Home,Empower Field at Mile High,outdoors,grass,4,-9.5,42.5,17.0,Under,10.0,7.0,Bo Nix,Geno Smith,Sean Payton,Pete Carroll,2025_10_LV_DEN
+2025-11-16,Sunday,16:25,2025,REG,11,DEN,KC,Home,1,Home,Empower Field at Mile High,outdoors,grass,10,3.5,44.5,41.0,Under,22.0,19.0,Bo Nix,Patrick Mahomes,Sean Payton,Andy Reid,2025_11_KC_DEN
+2025-11-30,Sunday,20:20,2025,REG,13,DEN,WAS,Away,0,Home,FedExField,outdoors,grass,14,-6.5,43.5,53.0,Over,27.0,26.0,Bo Nix,Marcus Mariota,Sean Payton,Dan Quinn,2025_13_DEN_WAS
+2025-12-07,Sunday,16:05,2025,REG,14,DEN,LV,Away,1,Home,Allegiant Stadium,dome,grass,7,-8.5,40.5,41.0,Over,24.0,17.0,Bo Nix,Geno Smith,Sean Payton,Pete Carroll,2025_14_DEN_LV
+2025-12-14,Sunday,16:25,2025,REG,15,DEN,GB,Home,0,Home,Empower Field at Mile High,outdoors,grass,7,1.5,42.5,60.0,Over,34.0,26.0,Bo Nix,Jordan Love,Sean Payton,Matt LaFleur,2025_15_GB_DEN
+2025-12-21,Sunday,16:05,2025,REG,16,DEN,JAX,Home,0,Home,Empower Field at Mile High,outdoors,grass,7,-3.5,46.5,54.0,Over,20.0,34.0,Bo Nix,Trevor Lawrence,Sean Payton,Liam Coen,2025_16_JAX_DEN
+2025-12-25,Thursday,20:15,2025,REG,17,DEN,KC,Away,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,4,-13.5,37.5,33.0,Under,20.0,13.0,Bo Nix,Chris Oladokun,Sean Payton,Andy Reid,2025_17_DEN_KC
+2026-01-04,Sunday,16:25,2025,REG,18,DEN,LAC,Home,1,Home,Empower Field at Mile High,outdoors,grass,10,-14.5,37.5,22.0,Under,19.0,3.0,Bo Nix,Trey Lance,Sean Payton,Jim Harbaugh,2025_18_LAC_DEN
+2026-01-17,Saturday,16:30,2025,DIV,20,DEN,BUF,Home,0,Home,Empower Field at Mile High,outdoors,grass,13,-1.5,45.5,63.0,Over,33.0,30.0,Bo Nix,Josh Allen,Sean Payton,Sean McDermott,2025_20_BUF_DEN
+2026-01-25,Sunday,15:00,2025,CON,21,DEN,NE,Home,0,Home,Empower Field at Mile High,outdoors,grass,8,3.5,43.5,17.0,Under,7.0,10.0,Jarrett Stidham,Drake Maye,Sean Payton,Mike Vrabel,2025_21_NE_DEN
+2025-09-07,Sunday,16:25,2025,REG,1,DET,GB,Away,1,Home,Lambeau Field,outdoors,grass,7,1.5,48.5,40.0,Under,13.0,27.0,Jared Goff,Jordan Love,Dan Campbell,Matt LaFleur,2025_01_DET_GB
+2025-09-14,Sunday,13:00,2025,REG,2,DET,CHI,Home,1,Home,Ford Field,dome,fieldturf,7,-6.0,46.5,73.0,Over,52.0,21.0,Jared Goff,Caleb Williams,Dan Campbell,Ben Johnson,2025_02_CHI_DET
+2025-09-22,Monday,20:15,2025,REG,3,DET,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,8,4.5,53.5,68.0,Over,38.0,30.0,Jared Goff,Lamar Jackson,Dan Campbell,John Harbaugh,2025_03_DET_BAL
+2025-09-28,Sunday,13:00,2025,REG,4,DET,CLE,Home,0,Home,Ford Field,dome,fieldturf,6,-10.0,44.5,44.0,Under,34.0,10.0,Jared Goff,Joe Flacco,Dan Campbell,Kevin Stefanski,2025_04_CLE_DET
+2025-10-05,Sunday,16:25,2025,REG,5,DET,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,7,-10.5,49.5,61.0,Over,37.0,24.0,Jared Goff,Jake Browning,Dan Campbell,Zac Taylor,2025_05_DET_CIN
+2025-10-12,Sunday,20:20,2025,REG,6,DET,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,2.5,51.5,47.0,Under,17.0,30.0,Jared Goff,Patrick Mahomes,Dan Campbell,Andy Reid,2025_06_DET_KC
+2025-10-20,Monday,19:00,2025,REG,7,DET,TB,Home,0,Home,Ford Field,dome,fieldturf,8,-6.0,54.5,33.0,Under,24.0,9.0,Jared Goff,Baker Mayfield,Dan Campbell,Todd Bowles,2025_07_TB_DET
+2025-11-02,Sunday,13:00,2025,REG,9,DET,MIN,Home,1,Home,Ford Field,dome,fieldturf,13,-9.5,47.5,51.0,Over,24.0,27.0,Jared Goff,J.J. McCarthy,Dan Campbell,Kevin O'Connell,2025_09_MIN_DET
+2025-11-09,Sunday,16:25,2025,REG,10,DET,WAS,Away,0,Home,FedExField,outdoors,grass,7,-8.5,49.5,66.0,Over,44.0,22.0,Jared Goff,Marcus Mariota,Dan Campbell,Dan Quinn,2025_10_DET_WAS
+2025-11-16,Sunday,20:20,2025,REG,11,DET,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,7,2.5,46.5,25.0,Under,9.0,16.0,Jared Goff,Jalen Hurts,Dan Campbell,Nick Sirianni,2025_11_DET_PHI
+2025-11-23,Sunday,13:00,2025,REG,12,DET,NYG,Home,0,Home,Ford Field,dome,fieldturf,7,-14.0,50.5,61.0,Over,34.0,27.0,Jared Goff,Jameis Winston,Dan Campbell,Brian Daboll,2025_12_NYG_DET
+2025-11-27,Thursday,13:00,2025,REG,13,DET,GB,Home,1,Home,Ford Field,dome,fieldturf,4,-2.5,48.5,55.0,Over,24.0,31.0,Jared Goff,Jordan Love,Dan Campbell,Matt LaFleur,2025_13_GB_DET
+2025-12-04,Thursday,20:15,2025,REG,14,DET,DAL,Home,0,Home,Ford Field,dome,fieldturf,7,-3.5,55.5,74.0,Over,44.0,30.0,Jared Goff,Dak Prescott,Dan Campbell,Brian Schottenheimer,2025_14_DAL_DET
+2025-12-14,Sunday,16:25,2025,REG,15,DET,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,10,5.5,54.5,75.0,Over,34.0,41.0,Jared Goff,Matthew Stafford,Dan Campbell,Sean McVay,2025_15_DET_LA
+2025-12-21,Sunday,16:25,2025,REG,16,DET,PIT,Home,0,Home,Ford Field,dome,fieldturf,7,-7.5,52.5,53.0,Over,24.0,29.0,Jared Goff,Aaron Rodgers,Dan Campbell,Mike Tomlin,2025_16_PIT_DET
+2025-12-25,Thursday,16:30,2025,REG,17,DET,MIN,Away,1,Home,U.S. Bank Stadium,dome,sportturf,4,-7.0,45.5,33.0,Under,10.0,23.0,Jared Goff,Max Brosmer,Dan Campbell,Kevin O'Connell,2025_17_DET_MIN
+2026-01-04,Sunday,16:25,2025,REG,18,DET,CHI,Away,1,Home,Soldier Field,outdoors,grass,10,3.5,51.5,35.0,Under,19.0,16.0,Jared Goff,Caleb Williams,Dan Campbell,Ben Johnson,2025_18_DET_CHI
+2025-09-07,Sunday,16:25,2025,REG,1,GB,DET,Home,1,Home,Lambeau Field,outdoors,grass,7,-1.5,48.5,40.0,Under,27.0,13.0,Jordan Love,Jared Goff,Matt LaFleur,Dan Campbell,2025_01_DET_GB
+2025-09-11,Thursday,20:15,2025,REG,2,GB,WAS,Home,0,Home,Lambeau Field,outdoors,grass,4,-3.5,48.5,45.0,Under,27.0,18.0,Jordan Love,Jayden Daniels,Matt LaFleur,Dan Quinn,2025_02_WAS_GB
+2025-09-21,Sunday,13:00,2025,REG,3,GB,CLE,Away,0,Home,FirstEnergy Stadium,outdoors,grass,10,-8.5,41.5,23.0,Under,10.0,13.0,Jordan Love,Joe Flacco,Matt LaFleur,Kevin Stefanski,2025_03_GB_CLE
+2025-09-28,Sunday,20:20,2025,REG,4,GB,DAL,Away,0,Home,AT&T Stadium,closed,matrixturf,7,-7.0,47.5,80.0,Over,40.0,40.0,Jordan Love,Dak Prescott,Matt LaFleur,Brian Schottenheimer,2025_04_GB_DAL
+2025-10-12,Sunday,16:25,2025,REG,6,GB,CIN,Home,0,Home,Lambeau Field,outdoors,grass,14,-14.0,44.5,45.0,Over,27.0,18.0,Jordan Love,Joe Flacco,Matt LaFleur,Zac Taylor,2025_06_CIN_GB
+2025-10-19,Sunday,16:25,2025,REG,7,GB,ARI,Away,0,Home,State Farm Stadium,closed,grass,7,-7.0,44.5,50.0,Over,27.0,23.0,Jordan Love,Jacoby Brissett,Matt LaFleur,Jonathan Gannon,2025_07_GB_ARI
+2025-10-26,Sunday,20:20,2025,REG,8,GB,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,7,-3.0,46.5,60.0,Over,35.0,25.0,Jordan Love,Aaron Rodgers,Matt LaFleur,Mike Tomlin,2025_08_GB_PIT
+2025-11-02,Sunday,13:00,2025,REG,9,GB,CAR,Home,0,Home,Lambeau Field,outdoors,grass,7,-12.5,43.5,29.0,Under,13.0,16.0,Jordan Love,Bryce Young,Matt LaFleur,Dave Canales,2025_09_CAR_GB
+2025-11-10,Monday,20:15,2025,REG,10,GB,PHI,Home,0,Home,Lambeau Field,outdoors,grass,8,-1.5,45.5,17.0,Under,7.0,10.0,Jordan Love,Jalen Hurts,Matt LaFleur,Nick Sirianni,2025_10_PHI_GB
+2025-11-16,Sunday,13:00,2025,REG,11,GB,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,6,-7.5,41.5,47.0,Over,27.0,20.0,Jordan Love,Jameis Winston,Matt LaFleur,Brian Daboll,2025_11_GB_NYG
+2025-11-23,Sunday,13:00,2025,REG,12,GB,MIN,Home,1,Home,Lambeau Field,outdoors,grass,7,-6.5,41.5,29.0,Under,23.0,6.0,Jordan Love,J.J. McCarthy,Matt LaFleur,Kevin O'Connell,2025_12_MIN_GB
+2025-11-27,Thursday,13:00,2025,REG,13,GB,DET,Away,1,Home,Ford Field,dome,fieldturf,4,2.5,48.5,55.0,Over,31.0,24.0,Jordan Love,Jared Goff,Matt LaFleur,Dan Campbell,2025_13_GB_DET
+2025-12-07,Sunday,16:25,2025,REG,14,GB,CHI,Home,1,Home,Lambeau Field,outdoors,grass,10,-6.5,44.5,49.0,Over,28.0,21.0,Jordan Love,Caleb Williams,Matt LaFleur,Ben Johnson,2025_14_CHI_GB
+2025-12-14,Sunday,16:25,2025,REG,15,GB,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,7,-1.5,42.5,60.0,Over,26.0,34.0,Jordan Love,Bo Nix,Matt LaFleur,Sean Payton,2025_15_GB_DEN
+2025-12-20,Saturday,20:20,2025,REG,16,GB,CHI,Away,1,Home,Soldier Field,outdoors,grass,6,1.5,45.5,38.0,Under,16.0,22.0,Jordan Love,Caleb Williams,Matt LaFleur,Ben Johnson,2025_16_GB_CHI
+2025-12-27,Saturday,20:00,2025,REG,17,GB,BAL,Home,0,Home,Lambeau Field,outdoors,grass,7,-2.5,38.5,65.0,Over,24.0,41.0,Malik Willis,Tyler Huntley,Matt LaFleur,John Harbaugh,2025_17_BAL_GB
+2026-01-04,Sunday,13:00,2025,REG,18,GB,MIN,Away,1,Home,U.S. Bank Stadium,dome,sportturf,8,12.5,37.5,19.0,Under,3.0,16.0,Clayton Tune,J.J. McCarthy,Matt LaFleur,Kevin O'Connell,2025_18_GB_MIN
+2026-01-10,Saturday,20:00,2025,WC,19,GB,CHI,Away,1,Home,Soldier Field,outdoors,grass,6,-2.5,45.5,58.0,Over,27.0,31.0,Jordan Love,Caleb Williams,Matt LaFleur,Ben Johnson,2025_19_GB_CHI
+2025-09-07,Sunday,16:25,2025,REG,1,HOU,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,7,3.5,43.5,23.0,Under,9.0,14.0,C.J. Stroud,Matthew Stafford,DeMeco Ryans,Sean McVay,2025_01_HOU_LA
+2025-09-15,Monday,19:00,2025,REG,2,HOU,TB,Home,0,Home,NRG Stadium,closed,astroturf,8,-2.5,42.5,39.0,Under,19.0,20.0,C.J. Stroud,Baker Mayfield,DeMeco Ryans,Todd Bowles,2025_02_TB_HOU
+2025-09-21,Sunday,13:00,2025,REG,3,HOU,JAX,Away,1,Home,TIAA Bank Stadium,outdoors,grass,6,1.5,43.5,27.0,Under,10.0,17.0,C.J. Stroud,Trevor Lawrence,DeMeco Ryans,Liam Coen,2025_03_HOU_JAX
+2025-09-28,Sunday,13:00,2025,REG,4,HOU,TEN,Home,1,Home,NRG Stadium,closed,astroturf,7,-7.5,39.5,26.0,Under,26.0,0.0,C.J. Stroud,Cam Ward,DeMeco Ryans,Brian Callahan,2025_04_TEN_HOU
+2025-10-05,Sunday,13:00,2025,REG,5,HOU,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,7,-2.5,41.5,54.0,Over,44.0,10.0,C.J. Stroud,Cooper Rush,DeMeco Ryans,John Harbaugh,2025_05_HOU_BAL
+2025-10-20,Monday,22:00,2025,REG,7,HOU,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,15,3.0,41.5,46.0,Over,19.0,27.0,C.J. Stroud,Sam Darnold,DeMeco Ryans,Mike Macdonald,2025_07_HOU_SEA
+2025-10-26,Sunday,13:00,2025,REG,8,HOU,SF,Home,0,Home,NRG Stadium,closed,astroturf,6,-2.5,41.5,41.0,Under,26.0,15.0,C.J. Stroud,Mac Jones,DeMeco Ryans,Kyle Shanahan,2025_08_SF_HOU
+2025-11-02,Sunday,13:00,2025,REG,9,HOU,DEN,Home,0,Home,NRG Stadium,closed,astroturf,7,-1.5,40.5,33.0,Under,15.0,18.0,C.J. Stroud,Bo Nix,DeMeco Ryans,Sean Payton,2025_09_DEN_HOU
+2025-11-09,Sunday,13:00,2025,REG,10,HOU,JAX,Home,1,Home,NRG Stadium,closed,astroturf,7,1.5,37.5,65.0,Over,36.0,29.0,Davis Mills,Trevor Lawrence,DeMeco Ryans,Liam Coen,2025_10_JAX_HOU
+2025-11-16,Sunday,13:00,2025,REG,11,HOU,TEN,Away,1,Home,Nissan Stadium,outdoors,grass,7,-5.5,37.5,29.0,Under,16.0,13.0,Davis Mills,Cam Ward,DeMeco Ryans,Brian Callahan,2025_11_HOU_TEN
+2025-11-20,Thursday,20:15,2025,REG,12,HOU,BUF,Home,0,Home,NRG Stadium,closed,astroturf,4,5.5,43.5,42.0,Under,23.0,19.0,Davis Mills,Josh Allen,DeMeco Ryans,Sean McDermott,2025_12_BUF_HOU
+2025-11-30,Sunday,13:00,2025,REG,13,HOU,IND,Away,1,Home,Lucas Oil Stadium,closed,fieldturf,10,3.0,44.5,36.0,Under,20.0,16.0,C.J. Stroud,Daniel Jones,DeMeco Ryans,Shane Steichen,2025_13_HOU_IND
+2025-12-07,Sunday,20:20,2025,REG,14,HOU,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,4.5,41.5,30.0,Under,20.0,10.0,C.J. Stroud,Patrick Mahomes,DeMeco Ryans,Andy Reid,2025_14_HOU_KC
+2025-12-14,Sunday,13:00,2025,REG,15,HOU,ARI,Home,0,Home,NRG Stadium,closed,astroturf,7,-10.5,42.5,60.0,Over,40.0,20.0,C.J. Stroud,Jacoby Brissett,DeMeco Ryans,Jonathan Gannon,2025_15_ARI_HOU
+2025-12-21,Sunday,16:25,2025,REG,16,HOU,LV,Home,0,Home,NRG Stadium,closed,astroturf,7,-14.5,39.5,44.0,Over,23.0,21.0,C.J. Stroud,Geno Smith,DeMeco Ryans,Pete Carroll,2025_16_LV_HOU
+2025-12-27,Saturday,16:30,2025,REG,17,HOU,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,6,1.5,40.5,36.0,Under,20.0,16.0,C.J. Stroud,Justin Herbert,DeMeco Ryans,Jim Harbaugh,2025_17_HOU_LAC
+2026-01-04,Sunday,13:00,2025,REG,18,HOU,IND,Home,1,Home,NRG Stadium,closed,astroturf,8,-9.5,37.5,68.0,Over,38.0,30.0,C.J. Stroud,Riley Leonard,DeMeco Ryans,Shane Steichen,2025_18_IND_HOU
+2026-01-12,Monday,20:00,2025,WC,19,HOU,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,8,-3.0,38.5,36.0,Under,30.0,6.0,C.J. Stroud,Aaron Rodgers,DeMeco Ryans,Mike Tomlin,2025_19_HOU_PIT
+2026-01-18,Sunday,15:00,2025,DIV,20,HOU,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,6,3.0,40.5,44.0,Over,16.0,28.0,C.J. Stroud,Drake Maye,DeMeco Ryans,Mike Vrabel,2025_20_HOU_NE
+2025-09-07,Sunday,13:00,2025,REG,1,IND,MIA,Home,0,Home,Lucas Oil Stadium,closed,fieldturf,7,-1.5,47.5,41.0,Under,33.0,8.0,Daniel Jones,Tua Tagovailoa,Shane Steichen,Mike McDaniel,2025_01_MIA_IND
+2025-09-14,Sunday,16:05,2025,REG,2,IND,DEN,Home,0,Home,Lucas Oil Stadium,closed,fieldturf,7,2.5,43.5,57.0,Over,29.0,28.0,Daniel Jones,Bo Nix,Shane Steichen,Sean Payton,2025_02_DEN_IND
+2025-09-21,Sunday,13:00,2025,REG,3,IND,TEN,Away,1,Home,Nissan Stadium,outdoors,grass,7,-6.0,43.5,61.0,Over,41.0,20.0,Daniel Jones,Cam Ward,Shane Steichen,Brian Callahan,2025_03_IND_TEN
+2025-09-28,Sunday,16:05,2025,REG,4,IND,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,7,3.5,49.5,47.0,Under,20.0,27.0,Daniel Jones,Matthew Stafford,Shane Steichen,Sean McVay,2025_04_IND_LA
+2025-10-05,Sunday,13:00,2025,REG,5,IND,LV,Home,0,Home,Lucas Oil Stadium,closed,fieldturf,7,-7.0,46.5,46.0,Under,40.0,6.0,Daniel Jones,Geno Smith,Shane Steichen,Pete Carroll,2025_05_LV_IND
+2025-10-12,Sunday,13:00,2025,REG,6,IND,ARI,Home,0,Home,Lucas Oil Stadium,closed,fieldturf,7,-8.5,46.5,58.0,Over,31.0,27.0,Daniel Jones,Jacoby Brissett,Shane Steichen,Jonathan Gannon,2025_06_ARI_IND
+2025-10-19,Sunday,16:05,2025,REG,7,IND,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,7,2.5,48.5,62.0,Over,38.0,24.0,Daniel Jones,Justin Herbert,Shane Steichen,Jim Harbaugh,2025_07_IND_LAC
+2025-10-26,Sunday,16:25,2025,REG,8,IND,TEN,Home,1,Home,Lucas Oil Stadium,closed,fieldturf,7,-15.5,47.5,52.0,Over,38.0,14.0,Daniel Jones,Cam Ward,Shane Steichen,Brian Callahan,2025_08_TEN_IND
+2025-11-02,Sunday,13:00,2025,REG,9,IND,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,7,-3.5,51.5,47.0,Under,20.0,27.0,Daniel Jones,Aaron Rodgers,Shane Steichen,Mike Tomlin,2025_09_IND_PIT
+2025-11-09,Sunday,09:30,2025,REG,10,IND,ATL,Home,0,Neutral,Lucas Oil Stadium,closed,grass,7,-6.5,48.5,56.0,Over,31.0,25.0,Daniel Jones,Michael Penix,Shane Steichen,Raheem Morris,2025_10_ATL_IND
+2025-11-23,Sunday,13:00,2025,REG,12,IND,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,14,3.5,50.5,43.0,Under,20.0,23.0,Daniel Jones,Patrick Mahomes,Shane Steichen,Andy Reid,2025_12_IND_KC
+2025-11-30,Sunday,13:00,2025,REG,13,IND,HOU,Home,1,Home,Lucas Oil Stadium,closed,fieldturf,7,-3.0,44.5,36.0,Under,16.0,20.0,Daniel Jones,C.J. Stroud,Shane Steichen,DeMeco Ryans,2025_13_HOU_IND
+2025-12-07,Sunday,13:00,2025,REG,14,IND,JAX,Away,1,Home,TIAA Bank Stadium,outdoors,grass,7,-2.5,44.5,55.0,Over,19.0,36.0,Daniel Jones,Trevor Lawrence,Shane Steichen,Liam Coen,2025_14_IND_JAX
+2025-12-14,Sunday,16:25,2025,REG,15,IND,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,7,13.5,41.5,34.0,Under,16.0,18.0,Philip Rivers,Sam Darnold,Shane Steichen,Mike Macdonald,2025_15_IND_SEA
+2025-12-22,Monday,20:15,2025,REG,16,IND,SF,Home,0,Home,Lucas Oil Stadium,closed,fieldturf,8,4.5,46.5,75.0,Over,27.0,48.0,Philip Rivers,Brock Purdy,Shane Steichen,Kyle Shanahan,2025_16_SF_IND
+2025-12-28,Sunday,13:00,2025,REG,17,IND,JAX,Home,1,Home,Lucas Oil Stadium,closed,fieldturf,6,3.5,48.5,40.0,Under,17.0,23.0,Philip Rivers,Trevor Lawrence,Shane Steichen,Liam Coen,2025_17_JAX_IND
+2026-01-04,Sunday,13:00,2025,REG,18,IND,HOU,Away,1,Home,NRG Stadium,closed,astroturf,7,9.5,37.5,68.0,Over,30.0,38.0,Riley Leonard,C.J. Stroud,Shane Steichen,DeMeco Ryans,2025_18_IND_HOU
+2025-09-07,Sunday,13:00,2025,REG,1,JAX,CAR,Home,0,Home,TIAA Bank Stadium,outdoors,grass,7,-4.5,45.5,36.0,Under,26.0,10.0,Trevor Lawrence,Bryce Young,Liam Coen,Dave Canales,2025_01_CAR_JAX
+2025-09-14,Sunday,13:00,2025,REG,2,JAX,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,7,3.5,49.5,58.0,Over,27.0,31.0,Trevor Lawrence,Joe Burrow,Liam Coen,Zac Taylor,2025_02_JAX_CIN
+2025-09-21,Sunday,13:00,2025,REG,3,JAX,HOU,Home,1,Home,TIAA Bank Stadium,outdoors,grass,7,-1.5,43.5,27.0,Under,17.0,10.0,Trevor Lawrence,C.J. Stroud,Liam Coen,DeMeco Ryans,2025_03_HOU_JAX
+2025-09-28,Sunday,16:05,2025,REG,4,JAX,SF,Away,0,Home,Levi's Stadium,outdoors,grass,7,3.5,45.5,47.0,Over,26.0,21.0,Trevor Lawrence,Brock Purdy,Liam Coen,Kyle Shanahan,2025_04_JAX_SF
+2025-10-06,Monday,20:15,2025,REG,5,JAX,KC,Home,0,Home,TIAA Bank Stadium,outdoors,grass,8,3.5,45.5,59.0,Over,31.0,28.0,Trevor Lawrence,Patrick Mahomes,Liam Coen,Andy Reid,2025_05_KC_JAX
+2025-10-12,Sunday,13:00,2025,REG,6,JAX,SEA,Home,0,Home,TIAA Bank Stadium,outdoors,grass,6,1.5,47.5,32.0,Under,12.0,20.0,Trevor Lawrence,Sam Darnold,Liam Coen,Mike Macdonald,2025_06_SEA_JAX
+2025-10-19,Sunday,09:30,2025,REG,7,JAX,LA,Home,0,Neutral,TIAA Bank Stadium,outdoors,grass,7,3.0,44.5,42.0,Under,7.0,35.0,Trevor Lawrence,Matthew Stafford,Liam Coen,Sean McVay,2025_07_LA_JAX
+2025-11-02,Sunday,16:05,2025,REG,9,JAX,LV,Away,0,Home,Allegiant Stadium,dome,grass,14,-2.5,43.5,59.0,Over,30.0,29.0,Trevor Lawrence,Geno Smith,Liam Coen,Pete Carroll,2025_09_JAX_LV
+2025-11-09,Sunday,13:00,2025,REG,10,JAX,HOU,Away,1,Home,NRG Stadium,closed,astroturf,7,-1.5,37.5,65.0,Over,29.0,36.0,Trevor Lawrence,Davis Mills,Liam Coen,DeMeco Ryans,2025_10_JAX_HOU
+2025-11-16,Sunday,13:00,2025,REG,11,JAX,LAC,Home,0,Home,TIAA Bank Stadium,outdoors,grass,7,3.0,43.5,41.0,Under,35.0,6.0,Trevor Lawrence,Justin Herbert,Liam Coen,Jim Harbaugh,2025_11_LAC_JAX
+2025-11-23,Sunday,16:05,2025,REG,12,JAX,ARI,Away,0,Home,State Farm Stadium,closed,grass,7,-2.5,47.5,51.0,Over,27.0,24.0,Trevor Lawrence,Jacoby Brissett,Liam Coen,Jonathan Gannon,2025_12_JAX_ARI
+2025-11-30,Sunday,13:00,2025,REG,13,JAX,TEN,Away,1,Home,Nissan Stadium,outdoors,grass,7,-6.0,42.5,28.0,Under,25.0,3.0,Trevor Lawrence,Cam Ward,Liam Coen,Brian Callahan,2025_13_JAX_TEN
+2025-12-07,Sunday,13:00,2025,REG,14,JAX,IND,Home,1,Home,TIAA Bank Stadium,outdoors,grass,7,2.5,44.5,55.0,Over,36.0,19.0,Trevor Lawrence,Daniel Jones,Liam Coen,Shane Steichen,2025_14_IND_JAX
+2025-12-14,Sunday,13:00,2025,REG,15,JAX,NYJ,Home,0,Home,TIAA Bank Stadium,outdoors,grass,7,-13.5,40.5,68.0,Over,48.0,20.0,Trevor Lawrence,Brady Cook,Liam Coen,Aaron Glenn,2025_15_NYJ_JAX
+2025-12-21,Sunday,16:05,2025,REG,16,JAX,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,7,3.5,46.5,54.0,Over,34.0,20.0,Trevor Lawrence,Bo Nix,Liam Coen,Sean Payton,2025_16_JAX_DEN
+2025-12-28,Sunday,13:00,2025,REG,17,JAX,IND,Away,1,Home,Lucas Oil Stadium,closed,fieldturf,7,-3.5,48.5,40.0,Under,23.0,17.0,Trevor Lawrence,Philip Rivers,Liam Coen,Shane Steichen,2025_17_JAX_IND
+2026-01-04,Sunday,13:00,2025,REG,18,JAX,TEN,Home,1,Home,TIAA Bank Stadium,outdoors,grass,7,-12.5,46.5,48.0,Over,41.0,7.0,Trevor Lawrence,Cam Ward,Liam Coen,Brian Callahan,2025_18_TEN_JAX
+2026-01-11,Sunday,13:00,2025,WC,19,JAX,BUF,Home,0,Home,TIAA Bank Stadium,outdoors,grass,7,-1.5,51.5,51.0,Under,24.0,27.0,Trevor Lawrence,Josh Allen,Liam Coen,Sean McDermott,2025_19_BUF_JAX
+2025-09-05,Friday,20:00,2025,REG,1,KC,LAC,Away,1,Neutral,SoFi Stadium,dome,,7,-3.0,47.5,48.0,Over,21.0,27.0,Patrick Mahomes,Justin Herbert,Andy Reid,Jim Harbaugh,2025_01_KC_LAC
+2025-09-14,Sunday,16:25,2025,REG,2,KC,PHI,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,9,1.5,46.5,37.0,Under,17.0,20.0,Patrick Mahomes,Jalen Hurts,Andy Reid,Nick Sirianni,2025_02_PHI_KC
+2025-09-21,Sunday,20:20,2025,REG,3,KC,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,-6.0,44.5,31.0,Under,22.0,9.0,Patrick Mahomes,Russell Wilson,Andy Reid,Brian Daboll,2025_03_KC_NYG
+2025-09-28,Sunday,16:25,2025,REG,4,KC,BAL,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,2.5,48.5,57.0,Over,37.0,20.0,Patrick Mahomes,Lamar Jackson,Andy Reid,John Harbaugh,2025_04_BAL_KC
+2025-10-06,Monday,20:15,2025,REG,5,KC,JAX,Away,0,Home,TIAA Bank Stadium,outdoors,grass,8,-3.5,45.5,59.0,Over,28.0,31.0,Patrick Mahomes,Trevor Lawrence,Andy Reid,Liam Coen,2025_05_KC_JAX
+2025-10-12,Sunday,20:20,2025,REG,6,KC,DET,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,6,-2.5,51.5,47.0,Under,30.0,17.0,Patrick Mahomes,Jared Goff,Andy Reid,Dan Campbell,2025_06_DET_KC
+2025-10-19,Sunday,13:00,2025,REG,7,KC,LV,Home,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,-13.5,44.5,31.0,Under,31.0,0.0,Patrick Mahomes,Geno Smith,Andy Reid,Pete Carroll,2025_07_LV_KC
+2025-10-27,Monday,20:15,2025,REG,8,KC,WAS,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,8,-10.5,48.5,35.0,Under,28.0,7.0,Patrick Mahomes,Jayden Daniels,Andy Reid,Dan Quinn,2025_08_WAS_KC
+2025-11-02,Sunday,16:25,2025,REG,9,KC,BUF,Away,0,Home,New Era Field,outdoors,a_turf,6,-2.5,53.5,49.0,Under,21.0,28.0,Patrick Mahomes,Josh Allen,Andy Reid,Sean McDermott,2025_09_KC_BUF
+2025-11-16,Sunday,16:25,2025,REG,11,KC,DEN,Away,1,Home,Empower Field at Mile High,outdoors,grass,14,-3.5,44.5,41.0,Under,19.0,22.0,Patrick Mahomes,Bo Nix,Andy Reid,Sean Payton,2025_11_KC_DEN
+2025-11-23,Sunday,13:00,2025,REG,12,KC,IND,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,-3.5,50.5,43.0,Under,23.0,20.0,Patrick Mahomes,Daniel Jones,Andy Reid,Shane Steichen,2025_12_IND_KC
+2025-11-27,Thursday,16:30,2025,REG,13,KC,DAL,Away,0,Home,AT&T Stadium,closed,matrixturf,4,-3.5,53.5,59.0,Over,28.0,31.0,Patrick Mahomes,Dak Prescott,Andy Reid,Brian Schottenheimer,2025_13_KC_DAL
+2025-12-07,Sunday,20:20,2025,REG,14,KC,HOU,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,10,-4.5,41.5,30.0,Under,10.0,20.0,Patrick Mahomes,C.J. Stroud,Andy Reid,DeMeco Ryans,2025_14_HOU_KC
+2025-12-14,Sunday,13:00,2025,REG,15,KC,LAC,Home,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,-5.5,41.5,29.0,Under,13.0,16.0,Patrick Mahomes,Justin Herbert,Andy Reid,Jim Harbaugh,2025_15_LAC_KC
+2025-12-21,Sunday,13:00,2025,REG,16,KC,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,-3.5,37.5,35.0,Under,9.0,26.0,Gardner Minshew,Cam Ward,Andy Reid,Brian Callahan,2025_16_KC_TEN
+2025-12-25,Thursday,20:15,2025,REG,17,KC,DEN,Home,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,4,13.5,37.5,33.0,Under,13.0,20.0,Chris Oladokun,Bo Nix,Andy Reid,Sean Payton,2025_17_DEN_KC
+2026-01-04,Sunday,16:25,2025,REG,18,KC,LV,Away,1,Home,Allegiant Stadium,dome,grass,10,-3.5,36.5,26.0,Under,12.0,14.0,Chris Oladokun,Kenny Pickett,Andy Reid,Pete Carroll,2025_18_KC_LV
+2025-09-07,Sunday,16:25,2025,REG,1,LA,HOU,Home,0,Home,SoFi Stadium,dome,matrixturf,7,-3.5,43.5,23.0,Under,14.0,9.0,Matthew Stafford,C.J. Stroud,Sean McVay,DeMeco Ryans,2025_01_HOU_LA
+2025-09-14,Sunday,13:00,2025,REG,2,LA,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,-5.5,41.5,52.0,Over,33.0,19.0,Matthew Stafford,Cam Ward,Sean McVay,Brian Callahan,2025_02_LA_TEN
+2025-09-21,Sunday,13:00,2025,REG,3,LA,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,7,3.5,45.5,59.0,Over,26.0,33.0,Matthew Stafford,Jalen Hurts,Sean McVay,Nick Sirianni,2025_03_LA_PHI
+2025-09-28,Sunday,16:05,2025,REG,4,LA,IND,Home,0,Home,SoFi Stadium,dome,matrixturf,7,-3.5,49.5,47.0,Under,27.0,20.0,Matthew Stafford,Daniel Jones,Sean McVay,Shane Steichen,2025_04_IND_LA
+2025-10-02,Thursday,20:15,2025,REG,5,LA,SF,Home,1,Home,SoFi Stadium,dome,matrixturf,4,-8.5,43.5,49.0,Over,23.0,26.0,Matthew Stafford,Mac Jones,Sean McVay,Kyle Shanahan,2025_05_SF_LA
+2025-10-12,Sunday,13:00,2025,REG,6,LA,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,10,-7.0,43.5,20.0,Under,17.0,3.0,Matthew Stafford,Cooper Rush,Sean McVay,John Harbaugh,2025_06_LA_BAL
+2025-10-19,Sunday,09:30,2025,REG,7,LA,JAX,Away,0,Neutral,TIAA Bank Stadium,outdoors,grass,7,-3.0,44.5,42.0,Under,35.0,7.0,Matthew Stafford,Trevor Lawrence,Sean McVay,Liam Coen,2025_07_LA_JAX
+2025-11-02,Sunday,16:05,2025,REG,9,LA,NO,Home,0,Home,SoFi Stadium,dome,matrixturf,14,-14.0,44.5,44.0,Under,34.0,10.0,Matthew Stafford,Tyler Shough,Sean McVay,Kellen Moore,2025_09_NO_LA
+2025-11-09,Sunday,16:25,2025,REG,10,LA,SF,Away,1,Home,Levi's Stadium,outdoors,grass,7,-5.5,49.5,68.0,Over,42.0,26.0,Matthew Stafford,Mac Jones,Sean McVay,Kyle Shanahan,2025_10_LA_SF
+2025-11-16,Sunday,16:05,2025,REG,11,LA,SEA,Home,1,Home,SoFi Stadium,dome,matrixturf,7,-3.0,49.5,40.0,Under,21.0,19.0,Matthew Stafford,Sam Darnold,Sean McVay,Mike Macdonald,2025_11_SEA_LA
+2025-11-23,Sunday,20:20,2025,REG,12,LA,TB,Home,0,Home,SoFi Stadium,dome,matrixturf,7,-7.0,49.5,41.0,Under,34.0,7.0,Matthew Stafford,Baker Mayfield,Sean McVay,Todd Bowles,2025_12_TB_LA
+2025-11-30,Sunday,13:00,2025,REG,13,LA,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,7,-10.0,44.5,59.0,Over,28.0,31.0,Matthew Stafford,Bryce Young,Sean McVay,Dave Canales,2025_13_LA_CAR
+2025-12-07,Sunday,16:25,2025,REG,14,LA,ARI,Away,1,Home,State Farm Stadium,closed,grass,7,-9.5,49.5,62.0,Over,45.0,17.0,Matthew Stafford,Jacoby Brissett,Sean McVay,Jonathan Gannon,2025_14_LA_ARI
+2025-12-14,Sunday,16:25,2025,REG,15,LA,DET,Home,0,Home,SoFi Stadium,dome,matrixturf,7,-5.5,54.5,75.0,Over,41.0,34.0,Matthew Stafford,Jared Goff,Sean McVay,Dan Campbell,2025_15_DET_LA
+2025-12-18,Thursday,20:15,2025,REG,16,LA,SEA,Away,1,Home,Lumen Field,outdoors,fieldturf,4,1.5,42.5,75.0,Over,37.0,38.0,Matthew Stafford,Sam Darnold,Sean McVay,Mike Macdonald,2025_16_LA_SEA
+2025-12-29,Monday,20:15,2025,REG,17,LA,ATL,Away,0,Home,Mercedes-Benz Stadium,closed,fieldturf,11,-7.5,48.5,51.0,Over,24.0,27.0,Matthew Stafford,Kirk Cousins,Sean McVay,Raheem Morris,2025_17_LA_ATL
+2026-01-04,Sunday,16:25,2025,REG,18,LA,ARI,Home,1,Home,SoFi Stadium,dome,matrixturf,6,-14.5,49.5,57.0,Over,37.0,20.0,Matthew Stafford,Jacoby Brissett,Sean McVay,Jonathan Gannon,2025_18_ARI_LA
+2026-01-10,Saturday,16:30,2025,WC,19,LA,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,6,-10.0,44.5,65.0,Over,34.0,31.0,Matthew Stafford,Bryce Young,Sean McVay,Dave Canales,2025_19_LA_CAR
+2026-01-18,Sunday,18:30,2025,DIV,20,LA,CHI,Away,0,Home,Soldier Field,outdoors,grass,8,-3.5,49.5,37.0,Under,20.0,17.0,Matthew Stafford,Caleb Williams,Sean McVay,Ben Johnson,2025_20_LA_CHI
+2026-01-25,Sunday,18:30,2025,CON,21,LA,SEA,Away,1,Home,Lumen Field,outdoors,fieldturf,7,2.5,45.5,58.0,Over,27.0,31.0,Matthew Stafford,Sam Darnold,Sean McVay,Mike Macdonald,2025_21_LA_SEA
+2025-09-05,Friday,20:00,2025,REG,1,LAC,KC,Home,1,Neutral,SoFi Stadium,dome,,7,3.0,47.5,48.0,Over,27.0,21.0,Justin Herbert,Patrick Mahomes,Jim Harbaugh,Andy Reid,2025_01_KC_LAC
+2025-09-15,Monday,22:00,2025,REG,2,LAC,LV,Away,1,Home,Allegiant Stadium,dome,grass,10,-3.5,46.5,29.0,Under,20.0,9.0,Justin Herbert,Geno Smith,Jim Harbaugh,Pete Carroll,2025_02_LAC_LV
+2025-09-21,Sunday,16:05,2025,REG,3,LAC,DEN,Home,1,Home,SoFi Stadium,dome,matrixturf,6,-2.5,45.5,43.0,Under,23.0,20.0,Justin Herbert,Bo Nix,Jim Harbaugh,Sean Payton,2025_03_DEN_LAC
+2025-09-28,Sunday,13:00,2025,REG,4,LAC,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,-6.0,43.5,39.0,Under,18.0,21.0,Justin Herbert,Jaxson Dart,Jim Harbaugh,Brian Daboll,2025_04_LAC_NYG
+2025-10-05,Sunday,16:25,2025,REG,5,LAC,WAS,Home,0,Home,SoFi Stadium,dome,matrixturf,7,-2.5,47.5,37.0,Under,10.0,27.0,Justin Herbert,Jayden Daniels,Jim Harbaugh,Dan Quinn,2025_05_WAS_LAC
+2025-10-12,Sunday,13:00,2025,REG,6,LAC,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,7,-3.5,45.5,56.0,Over,29.0,27.0,Justin Herbert,Tua Tagovailoa,Jim Harbaugh,Mike McDaniel,2025_06_LAC_MIA
+2025-10-19,Sunday,16:05,2025,REG,7,LAC,IND,Home,0,Home,SoFi Stadium,dome,matrixturf,7,-2.5,48.5,62.0,Over,24.0,38.0,Justin Herbert,Daniel Jones,Jim Harbaugh,Shane Steichen,2025_07_IND_LAC
+2025-10-23,Thursday,20:15,2025,REG,8,LAC,MIN,Home,0,Home,SoFi Stadium,dome,matrixturf,4,-3.0,45.5,47.0,Over,37.0,10.0,Justin Herbert,Carson Wentz,Jim Harbaugh,Kevin O'Connell,2025_08_MIN_LAC
+2025-11-02,Sunday,13:00,2025,REG,9,LAC,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,10,-10.0,44.5,47.0,Over,27.0,20.0,Justin Herbert,Cam Ward,Jim Harbaugh,Brian Callahan,2025_09_LAC_TEN
+2025-11-09,Sunday,20:20,2025,REG,10,LAC,PIT,Home,0,Home,SoFi Stadium,dome,matrixturf,7,-3.0,45.5,35.0,Under,25.0,10.0,Justin Herbert,Aaron Rodgers,Jim Harbaugh,Mike Tomlin,2025_10_PIT_LAC
+2025-11-16,Sunday,13:00,2025,REG,11,LAC,JAX,Away,0,Home,TIAA Bank Stadium,outdoors,grass,7,-3.0,43.5,41.0,Under,6.0,35.0,Justin Herbert,Trevor Lawrence,Jim Harbaugh,Liam Coen,2025_11_LAC_JAX
+2025-11-30,Sunday,16:25,2025,REG,13,LAC,LV,Home,1,Home,SoFi Stadium,dome,matrixturf,14,-10.0,40.5,45.0,Over,31.0,14.0,Justin Herbert,Geno Smith,Jim Harbaugh,Pete Carroll,2025_13_LV_LAC
+2025-12-08,Monday,20:15,2025,REG,14,LAC,PHI,Home,0,Home,SoFi Stadium,dome,matrixturf,8,1.5,41.5,41.0,Under,22.0,19.0,Justin Herbert,Jalen Hurts,Jim Harbaugh,Nick Sirianni,2025_14_PHI_LAC
+2025-12-14,Sunday,13:00,2025,REG,15,LAC,KC,Away,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,6,5.5,41.5,29.0,Under,16.0,13.0,Justin Herbert,Patrick Mahomes,Jim Harbaugh,Andy Reid,2025_15_LAC_KC
+2025-12-21,Sunday,13:00,2025,REG,16,LAC,DAL,Away,0,Home,AT&T Stadium,closed,matrixturf,7,1.5,50.5,51.0,Over,34.0,17.0,Justin Herbert,Dak Prescott,Jim Harbaugh,Brian Schottenheimer,2025_16_LAC_DAL
+2025-12-27,Saturday,16:30,2025,REG,17,LAC,HOU,Home,0,Home,SoFi Stadium,dome,matrixturf,6,-1.5,40.5,36.0,Under,16.0,20.0,Justin Herbert,C.J. Stroud,Jim Harbaugh,DeMeco Ryans,2025_17_HOU_LAC
+2026-01-04,Sunday,16:25,2025,REG,18,LAC,DEN,Away,1,Home,Empower Field at Mile High,outdoors,grass,8,14.5,37.5,22.0,Under,3.0,19.0,Trey Lance,Bo Nix,Jim Harbaugh,Sean Payton,2025_18_LAC_DEN
+2026-01-11,Sunday,20:00,2025,WC,19,LAC,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,7,3.5,45.5,19.0,Under,3.0,16.0,Justin Herbert,Drake Maye,Jim Harbaugh,Mike Vrabel,2025_19_LAC_NE
+2025-09-07,Sunday,13:00,2025,REG,1,LV,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,7,2.5,44.5,33.0,Under,20.0,13.0,Geno Smith,Drake Maye,Pete Carroll,Mike Vrabel,2025_01_LV_NE
+2025-09-15,Monday,22:00,2025,REG,2,LV,LAC,Home,1,Home,Allegiant Stadium,dome,grass,8,3.5,46.5,29.0,Under,9.0,20.0,Geno Smith,Justin Herbert,Pete Carroll,Jim Harbaugh,2025_02_LAC_LV
+2025-09-21,Sunday,13:00,2025,REG,3,LV,WAS,Away,0,Home,FedExField,outdoors,grass,6,2.5,43.5,65.0,Over,24.0,41.0,Geno Smith,Marcus Mariota,Pete Carroll,Dan Quinn,2025_03_LV_WAS
+2025-09-28,Sunday,16:25,2025,REG,4,LV,CHI,Home,0,Home,Allegiant Stadium,dome,grass,7,-1.5,47.5,49.0,Over,24.0,25.0,Geno Smith,Caleb Williams,Pete Carroll,Ben Johnson,2025_04_CHI_LV
+2025-10-05,Sunday,13:00,2025,REG,5,LV,IND,Away,0,Home,Lucas Oil Stadium,closed,fieldturf,7,7.0,46.5,46.0,Under,6.0,40.0,Geno Smith,Daniel Jones,Pete Carroll,Shane Steichen,2025_05_LV_IND
+2025-10-12,Sunday,16:05,2025,REG,6,LV,TEN,Home,0,Home,Allegiant Stadium,dome,grass,7,-3.5,41.5,30.0,Under,20.0,10.0,Geno Smith,Cam Ward,Pete Carroll,Brian Callahan,2025_06_TEN_LV
+2025-10-19,Sunday,13:00,2025,REG,7,LV,KC,Away,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,13.5,44.5,31.0,Under,0.0,31.0,Geno Smith,Patrick Mahomes,Pete Carroll,Andy Reid,2025_07_LV_KC
+2025-11-02,Sunday,16:05,2025,REG,9,LV,JAX,Home,0,Home,Allegiant Stadium,dome,grass,14,2.5,43.5,59.0,Over,29.0,30.0,Geno Smith,Trevor Lawrence,Pete Carroll,Liam Coen,2025_09_JAX_LV
+2025-11-06,Thursday,20:15,2025,REG,10,LV,DEN,Away,1,Home,Empower Field at Mile High,outdoors,grass,4,9.5,42.5,17.0,Under,7.0,10.0,Geno Smith,Bo Nix,Pete Carroll,Sean Payton,2025_10_LV_DEN
+2025-11-17,Monday,20:15,2025,REG,11,LV,DAL,Home,0,Home,Allegiant Stadium,dome,grass,11,3.5,48.5,49.0,Over,16.0,33.0,Geno Smith,Dak Prescott,Pete Carroll,Brian Schottenheimer,2025_11_DAL_LV
+2025-11-23,Sunday,16:05,2025,REG,12,LV,CLE,Home,0,Home,Allegiant Stadium,dome,grass,6,-3.0,35.5,34.0,Under,10.0,24.0,Geno Smith,Shedeur Sanders,Pete Carroll,Kevin Stefanski,2025_12_CLE_LV
+2025-11-30,Sunday,16:25,2025,REG,13,LV,LAC,Away,1,Home,SoFi Stadium,dome,matrixturf,7,10.0,40.5,45.0,Over,14.0,31.0,Geno Smith,Justin Herbert,Pete Carroll,Jim Harbaugh,2025_13_LV_LAC
+2025-12-07,Sunday,16:05,2025,REG,14,LV,DEN,Home,1,Home,Allegiant Stadium,dome,grass,7,8.5,40.5,41.0,Over,17.0,24.0,Geno Smith,Bo Nix,Pete Carroll,Sean Payton,2025_14_DEN_LV
+2025-12-14,Sunday,13:00,2025,REG,15,LV,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,7,12.5,37.5,31.0,Under,0.0,31.0,Kenny Pickett,Jalen Hurts,Pete Carroll,Nick Sirianni,2025_15_LV_PHI
+2025-12-21,Sunday,16:25,2025,REG,16,LV,HOU,Away,0,Home,NRG Stadium,closed,astroturf,7,14.5,39.5,44.0,Over,21.0,23.0,Geno Smith,C.J. Stroud,Pete Carroll,DeMeco Ryans,2025_16_LV_HOU
+2025-12-28,Sunday,16:05,2025,REG,17,LV,NYG,Home,0,Home,Allegiant Stadium,dome,grass,7,3.0,40.5,44.0,Over,10.0,34.0,Geno Smith,Jaxson Dart,Pete Carroll,Brian Daboll,2025_17_NYG_LV
+2026-01-04,Sunday,16:25,2025,REG,18,LV,KC,Home,1,Home,Allegiant Stadium,dome,grass,7,3.5,36.5,26.0,Under,14.0,12.0,Kenny Pickett,Chris Oladokun,Pete Carroll,Andy Reid,2025_18_KC_LV
+2025-09-07,Sunday,13:00,2025,REG,1,MIA,IND,Away,0,Home,Lucas Oil Stadium,closed,fieldturf,7,1.5,47.5,41.0,Under,8.0,33.0,Tua Tagovailoa,Daniel Jones,Mike McDaniel,Shane Steichen,2025_01_MIA_IND
+2025-09-14,Sunday,13:00,2025,REG,2,MIA,NE,Home,1,Home,Hard Rock Stadium,outdoors,grass,7,-1.5,43.5,60.0,Over,27.0,33.0,Tua Tagovailoa,Drake Maye,Mike McDaniel,Mike Vrabel,2025_02_NE_MIA
+2025-09-18,Thursday,20:15,2025,REG,3,MIA,BUF,Away,1,Home,New Era Field,outdoors,a_turf,4,12.5,50.5,52.0,Over,21.0,31.0,Tua Tagovailoa,Josh Allen,Mike McDaniel,Sean McDermott,2025_03_MIA_BUF
+2025-09-29,Monday,19:15,2025,REG,4,MIA,NYJ,Home,1,Home,Hard Rock Stadium,outdoors,grass,11,-2.5,44.5,48.0,Over,27.0,21.0,Tua Tagovailoa,Justin Fields,Mike McDaniel,Aaron Glenn,2025_04_NYJ_MIA
+2025-10-05,Sunday,13:00,2025,REG,5,MIA,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,6,-1.5,44.5,51.0,Over,24.0,27.0,Tua Tagovailoa,Bryce Young,Mike McDaniel,Dave Canales,2025_05_MIA_CAR
+2025-10-12,Sunday,13:00,2025,REG,6,MIA,LAC,Home,0,Home,Hard Rock Stadium,outdoors,grass,7,3.5,45.5,56.0,Over,27.0,29.0,Tua Tagovailoa,Justin Herbert,Mike McDaniel,Jim Harbaugh,2025_06_LAC_MIA
+2025-10-19,Sunday,13:00,2025,REG,7,MIA,CLE,Away,0,Home,FirstEnergy Stadium,outdoors,grass,7,2.5,34.5,37.0,Over,6.0,31.0,Tua Tagovailoa,Dillon Gabriel,Mike McDaniel,Kevin Stefanski,2025_07_MIA_CLE
+2025-10-26,Sunday,13:00,2025,REG,8,MIA,ATL,Away,0,Home,Mercedes-Benz Stadium,closed,fieldturf,7,7.0,44.5,44.0,Under,34.0,10.0,Tua Tagovailoa,Kirk Cousins,Mike McDaniel,Raheem Morris,2025_08_MIA_ATL
+2025-10-30,Thursday,20:15,2025,REG,9,MIA,BAL,Home,0,Home,Hard Rock Stadium,outdoors,grass,4,7.5,51.5,34.0,Under,6.0,28.0,Tua Tagovailoa,Lamar Jackson,Mike McDaniel,John Harbaugh,2025_09_BAL_MIA
+2025-11-09,Sunday,13:00,2025,REG,10,MIA,BUF,Home,1,Home,Hard Rock Stadium,outdoors,grass,10,8.5,50.5,43.0,Under,30.0,13.0,Tua Tagovailoa,Josh Allen,Mike McDaniel,Sean McDermott,2025_10_BUF_MIA
+2025-11-16,Sunday,09:30,2025,REG,11,MIA,WAS,Home,0,Neutral,Hard Rock Stadium,outdoors,grass,7,-2.5,47.5,29.0,Under,16.0,13.0,Tua Tagovailoa,Marcus Mariota,Mike McDaniel,Dan Quinn,2025_11_WAS_MIA
+2025-11-30,Sunday,13:00,2025,REG,13,MIA,NO,Home,0,Home,Hard Rock Stadium,outdoors,grass,14,-5.5,41.5,38.0,Under,21.0,17.0,Tua Tagovailoa,Tyler Shough,Mike McDaniel,Kellen Moore,2025_13_NO_MIA
+2025-12-07,Sunday,13:00,2025,REG,14,MIA,NYJ,Away,1,Home,MetLife Stadium,outdoors,fieldturf,7,-2.5,41.5,44.0,Over,34.0,10.0,Tua Tagovailoa,Tyrod Taylor,Mike McDaniel,Aaron Glenn,2025_14_MIA_NYJ
+2025-12-15,Monday,20:15,2025,REG,15,MIA,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,8,3.0,42.5,43.0,Over,15.0,28.0,Tua Tagovailoa,Aaron Rodgers,Mike McDaniel,Mike Tomlin,2025_15_MIA_PIT
+2025-12-21,Sunday,13:00,2025,REG,16,MIA,CIN,Home,0,Home,Hard Rock Stadium,outdoors,grass,6,3.5,48.5,66.0,Over,21.0,45.0,Quinn Ewers,Joe Burrow,Mike McDaniel,Zac Taylor,2025_16_CIN_MIA
+2025-12-28,Sunday,13:00,2025,REG,17,MIA,TB,Home,0,Home,Hard Rock Stadium,outdoors,grass,7,5.5,44.5,37.0,Under,20.0,17.0,Quinn Ewers,Baker Mayfield,Mike McDaniel,Todd Bowles,2025_17_TB_MIA
+2026-01-04,Sunday,16:25,2025,REG,18,MIA,NE,Away,1,Home,Gillette Stadium,outdoors,fieldturf,7,14.0,44.5,48.0,Over,10.0,38.0,Quinn Ewers,Drake Maye,Mike McDaniel,Mike Vrabel,2025_18_MIA_NE
+2025-09-08,Monday,20:15,2025,REG,1,MIN,CHI,Away,1,Home,Soldier Field,outdoors,grass,7,-1.5,43.5,51.0,Over,27.0,24.0,J.J. McCarthy,Caleb Williams,Kevin O'Connell,Ben Johnson,2025_01_MIN_CHI
+2025-09-14,Sunday,20:20,2025,REG,2,MIN,ATL,Home,0,Home,U.S. Bank Stadium,dome,sportturf,6,-3.5,44.5,28.0,Under,6.0,22.0,J.J. McCarthy,Michael Penix,Kevin O'Connell,Raheem Morris,2025_02_ATL_MIN
+2025-09-21,Sunday,13:00,2025,REG,3,MIN,CIN,Home,0,Home,U.S. Bank Stadium,dome,sportturf,7,-3.0,41.5,58.0,Over,48.0,10.0,Carson Wentz,Jake Browning,Kevin O'Connell,Zac Taylor,2025_03_CIN_MIN
+2025-09-28,Sunday,09:30,2025,REG,4,MIN,PIT,Away,0,Neutral,Acrisure Stadium,outdoors,grass,7,-2.5,41.5,45.0,Over,21.0,24.0,Carson Wentz,Aaron Rodgers,Kevin O'Connell,Mike Tomlin,2025_04_MIN_PIT
+2025-10-05,Sunday,09:30,2025,REG,5,MIN,CLE,Away,0,Neutral,FirstEnergy Stadium,outdoors,grass,7,-3.5,35.5,38.0,Over,21.0,17.0,Carson Wentz,Dillon Gabriel,Kevin O'Connell,Kevin Stefanski,2025_05_MIN_CLE
+2025-10-19,Sunday,13:00,2025,REG,7,MIN,PHI,Home,0,Home,U.S. Bank Stadium,dome,sportturf,14,2.5,43.5,50.0,Over,22.0,28.0,Carson Wentz,Jalen Hurts,Kevin O'Connell,Nick Sirianni,2025_07_PHI_MIN
+2025-10-23,Thursday,20:15,2025,REG,8,MIN,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,4,3.0,45.5,47.0,Over,10.0,37.0,Carson Wentz,Justin Herbert,Kevin O'Connell,Jim Harbaugh,2025_08_MIN_LAC
+2025-11-02,Sunday,13:00,2025,REG,9,MIN,DET,Away,1,Home,Ford Field,dome,fieldturf,10,9.5,47.5,51.0,Over,27.0,24.0,J.J. McCarthy,Jared Goff,Kevin O'Connell,Dan Campbell,2025_09_MIN_DET
+2025-11-09,Sunday,13:00,2025,REG,10,MIN,BAL,Home,0,Home,U.S. Bank Stadium,dome,sportturf,7,4.5,48.5,46.0,Under,19.0,27.0,J.J. McCarthy,Lamar Jackson,Kevin O'Connell,John Harbaugh,2025_10_BAL_MIN
+2025-11-16,Sunday,13:00,2025,REG,11,MIN,CHI,Home,1,Home,U.S. Bank Stadium,dome,sportturf,7,-3.0,47.5,36.0,Under,17.0,19.0,J.J. McCarthy,Caleb Williams,Kevin O'Connell,Ben Johnson,2025_11_CHI_MIN
+2025-11-23,Sunday,13:00,2025,REG,12,MIN,GB,Away,1,Home,Lambeau Field,outdoors,grass,7,6.5,41.5,29.0,Under,6.0,23.0,J.J. McCarthy,Jordan Love,Kevin O'Connell,Matt LaFleur,2025_12_MIN_GB
+2025-11-30,Sunday,16:05,2025,REG,13,MIN,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,7,12.5,42.5,26.0,Under,0.0,26.0,Max Brosmer,Sam Darnold,Kevin O'Connell,Mike Macdonald,2025_13_MIN_SEA
+2025-12-07,Sunday,13:00,2025,REG,14,MIN,WAS,Home,0,Home,U.S. Bank Stadium,dome,sportturf,7,1.5,43.5,31.0,Under,31.0,0.0,J.J. McCarthy,Marcus Mariota,Kevin O'Connell,Dan Quinn,2025_14_WAS_MIN
+2025-12-14,Sunday,20:20,2025,REG,15,MIN,DAL,Away,0,Home,AT&T Stadium,closed,matrixturf,7,5.5,47.5,60.0,Over,34.0,26.0,J.J. McCarthy,Dak Prescott,Kevin O'Connell,Brian Schottenheimer,2025_15_MIN_DAL
+2025-12-21,Sunday,13:00,2025,REG,16,MIN,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,-2.5,41.5,29.0,Under,16.0,13.0,J.J. McCarthy,Jaxson Dart,Kevin O'Connell,Brian Daboll,2025_16_MIN_NYG
+2025-12-25,Thursday,16:30,2025,REG,17,MIN,DET,Home,1,Home,U.S. Bank Stadium,dome,sportturf,4,7.0,45.5,33.0,Under,23.0,10.0,Max Brosmer,Jared Goff,Kevin O'Connell,Dan Campbell,2025_17_DET_MIN
+2026-01-04,Sunday,13:00,2025,REG,18,MIN,GB,Home,1,Home,U.S. Bank Stadium,dome,sportturf,10,-12.5,37.5,19.0,Under,16.0,3.0,J.J. McCarthy,Clayton Tune,Kevin O'Connell,Matt LaFleur,2025_18_GB_MIN
+2025-09-07,Sunday,13:00,2025,REG,1,NE,LV,Home,0,Home,Gillette Stadium,outdoors,fieldturf,7,-2.5,44.5,33.0,Under,13.0,20.0,Drake Maye,Geno Smith,Mike Vrabel,Pete Carroll,2025_01_LV_NE
+2025-09-14,Sunday,13:00,2025,REG,2,NE,MIA,Away,1,Home,Hard Rock Stadium,outdoors,grass,7,1.5,43.5,60.0,Over,33.0,27.0,Drake Maye,Tua Tagovailoa,Mike Vrabel,Mike McDaniel,2025_02_NE_MIA
+2025-09-21,Sunday,13:00,2025,REG,3,NE,PIT,Home,0,Home,Gillette Stadium,outdoors,fieldturf,7,1.5,44.5,35.0,Under,14.0,21.0,Drake Maye,Aaron Rodgers,Mike Vrabel,Mike Tomlin,2025_03_PIT_NE
+2025-09-28,Sunday,13:00,2025,REG,4,NE,CAR,Home,0,Home,Gillette Stadium,outdoors,fieldturf,7,-5.5,42.5,55.0,Over,42.0,13.0,Drake Maye,Bryce Young,Mike Vrabel,Dave Canales,2025_04_CAR_NE
+2025-10-05,Sunday,20:20,2025,REG,5,NE,BUF,Away,1,Home,New Era Field,outdoors,a_turf,7,7.5,49.5,43.0,Under,23.0,20.0,Drake Maye,Josh Allen,Mike Vrabel,Sean McDermott,2025_05_NE_BUF
+2025-10-12,Sunday,13:00,2025,REG,6,NE,NO,Away,0,Home,Mercedes-Benz Superdome,dome,sportturf,7,-3.5,46.5,44.0,Under,25.0,19.0,Drake Maye,Spencer Rattler,Mike Vrabel,Kellen Moore,2025_06_NE_NO
+2025-10-19,Sunday,13:00,2025,REG,7,NE,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,-6.5,40.5,44.0,Over,31.0,13.0,Drake Maye,Cam Ward,Mike Vrabel,Brian Callahan,2025_07_NE_TEN
+2025-10-26,Sunday,13:00,2025,REG,8,NE,CLE,Home,0,Home,Gillette Stadium,outdoors,fieldturf,7,-7.0,40.5,45.0,Over,32.0,13.0,Drake Maye,Dillon Gabriel,Mike Vrabel,Kevin Stefanski,2025_08_CLE_NE
+2025-11-02,Sunday,13:00,2025,REG,9,NE,ATL,Home,0,Home,Gillette Stadium,outdoors,fieldturf,7,-5.5,45.5,47.0,Over,24.0,23.0,Drake Maye,Michael Penix,Mike Vrabel,Raheem Morris,2025_09_ATL_NE
+2025-11-09,Sunday,13:00,2025,REG,10,NE,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,7,2.5,48.5,51.0,Over,28.0,23.0,Drake Maye,Baker Mayfield,Mike Vrabel,Todd Bowles,2025_10_NE_TB
+2025-11-13,Thursday,20:15,2025,REG,11,NE,NYJ,Home,1,Home,Gillette Stadium,outdoors,fieldturf,4,-12.5,43.5,41.0,Under,27.0,14.0,Drake Maye,Tyrod Taylor,Mike Vrabel,Aaron Glenn,2025_11_NYJ_NE
+2025-11-23,Sunday,13:00,2025,REG,12,NE,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,10,-7.5,50.5,46.0,Under,26.0,20.0,Drake Maye,Joe Flacco,Mike Vrabel,Zac Taylor,2025_12_NE_CIN
+2025-12-01,Monday,20:15,2025,REG,13,NE,NYG,Home,0,Home,Gillette Stadium,outdoors,fieldturf,8,-7.0,46.5,48.0,Over,33.0,15.0,Drake Maye,Jaxson Dart,Mike Vrabel,Brian Daboll,2025_13_NYG_NE
+2025-12-14,Sunday,13:00,2025,REG,15,NE,BUF,Home,1,Home,Gillette Stadium,outdoors,fieldturf,13,2.5,49.5,66.0,Over,31.0,35.0,Drake Maye,Josh Allen,Mike Vrabel,Sean McDermott,2025_15_BUF_NE
+2025-12-21,Sunday,20:20,2025,REG,16,NE,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,7,3.5,48.5,52.0,Over,28.0,24.0,Drake Maye,Lamar Jackson,Mike Vrabel,John Harbaugh,2025_16_NE_BAL
+2025-12-28,Sunday,13:00,2025,REG,17,NE,NYJ,Away,1,Home,MetLife Stadium,outdoors,fieldturf,7,-12.5,42.5,52.0,Over,42.0,10.0,Drake Maye,Tyrod Taylor,Mike Vrabel,Aaron Glenn,2025_17_NE_NYJ
+2026-01-04,Sunday,16:25,2025,REG,18,NE,MIA,Home,1,Home,Gillette Stadium,outdoors,fieldturf,7,-14.0,44.5,48.0,Over,38.0,10.0,Drake Maye,Quinn Ewers,Mike Vrabel,Mike McDaniel,2025_18_MIA_NE
+2026-01-11,Sunday,20:00,2025,WC,19,NE,LAC,Home,0,Home,Gillette Stadium,outdoors,fieldturf,7,-3.5,45.5,19.0,Under,16.0,3.0,Drake Maye,Justin Herbert,Mike Vrabel,Jim Harbaugh,2025_19_LAC_NE
+2026-01-18,Sunday,15:00,2025,DIV,20,NE,HOU,Home,0,Home,Gillette Stadium,outdoors,fieldturf,7,-3.0,40.5,44.0,Over,28.0,16.0,Drake Maye,C.J. Stroud,Mike Vrabel,DeMeco Ryans,2025_20_HOU_NE
+2026-01-25,Sunday,15:00,2025,CON,21,NE,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,7,-3.5,43.5,17.0,Under,10.0,7.0,Drake Maye,Jarrett Stidham,Mike Vrabel,Sean Payton,2025_21_NE_DEN
+2026-02-08,Sunday,18:30,2025,SB,22,NE,SEA,Home,0,Neutral,Levi's Stadium,outdoors,grass,14,4.5,45.5,42.0,Under,13.0,29.0,Drake Maye,Sam Darnold,Mike Vrabel,Mike Macdonald,2025_22_SEA_NE
+2025-09-07,Sunday,13:00,2025,REG,1,NO,ARI,Home,0,Home,Mercedes-Benz Superdome,dome,sportturf,7,6.0,44.5,33.0,Under,13.0,20.0,Spencer Rattler,Kyler Murray,Kellen Moore,Jonathan Gannon,2025_01_ARI_NO
+2025-09-14,Sunday,13:00,2025,REG,2,NO,SF,Home,0,Home,Mercedes-Benz Superdome,dome,sportturf,7,3.0,40.5,47.0,Over,21.0,26.0,Spencer Rattler,Mac Jones,Kellen Moore,Kyle Shanahan,2025_02_SF_NO
+2025-09-21,Sunday,16:05,2025,REG,3,NO,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,7,7.5,41.5,57.0,Over,13.0,44.0,Spencer Rattler,Sam Darnold,Kellen Moore,Mike Macdonald,2025_03_NO_SEA
+2025-09-28,Sunday,13:00,2025,REG,4,NO,BUF,Away,0,Home,New Era Field,outdoors,a_turf,7,15.5,48.5,50.0,Over,19.0,31.0,Spencer Rattler,Josh Allen,Kellen Moore,Sean McDermott,2025_04_NO_BUF
+2025-10-05,Sunday,13:00,2025,REG,5,NO,NYG,Home,0,Home,Mercedes-Benz Superdome,dome,sportturf,7,-1.5,41.5,40.0,Under,26.0,14.0,Spencer Rattler,Jaxson Dart,Kellen Moore,Brian Daboll,2025_05_NYG_NO
+2025-10-12,Sunday,13:00,2025,REG,6,NO,NE,Home,0,Home,Mercedes-Benz Superdome,dome,sportturf,7,3.5,46.5,44.0,Under,19.0,25.0,Spencer Rattler,Drake Maye,Kellen Moore,Mike Vrabel,2025_06_NE_NO
+2025-10-19,Sunday,13:00,2025,REG,7,NO,CHI,Away,0,Home,Soldier Field,outdoors,grass,7,4.5,43.5,40.0,Under,14.0,26.0,Spencer Rattler,Caleb Williams,Kellen Moore,Ben Johnson,2025_07_NO_CHI
+2025-10-26,Sunday,16:05,2025,REG,8,NO,TB,Home,1,Home,Mercedes-Benz Superdome,dome,sportturf,7,4.5,46.5,26.0,Under,3.0,23.0,Spencer Rattler,Baker Mayfield,Kellen Moore,Todd Bowles,2025_08_TB_NO
+2025-11-02,Sunday,16:05,2025,REG,9,NO,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,7,14.0,44.5,44.0,Under,10.0,34.0,Tyler Shough,Matthew Stafford,Kellen Moore,Sean McVay,2025_09_NO_LA
+2025-11-09,Sunday,13:00,2025,REG,10,NO,CAR,Away,1,Home,Bank of America Stadium,outdoors,grass,7,5.5,38.5,24.0,Under,17.0,7.0,Tyler Shough,Bryce Young,Kellen Moore,Dave Canales,2025_10_NO_CAR
+2025-11-23,Sunday,16:25,2025,REG,12,NO,ATL,Home,1,Home,Mercedes-Benz Superdome,dome,sportturf,14,-1.5,41.5,34.0,Under,10.0,24.0,Tyler Shough,Kirk Cousins,Kellen Moore,Raheem Morris,2025_12_ATL_NO
+2025-11-30,Sunday,13:00,2025,REG,13,NO,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,7,5.5,41.5,38.0,Under,17.0,21.0,Tyler Shough,Tua Tagovailoa,Kellen Moore,Mike McDaniel,2025_13_NO_MIA
+2025-12-07,Sunday,13:00,2025,REG,14,NO,TB,Away,1,Home,Raymond James Stadium,outdoors,grass,7,7.5,41.5,44.0,Over,24.0,20.0,Tyler Shough,Baker Mayfield,Kellen Moore,Todd Bowles,2025_14_NO_TB
+2025-12-14,Sunday,16:25,2025,REG,15,NO,CAR,Home,1,Home,Mercedes-Benz Superdome,dome,sportturf,7,2.5,41.5,37.0,Under,20.0,17.0,Tyler Shough,Bryce Young,Kellen Moore,Dave Canales,2025_15_CAR_NO
+2025-12-21,Sunday,13:00,2025,REG,16,NO,NYJ,Home,0,Home,Mercedes-Benz Superdome,dome,sportturf,7,-6.5,39.5,35.0,Under,29.0,6.0,Tyler Shough,Tyrod Taylor,Kellen Moore,Aaron Glenn,2025_16_NYJ_NO
+2025-12-28,Sunday,13:00,2025,REG,17,NO,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,-1.5,39.5,60.0,Over,34.0,26.0,Tyler Shough,Cam Ward,Kellen Moore,Brian Callahan,2025_17_NO_TEN
+2026-01-04,Sunday,13:00,2025,REG,18,NO,ATL,Away,1,Home,Mercedes-Benz Stadium,closed,fieldturf,7,4.5,43.5,36.0,Under,17.0,19.0,Tyler Shough,Kirk Cousins,Kellen Moore,Raheem Morris,2025_18_NO_ATL
+2025-09-07,Sunday,13:00,2025,REG,1,NYG,WAS,Away,1,Home,FedExField,outdoors,grass,7,6.0,45.5,27.0,Under,6.0,21.0,Russell Wilson,Jayden Daniels,Brian Daboll,Dan Quinn,2025_01_NYG_WAS
+2025-09-14,Sunday,13:00,2025,REG,2,NYG,DAL,Away,1,Home,AT&T Stadium,closed,matrixturf,7,4.5,44.5,77.0,Over,37.0,40.0,Russell Wilson,Dak Prescott,Brian Daboll,Brian Schottenheimer,2025_02_NYG_DAL
+2025-09-21,Sunday,20:20,2025,REG,3,NYG,KC,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,6.0,44.5,31.0,Under,9.0,22.0,Russell Wilson,Patrick Mahomes,Brian Daboll,Andy Reid,2025_03_KC_NYG
+2025-09-28,Sunday,13:00,2025,REG,4,NYG,LAC,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,6.0,43.5,39.0,Under,21.0,18.0,Jaxson Dart,Justin Herbert,Brian Daboll,Jim Harbaugh,2025_04_LAC_NYG
+2025-10-05,Sunday,13:00,2025,REG,5,NYG,NO,Away,0,Home,Mercedes-Benz Superdome,dome,sportturf,7,1.5,41.5,40.0,Under,14.0,26.0,Jaxson Dart,Spencer Rattler,Brian Daboll,Kellen Moore,2025_05_NYG_NO
+2025-10-09,Thursday,20:15,2025,REG,6,NYG,PHI,Home,1,Home,MetLife Stadium,outdoors,fieldturf,4,7.0,40.5,51.0,Over,34.0,17.0,Jaxson Dart,Jalen Hurts,Brian Daboll,Nick Sirianni,2025_06_PHI_NYG
+2025-10-19,Sunday,16:05,2025,REG,7,NYG,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,10,7.5,39.5,65.0,Over,32.0,33.0,Jaxson Dart,Bo Nix,Brian Daboll,Sean Payton,2025_07_NYG_DEN
+2025-10-26,Sunday,13:00,2025,REG,8,NYG,PHI,Away,1,Home,Lincoln Financial Field,outdoors,grass,7,7.0,43.5,58.0,Over,20.0,38.0,Jaxson Dart,Jalen Hurts,Brian Daboll,Nick Sirianni,2025_08_NYG_PHI
+2025-11-02,Sunday,13:00,2025,REG,9,NYG,SF,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,2.5,47.5,58.0,Over,24.0,34.0,Jaxson Dart,Mac Jones,Brian Daboll,Kyle Shanahan,2025_09_SF_NYG
+2025-11-09,Sunday,13:00,2025,REG,10,NYG,CHI,Away,0,Home,Soldier Field,outdoors,grass,7,4.5,45.5,44.0,Under,20.0,24.0,Jaxson Dart,Caleb Williams,Brian Daboll,Ben Johnson,2025_10_NYG_CHI
+2025-11-16,Sunday,13:00,2025,REG,11,NYG,GB,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,7.5,41.5,47.0,Over,20.0,27.0,Jameis Winston,Jordan Love,Brian Daboll,Matt LaFleur,2025_11_GB_NYG
+2025-11-23,Sunday,13:00,2025,REG,12,NYG,DET,Away,0,Home,Ford Field,dome,fieldturf,7,14.0,50.5,61.0,Over,27.0,34.0,Jameis Winston,Jared Goff,Brian Daboll,Dan Campbell,2025_12_NYG_DET
+2025-12-01,Monday,20:15,2025,REG,13,NYG,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,8,7.0,46.5,48.0,Over,15.0,33.0,Jaxson Dart,Drake Maye,Brian Daboll,Mike Vrabel,2025_13_NYG_NE
+2025-12-14,Sunday,13:00,2025,REG,15,NYG,WAS,Home,1,Home,MetLife Stadium,outdoors,fieldturf,13,-2.5,46.5,50.0,Over,21.0,29.0,Jaxson Dart,Marcus Mariota,Brian Daboll,Dan Quinn,2025_15_WAS_NYG
+2025-12-21,Sunday,13:00,2025,REG,16,NYG,MIN,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,2.5,41.5,29.0,Under,13.0,16.0,Jaxson Dart,J.J. McCarthy,Brian Daboll,Kevin O'Connell,2025_16_MIN_NYG
+2025-12-28,Sunday,16:05,2025,REG,17,NYG,LV,Away,0,Home,Allegiant Stadium,dome,grass,7,-3.0,40.5,44.0,Over,34.0,10.0,Jaxson Dart,Geno Smith,Brian Daboll,Pete Carroll,2025_17_NYG_LV
+2026-01-04,Sunday,13:00,2025,REG,18,NYG,DAL,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,3.0,50.5,51.0,Over,34.0,17.0,Jaxson Dart,Dak Prescott,Brian Daboll,Brian Schottenheimer,2025_18_DAL_NYG
+2025-09-07,Sunday,13:00,2025,REG,1,NYJ,PIT,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,3.0,37.5,66.0,Over,32.0,34.0,Justin Fields,Aaron Rodgers,Aaron Glenn,Mike Tomlin,2025_01_PIT_NYJ
+2025-09-14,Sunday,13:00,2025,REG,2,NYJ,BUF,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,6.0,47.5,40.0,Under,10.0,30.0,Justin Fields,Josh Allen,Aaron Glenn,Sean McDermott,2025_02_BUF_NYJ
+2025-09-21,Sunday,13:00,2025,REG,3,NYJ,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,7,6.5,43.5,56.0,Over,27.0,29.0,Tyrod Taylor,Baker Mayfield,Aaron Glenn,Todd Bowles,2025_03_NYJ_TB
+2025-09-29,Monday,19:15,2025,REG,4,NYJ,MIA,Away,1,Home,Hard Rock Stadium,outdoors,grass,8,2.5,44.5,48.0,Over,21.0,27.0,Justin Fields,Tua Tagovailoa,Aaron Glenn,Mike McDaniel,2025_04_NYJ_MIA
+2025-10-05,Sunday,13:00,2025,REG,5,NYJ,DAL,Home,0,Home,MetLife Stadium,outdoors,fieldturf,6,-1.5,48.5,59.0,Over,22.0,37.0,Justin Fields,Dak Prescott,Aaron Glenn,Brian Schottenheimer,2025_05_DAL_NYJ
+2025-10-12,Sunday,09:30,2025,REG,6,NYJ,DEN,Home,0,Neutral,MetLife Stadium,outdoors,grass,7,7.5,43.5,24.0,Under,11.0,13.0,Justin Fields,Bo Nix,Aaron Glenn,Sean Payton,2025_06_DEN_NYJ
+2025-10-19,Sunday,13:00,2025,REG,7,NYJ,CAR,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,-1.5,39.5,19.0,Under,6.0,13.0,Justin Fields,Bryce Young,Aaron Glenn,Dave Canales,2025_07_CAR_NYJ
+2025-10-26,Sunday,13:00,2025,REG,8,NYJ,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,7,5.5,43.5,77.0,Over,39.0,38.0,Justin Fields,Joe Flacco,Aaron Glenn,Zac Taylor,2025_08_NYJ_CIN
+2025-11-09,Sunday,13:00,2025,REG,10,NYJ,CLE,Home,0,Home,MetLife Stadium,outdoors,fieldturf,14,1.5,37.5,47.0,Over,27.0,20.0,Tyrod Taylor,Dillon Gabriel,Aaron Glenn,Kevin Stefanski,2025_10_CLE_NYJ
+2025-11-13,Thursday,20:15,2025,REG,11,NYJ,NE,Away,1,Home,Gillette Stadium,outdoors,fieldturf,4,12.5,43.5,41.0,Under,14.0,27.0,Tyrod Taylor,Drake Maye,Aaron Glenn,Mike Vrabel,2025_11_NYJ_NE
+2025-11-23,Sunday,13:00,2025,REG,12,NYJ,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,10,14.0,44.5,33.0,Under,10.0,23.0,Tyrod Taylor,Lamar Jackson,Aaron Glenn,John Harbaugh,2025_12_NYJ_BAL
+2025-11-30,Sunday,13:00,2025,REG,13,NYJ,ATL,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,3.0,38.5,51.0,Over,27.0,24.0,Tyrod Taylor,Kirk Cousins,Aaron Glenn,Raheem Morris,2025_13_ATL_NYJ
+2025-12-07,Sunday,13:00,2025,REG,14,NYJ,MIA,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,2.5,41.5,44.0,Over,10.0,34.0,Tyrod Taylor,Tua Tagovailoa,Aaron Glenn,Mike McDaniel,2025_14_MIA_NYJ
+2025-12-14,Sunday,13:00,2025,REG,15,NYJ,JAX,Away,0,Home,TIAA Bank Stadium,outdoors,grass,7,13.5,40.5,68.0,Over,20.0,48.0,Brady Cook,Trevor Lawrence,Aaron Glenn,Liam Coen,2025_15_NYJ_JAX
+2025-12-21,Sunday,13:00,2025,REG,16,NYJ,NO,Away,0,Home,Mercedes-Benz Superdome,dome,sportturf,7,6.5,39.5,35.0,Under,6.0,29.0,Tyrod Taylor,Tyler Shough,Aaron Glenn,Kellen Moore,2025_16_NYJ_NO
+2025-12-28,Sunday,13:00,2025,REG,17,NYJ,NE,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,12.5,42.5,52.0,Over,10.0,42.0,Tyrod Taylor,Drake Maye,Aaron Glenn,Mike Vrabel,2025_17_NE_NYJ
+2026-01-04,Sunday,16:25,2025,REG,18,NYJ,BUF,Away,1,Home,New Era Field,outdoors,a_turf,7,12.5,39.5,43.0,Over,8.0,35.0,Brady Cook,Mitchell Trubisky,Aaron Glenn,Sean McDermott,2025_18_NYJ_BUF
+2025-09-04,Thursday,20:20,2025,REG,1,PHI,DAL,Home,1,Home,Lincoln Financial Field,outdoors,grass,7,-8.5,47.5,44.0,Under,24.0,20.0,Jalen Hurts,Dak Prescott,Nick Sirianni,Brian Schottenheimer,2025_01_DAL_PHI
+2025-09-14,Sunday,16:25,2025,REG,2,PHI,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,10,-1.5,46.5,37.0,Under,20.0,17.0,Jalen Hurts,Patrick Mahomes,Nick Sirianni,Andy Reid,2025_02_PHI_KC
+2025-09-21,Sunday,13:00,2025,REG,3,PHI,LA,Home,0,Home,Lincoln Financial Field,outdoors,grass,7,-3.5,45.5,59.0,Over,33.0,26.0,Jalen Hurts,Matthew Stafford,Nick Sirianni,Sean McVay,2025_03_LA_PHI
+2025-09-28,Sunday,13:00,2025,REG,4,PHI,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,7,-3.5,44.5,56.0,Over,31.0,25.0,Jalen Hurts,Baker Mayfield,Nick Sirianni,Todd Bowles,2025_04_PHI_TB
+2025-10-05,Sunday,13:00,2025,REG,5,PHI,DEN,Home,0,Home,Lincoln Financial Field,outdoors,grass,7,-3.5,44.5,38.0,Under,17.0,21.0,Jalen Hurts,Bo Nix,Nick Sirianni,Sean Payton,2025_05_DEN_PHI
+2025-10-09,Thursday,20:15,2025,REG,6,PHI,NYG,Away,1,Home,MetLife Stadium,outdoors,fieldturf,4,-7.0,40.5,51.0,Over,17.0,34.0,Jalen Hurts,Jaxson Dart,Nick Sirianni,Brian Daboll,2025_06_PHI_NYG
+2025-10-19,Sunday,13:00,2025,REG,7,PHI,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,10,-2.5,43.5,50.0,Over,28.0,22.0,Jalen Hurts,Carson Wentz,Nick Sirianni,Kevin O'Connell,2025_07_PHI_MIN
+2025-10-26,Sunday,13:00,2025,REG,8,PHI,NYG,Home,1,Home,Lincoln Financial Field,outdoors,grass,7,-7.0,43.5,58.0,Over,38.0,20.0,Jalen Hurts,Jaxson Dart,Nick Sirianni,Brian Daboll,2025_08_NYG_PHI
+2025-11-10,Monday,20:15,2025,REG,10,PHI,GB,Away,0,Home,Lambeau Field,outdoors,grass,15,1.5,45.5,17.0,Under,10.0,7.0,Jalen Hurts,Jordan Love,Nick Sirianni,Matt LaFleur,2025_10_PHI_GB
+2025-11-16,Sunday,20:20,2025,REG,11,PHI,DET,Home,0,Home,Lincoln Financial Field,outdoors,grass,6,-2.5,46.5,25.0,Under,16.0,9.0,Jalen Hurts,Jared Goff,Nick Sirianni,Dan Campbell,2025_11_DET_PHI
+2025-11-23,Sunday,16:25,2025,REG,12,PHI,DAL,Away,1,Home,AT&T Stadium,closed,matrixturf,7,-3.0,47.5,45.0,Under,21.0,24.0,Jalen Hurts,Dak Prescott,Nick Sirianni,Brian Schottenheimer,2025_12_PHI_DAL
+2025-11-28,Friday,15:00,2025,REG,13,PHI,CHI,Home,0,Home,Lincoln Financial Field,outdoors,grass,5,-7.0,43.5,39.0,Under,15.0,24.0,Jalen Hurts,Caleb Williams,Nick Sirianni,Ben Johnson,2025_13_CHI_PHI
+2025-12-08,Monday,20:15,2025,REG,14,PHI,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,10,-1.5,41.5,41.0,Under,19.0,22.0,Jalen Hurts,Justin Herbert,Nick Sirianni,Jim Harbaugh,2025_14_PHI_LAC
+2025-12-14,Sunday,13:00,2025,REG,15,PHI,LV,Home,0,Home,Lincoln Financial Field,outdoors,grass,6,-12.5,37.5,31.0,Under,31.0,0.0,Jalen Hurts,Kenny Pickett,Nick Sirianni,Pete Carroll,2025_15_LV_PHI
+2025-12-20,Saturday,17:00,2025,REG,16,PHI,WAS,Away,1,Home,FedExField,outdoors,grass,6,-7.0,43.5,47.0,Over,29.0,18.0,Jalen Hurts,Marcus Mariota,Nick Sirianni,Dan Quinn,2025_16_PHI_WAS
+2025-12-28,Sunday,16:25,2025,REG,17,PHI,BUF,Away,0,Home,New Era Field,outdoors,a_turf,8,3.0,45.5,25.0,Under,13.0,12.0,Jalen Hurts,Josh Allen,Nick Sirianni,Sean McDermott,2025_17_PHI_BUF
+2026-01-04,Sunday,16:25,2025,REG,18,PHI,WAS,Home,1,Home,Lincoln Financial Field,outdoors,grass,7,-3.0,38.5,41.0,Over,17.0,24.0,Tanner McKee,Josh Johnson,Nick Sirianni,Dan Quinn,2025_18_WAS_PHI
+2026-01-11,Sunday,16:30,2025,WC,19,PHI,SF,Home,0,Home,Lincoln Financial Field,outdoors,grass,7,-6.0,44.5,42.0,Under,19.0,23.0,Jalen Hurts,Brock Purdy,Nick Sirianni,Kyle Shanahan,2025_19_SF_PHI
+2025-09-07,Sunday,13:00,2025,REG,1,PIT,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,-3.0,37.5,66.0,Over,34.0,32.0,Aaron Rodgers,Justin Fields,Mike Tomlin,Aaron Glenn,2025_01_PIT_NYJ
+2025-09-14,Sunday,13:00,2025,REG,2,PIT,SEA,Home,0,Home,Acrisure Stadium,outdoors,grass,7,-3.5,40.5,48.0,Over,17.0,31.0,Aaron Rodgers,Sam Darnold,Mike Tomlin,Mike Macdonald,2025_02_SEA_PIT
+2025-09-21,Sunday,13:00,2025,REG,3,PIT,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,7,-1.5,44.5,35.0,Under,21.0,14.0,Aaron Rodgers,Drake Maye,Mike Tomlin,Mike Vrabel,2025_03_PIT_NE
+2025-09-28,Sunday,09:30,2025,REG,4,PIT,MIN,Home,0,Neutral,Acrisure Stadium,outdoors,grass,7,2.5,41.5,45.0,Over,24.0,21.0,Aaron Rodgers,Carson Wentz,Mike Tomlin,Kevin O'Connell,2025_04_MIN_PIT
+2025-10-12,Sunday,13:00,2025,REG,6,PIT,CLE,Home,1,Home,Acrisure Stadium,outdoors,grass,14,-5.5,37.5,32.0,Under,23.0,9.0,Aaron Rodgers,Dillon Gabriel,Mike Tomlin,Kevin Stefanski,2025_06_CLE_PIT
+2025-10-16,Thursday,20:15,2025,REG,7,PIT,CIN,Away,1,Home,Paycor Stadium,outdoors,fieldturf,4,-5.5,45.5,64.0,Over,31.0,33.0,Aaron Rodgers,Joe Flacco,Mike Tomlin,Zac Taylor,2025_07_PIT_CIN
+2025-10-26,Sunday,20:20,2025,REG,8,PIT,GB,Home,0,Home,Acrisure Stadium,outdoors,grass,10,3.0,46.5,60.0,Over,25.0,35.0,Aaron Rodgers,Jordan Love,Mike Tomlin,Matt LaFleur,2025_08_GB_PIT
+2025-11-02,Sunday,13:00,2025,REG,9,PIT,IND,Home,0,Home,Acrisure Stadium,outdoors,grass,7,3.5,51.5,47.0,Under,27.0,20.0,Aaron Rodgers,Daniel Jones,Mike Tomlin,Shane Steichen,2025_09_IND_PIT
+2025-11-09,Sunday,20:20,2025,REG,10,PIT,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,7,3.0,45.5,35.0,Under,10.0,25.0,Aaron Rodgers,Justin Herbert,Mike Tomlin,Jim Harbaugh,2025_10_PIT_LAC
+2025-11-16,Sunday,13:00,2025,REG,11,PIT,CIN,Home,1,Home,Acrisure Stadium,outdoors,grass,7,-5.5,48.5,46.0,Under,34.0,12.0,Aaron Rodgers,Joe Flacco,Mike Tomlin,Zac Taylor,2025_11_CIN_PIT
+2025-11-23,Sunday,13:00,2025,REG,12,PIT,CHI,Away,0,Home,Soldier Field,outdoors,grass,7,3.0,46.5,59.0,Over,28.0,31.0,Mason Rudolph,Caleb Williams,Mike Tomlin,Ben Johnson,2025_12_PIT_CHI
+2025-11-30,Sunday,16:25,2025,REG,13,PIT,BUF,Home,0,Home,Acrisure Stadium,outdoors,grass,7,3.0,44.5,33.0,Under,7.0,26.0,Aaron Rodgers,Josh Allen,Mike Tomlin,Sean McDermott,2025_13_BUF_PIT
+2025-12-07,Sunday,13:00,2025,REG,14,PIT,BAL,Away,1,Home,M&T Bank Stadium,outdoors,grass,7,5.5,43.5,49.0,Over,27.0,22.0,Aaron Rodgers,Lamar Jackson,Mike Tomlin,John Harbaugh,2025_14_PIT_BAL
+2025-12-15,Monday,20:15,2025,REG,15,PIT,MIA,Home,0,Home,Acrisure Stadium,outdoors,grass,8,-3.0,42.5,43.0,Over,28.0,15.0,Aaron Rodgers,Tua Tagovailoa,Mike Tomlin,Mike McDaniel,2025_15_MIA_PIT
+2025-12-21,Sunday,16:25,2025,REG,16,PIT,DET,Away,0,Home,Ford Field,dome,fieldturf,6,7.5,52.5,53.0,Over,29.0,24.0,Aaron Rodgers,Jared Goff,Mike Tomlin,Dan Campbell,2025_16_PIT_DET
+2025-12-28,Sunday,13:00,2025,REG,17,PIT,CLE,Away,1,Home,FirstEnergy Stadium,outdoors,grass,7,-4.5,35.5,19.0,Under,6.0,13.0,Aaron Rodgers,Shedeur Sanders,Mike Tomlin,Kevin Stefanski,2025_17_PIT_CLE
+2026-01-04,Sunday,20:20,2025,REG,18,PIT,BAL,Home,1,Home,Acrisure Stadium,outdoors,grass,7,4.5,41.5,50.0,Over,26.0,24.0,Aaron Rodgers,Lamar Jackson,Mike Tomlin,John Harbaugh,2025_18_BAL_PIT
+2026-01-12,Monday,20:00,2025,WC,19,PIT,HOU,Home,0,Home,Acrisure Stadium,outdoors,grass,8,3.0,38.5,36.0,Under,6.0,30.0,Aaron Rodgers,C.J. Stroud,Mike Tomlin,DeMeco Ryans,2025_19_HOU_PIT
+2025-09-07,Sunday,16:05,2025,REG,1,SEA,SF,Home,1,Home,Lumen Field,outdoors,fieldturf,7,2.5,43.5,30.0,Under,13.0,17.0,Sam Darnold,Brock Purdy,Mike Macdonald,Kyle Shanahan,2025_01_SF_SEA
+2025-09-14,Sunday,13:00,2025,REG,2,SEA,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,7,3.5,40.5,48.0,Over,31.0,17.0,Sam Darnold,Aaron Rodgers,Mike Macdonald,Mike Tomlin,2025_02_SEA_PIT
+2025-09-21,Sunday,16:05,2025,REG,3,SEA,NO,Home,0,Home,Lumen Field,outdoors,fieldturf,7,-7.5,41.5,57.0,Over,44.0,13.0,Sam Darnold,Spencer Rattler,Mike Macdonald,Kellen Moore,2025_03_NO_SEA
+2025-09-25,Thursday,20:15,2025,REG,4,SEA,ARI,Away,1,Home,State Farm Stadium,closed,grass,4,-1.5,43.5,43.0,Under,23.0,20.0,Sam Darnold,Kyler Murray,Mike Macdonald,Jonathan Gannon,2025_04_SEA_ARI
+2025-10-05,Sunday,16:05,2025,REG,5,SEA,TB,Home,0,Home,Lumen Field,outdoors,fieldturf,10,-3.5,44.5,73.0,Over,35.0,38.0,Sam Darnold,Baker Mayfield,Mike Macdonald,Todd Bowles,2025_05_TB_SEA
+2025-10-12,Sunday,13:00,2025,REG,6,SEA,JAX,Away,0,Home,TIAA Bank Stadium,outdoors,grass,7,-1.5,47.5,32.0,Under,20.0,12.0,Sam Darnold,Trevor Lawrence,Mike Macdonald,Liam Coen,2025_06_SEA_JAX
+2025-10-20,Monday,22:00,2025,REG,7,SEA,HOU,Home,0,Home,Lumen Field,outdoors,fieldturf,8,-3.0,41.5,46.0,Over,27.0,19.0,Sam Darnold,C.J. Stroud,Mike Macdonald,DeMeco Ryans,2025_07_HOU_SEA
+2025-11-02,Sunday,20:20,2025,REG,9,SEA,WAS,Away,0,Home,FedExField,outdoors,grass,13,-2.5,47.5,52.0,Over,38.0,14.0,Sam Darnold,Jayden Daniels,Mike Macdonald,Dan Quinn,2025_09_SEA_WAS
+2025-11-09,Sunday,16:05,2025,REG,10,SEA,ARI,Home,1,Home,Lumen Field,outdoors,fieldturf,7,-7.0,44.5,66.0,Over,44.0,22.0,Sam Darnold,Jacoby Brissett,Mike Macdonald,Jonathan Gannon,2025_10_ARI_SEA
+2025-11-16,Sunday,16:05,2025,REG,11,SEA,LA,Away,1,Home,SoFi Stadium,dome,matrixturf,7,3.0,49.5,40.0,Under,19.0,21.0,Sam Darnold,Matthew Stafford,Mike Macdonald,Sean McVay,2025_11_SEA_LA
+2025-11-23,Sunday,13:00,2025,REG,12,SEA,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,-12.5,41.5,54.0,Over,30.0,24.0,Sam Darnold,Cam Ward,Mike Macdonald,Brian Callahan,2025_12_SEA_TEN
+2025-11-30,Sunday,16:05,2025,REG,13,SEA,MIN,Home,0,Home,Lumen Field,outdoors,fieldturf,7,-12.5,42.5,26.0,Under,26.0,0.0,Sam Darnold,Max Brosmer,Mike Macdonald,Kevin O'Connell,2025_13_MIN_SEA
+2025-12-07,Sunday,13:00,2025,REG,14,SEA,ATL,Away,0,Home,Mercedes-Benz Stadium,closed,fieldturf,7,-7.0,44.5,46.0,Over,37.0,9.0,Sam Darnold,Kirk Cousins,Mike Macdonald,Raheem Morris,2025_14_SEA_ATL
+2025-12-14,Sunday,16:25,2025,REG,15,SEA,IND,Home,0,Home,Lumen Field,outdoors,fieldturf,7,-13.5,41.5,34.0,Under,18.0,16.0,Sam Darnold,Philip Rivers,Mike Macdonald,Shane Steichen,2025_15_IND_SEA
+2025-12-18,Thursday,20:15,2025,REG,16,SEA,LA,Home,1,Home,Lumen Field,outdoors,fieldturf,4,-1.5,42.5,75.0,Over,38.0,37.0,Sam Darnold,Matthew Stafford,Mike Macdonald,Sean McVay,2025_16_LA_SEA
+2025-12-28,Sunday,13:00,2025,REG,17,SEA,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,10,-6.5,42.5,37.0,Under,27.0,10.0,Sam Darnold,Bryce Young,Mike Macdonald,Dave Canales,2025_17_SEA_CAR
+2026-01-03,Saturday,20:00,2025,REG,18,SEA,SF,Away,1,Home,Levi's Stadium,outdoors,grass,6,-2.5,47.5,16.0,Under,13.0,3.0,Sam Darnold,Brock Purdy,Mike Macdonald,Kyle Shanahan,2025_18_SEA_SF
+2026-01-17,Saturday,20:00,2025,DIV,20,SEA,SF,Home,1,Home,Lumen Field,outdoors,fieldturf,14,-6.5,44.5,47.0,Over,41.0,6.0,Sam Darnold,Brock Purdy,Mike Macdonald,Kyle Shanahan,2025_20_SF_SEA
+2026-01-25,Sunday,18:30,2025,CON,21,SEA,LA,Home,1,Home,Lumen Field,outdoors,fieldturf,8,-2.5,45.5,58.0,Over,31.0,27.0,Sam Darnold,Matthew Stafford,Mike Macdonald,Sean McVay,2025_21_LA_SEA
+2026-02-08,Sunday,18:30,2025,SB,22,SEA,NE,Away,0,Neutral,Levi's Stadium,outdoors,grass,14,-4.5,45.5,42.0,Under,29.0,13.0,Sam Darnold,Drake Maye,Mike Macdonald,Mike Vrabel,2025_22_SEA_NE
+2025-09-07,Sunday,16:05,2025,REG,1,SF,SEA,Away,1,Home,Lumen Field,outdoors,fieldturf,7,-2.5,43.5,30.0,Under,17.0,13.0,Brock Purdy,Sam Darnold,Kyle Shanahan,Mike Macdonald,2025_01_SF_SEA
+2025-09-14,Sunday,13:00,2025,REG,2,SF,NO,Away,0,Home,Mercedes-Benz Superdome,dome,sportturf,7,-3.0,40.5,47.0,Over,26.0,21.0,Mac Jones,Spencer Rattler,Kyle Shanahan,Kellen Moore,2025_02_SF_NO
+2025-09-21,Sunday,16:25,2025,REG,3,SF,ARI,Home,1,Home,Levi's Stadium,outdoors,grass,7,-1.5,44.5,31.0,Under,16.0,15.0,Mac Jones,Kyler Murray,Kyle Shanahan,Jonathan Gannon,2025_03_ARI_SF
+2025-09-28,Sunday,16:05,2025,REG,4,SF,JAX,Home,0,Home,Levi's Stadium,outdoors,grass,7,-3.5,45.5,47.0,Over,21.0,26.0,Brock Purdy,Trevor Lawrence,Kyle Shanahan,Liam Coen,2025_04_JAX_SF
+2025-10-02,Thursday,20:15,2025,REG,5,SF,LA,Away,1,Home,SoFi Stadium,dome,matrixturf,4,8.5,43.5,49.0,Over,26.0,23.0,Mac Jones,Matthew Stafford,Kyle Shanahan,Sean McVay,2025_05_SF_LA
+2025-10-12,Sunday,16:25,2025,REG,6,SF,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,10,3.5,46.5,49.0,Over,19.0,30.0,Mac Jones,Baker Mayfield,Kyle Shanahan,Todd Bowles,2025_06_SF_TB
+2025-10-19,Sunday,20:20,2025,REG,7,SF,ATL,Home,0,Home,Levi's Stadium,outdoors,grass,7,-1.5,46.5,30.0,Under,20.0,10.0,Mac Jones,Michael Penix,Kyle Shanahan,Raheem Morris,2025_07_ATL_SF
+2025-10-26,Sunday,13:00,2025,REG,8,SF,HOU,Away,0,Home,NRG Stadium,closed,astroturf,7,2.5,41.5,41.0,Under,15.0,26.0,Mac Jones,C.J. Stroud,Kyle Shanahan,DeMeco Ryans,2025_08_SF_HOU
+2025-11-02,Sunday,13:00,2025,REG,9,SF,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,-2.5,47.5,58.0,Over,34.0,24.0,Mac Jones,Jaxson Dart,Kyle Shanahan,Brian Daboll,2025_09_SF_NYG
+2025-11-09,Sunday,16:25,2025,REG,10,SF,LA,Home,1,Home,Levi's Stadium,outdoors,grass,7,5.5,49.5,68.0,Over,26.0,42.0,Mac Jones,Matthew Stafford,Kyle Shanahan,Sean McVay,2025_10_LA_SF
+2025-11-16,Sunday,16:05,2025,REG,11,SF,ARI,Away,1,Home,State Farm Stadium,closed,grass,7,-3.5,48.5,63.0,Over,41.0,22.0,Brock Purdy,Jacoby Brissett,Kyle Shanahan,Jonathan Gannon,2025_11_SF_ARI
+2025-11-24,Monday,20:15,2025,REG,12,SF,CAR,Home,0,Home,Levi's Stadium,outdoors,grass,8,-7.5,48.5,29.0,Under,20.0,9.0,Brock Purdy,Bryce Young,Kyle Shanahan,Dave Canales,2025_12_CAR_SF
+2025-11-30,Sunday,13:00,2025,REG,13,SF,CLE,Away,0,Home,FirstEnergy Stadium,outdoors,grass,6,-5.5,35.5,34.0,Under,26.0,8.0,Brock Purdy,Shedeur Sanders,Kyle Shanahan,Kevin Stefanski,2025_13_SF_CLE
+2025-12-14,Sunday,16:25,2025,REG,15,SF,TEN,Home,0,Home,Levi's Stadium,outdoors,grass,14,-12.5,44.5,61.0,Over,37.0,24.0,Brock Purdy,Cam Ward,Kyle Shanahan,Brian Callahan,2025_15_TEN_SF
+2025-12-22,Monday,20:15,2025,REG,16,SF,IND,Away,0,Home,Lucas Oil Stadium,closed,fieldturf,8,-4.5,46.5,75.0,Over,48.0,27.0,Brock Purdy,Philip Rivers,Kyle Shanahan,Shane Steichen,2025_16_SF_IND
+2025-12-28,Sunday,20:20,2025,REG,17,SF,CHI,Home,0,Home,Levi's Stadium,outdoors,grass,6,-3.5,51.5,80.0,Over,42.0,38.0,Brock Purdy,Caleb Williams,Kyle Shanahan,Ben Johnson,2025_17_CHI_SF
+2026-01-03,Saturday,20:00,2025,REG,18,SF,SEA,Home,1,Home,Levi's Stadium,outdoors,grass,6,2.5,47.5,16.0,Under,3.0,13.0,Brock Purdy,Sam Darnold,Kyle Shanahan,Mike Macdonald,2025_18_SEA_SF
+2026-01-11,Sunday,16:30,2025,WC,19,SF,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,8,6.0,44.5,42.0,Under,23.0,19.0,Brock Purdy,Jalen Hurts,Kyle Shanahan,Nick Sirianni,2025_19_SF_PHI
+2026-01-17,Saturday,20:00,2025,DIV,20,SF,SEA,Away,1,Home,Lumen Field,outdoors,fieldturf,6,6.5,44.5,47.0,Over,6.0,41.0,Brock Purdy,Sam Darnold,Kyle Shanahan,Mike Macdonald,2025_20_SF_SEA
+2025-09-07,Sunday,13:00,2025,REG,1,TB,ATL,Away,1,Home,Mercedes-Benz Stadium,closed,fieldturf,7,-1.5,47.5,43.0,Under,23.0,20.0,Baker Mayfield,Michael Penix,Todd Bowles,Raheem Morris,2025_01_TB_ATL
+2025-09-15,Monday,19:00,2025,REG,2,TB,HOU,Away,0,Home,NRG Stadium,closed,astroturf,8,2.5,42.5,39.0,Under,20.0,19.0,Baker Mayfield,C.J. Stroud,Todd Bowles,DeMeco Ryans,2025_02_TB_HOU
+2025-09-21,Sunday,13:00,2025,REG,3,TB,NYJ,Home,0,Home,Raymond James Stadium,outdoors,grass,6,-6.5,43.5,56.0,Over,29.0,27.0,Baker Mayfield,Tyrod Taylor,Todd Bowles,Aaron Glenn,2025_03_NYJ_TB
+2025-09-28,Sunday,13:00,2025,REG,4,TB,PHI,Home,0,Home,Raymond James Stadium,outdoors,grass,7,3.5,44.5,56.0,Over,25.0,31.0,Baker Mayfield,Jalen Hurts,Todd Bowles,Nick Sirianni,2025_04_PHI_TB
+2025-10-05,Sunday,16:05,2025,REG,5,TB,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,7,3.5,44.5,73.0,Over,38.0,35.0,Baker Mayfield,Sam Darnold,Todd Bowles,Mike Macdonald,2025_05_TB_SEA
+2025-10-12,Sunday,16:25,2025,REG,6,TB,SF,Home,0,Home,Raymond James Stadium,outdoors,grass,7,-3.5,46.5,49.0,Over,30.0,19.0,Baker Mayfield,Mac Jones,Todd Bowles,Kyle Shanahan,2025_06_SF_TB
+2025-10-20,Monday,19:00,2025,REG,7,TB,DET,Away,0,Home,Ford Field,dome,fieldturf,8,6.0,54.5,33.0,Under,9.0,24.0,Baker Mayfield,Jared Goff,Todd Bowles,Dan Campbell,2025_07_TB_DET
+2025-10-26,Sunday,16:05,2025,REG,8,TB,NO,Away,1,Home,Mercedes-Benz Superdome,dome,sportturf,6,-4.5,46.5,26.0,Under,23.0,3.0,Baker Mayfield,Spencer Rattler,Todd Bowles,Kellen Moore,2025_08_TB_NO
+2025-11-09,Sunday,13:00,2025,REG,10,TB,NE,Home,0,Home,Raymond James Stadium,outdoors,grass,14,-2.5,48.5,51.0,Over,23.0,28.0,Baker Mayfield,Drake Maye,Todd Bowles,Mike Vrabel,2025_10_NE_TB
+2025-11-16,Sunday,13:00,2025,REG,11,TB,BUF,Away,0,Home,New Era Field,outdoors,a_turf,7,6.0,46.5,76.0,Over,32.0,44.0,Baker Mayfield,Josh Allen,Todd Bowles,Sean McDermott,2025_11_TB_BUF
+2025-11-23,Sunday,20:20,2025,REG,12,TB,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,7,7.0,49.5,41.0,Under,7.0,34.0,Baker Mayfield,Matthew Stafford,Todd Bowles,Sean McVay,2025_12_TB_LA
+2025-11-30,Sunday,13:00,2025,REG,13,TB,ARI,Home,0,Home,Raymond James Stadium,outdoors,grass,7,-4.5,44.5,37.0,Under,20.0,17.0,Baker Mayfield,Jacoby Brissett,Todd Bowles,Jonathan Gannon,2025_13_ARI_TB
+2025-12-07,Sunday,13:00,2025,REG,14,TB,NO,Home,1,Home,Raymond James Stadium,outdoors,grass,7,-7.5,41.5,44.0,Over,20.0,24.0,Baker Mayfield,Tyler Shough,Todd Bowles,Kellen Moore,2025_14_NO_TB
+2025-12-11,Thursday,20:15,2025,REG,15,TB,ATL,Home,1,Home,Raymond James Stadium,outdoors,grass,4,-6.0,43.5,57.0,Over,28.0,29.0,Baker Mayfield,Kirk Cousins,Todd Bowles,Raheem Morris,2025_15_ATL_TB
+2025-12-21,Sunday,13:00,2025,REG,16,TB,CAR,Away,1,Home,Bank of America Stadium,outdoors,grass,10,-3.0,44.5,43.0,Under,20.0,23.0,Baker Mayfield,Bryce Young,Todd Bowles,Dave Canales,2025_16_TB_CAR
+2025-12-28,Sunday,13:00,2025,REG,17,TB,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,7,-5.5,44.5,37.0,Under,17.0,20.0,Baker Mayfield,Quinn Ewers,Todd Bowles,Mike McDaniel,2025_17_TB_MIA
+2026-01-03,Saturday,16:30,2025,REG,18,TB,CAR,Home,1,Home,Raymond James Stadium,outdoors,grass,6,-3.0,43.5,30.0,Under,16.0,14.0,Baker Mayfield,Bryce Young,Todd Bowles,Dave Canales,2025_18_CAR_TB
+2025-09-07,Sunday,16:05,2025,REG,1,TEN,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,7,8.5,42.5,32.0,Under,12.0,20.0,Cam Ward,Bo Nix,Brian Callahan,Sean Payton,2025_01_TEN_DEN
+2025-09-14,Sunday,13:00,2025,REG,2,TEN,LA,Home,0,Home,Nissan Stadium,outdoors,grass,7,5.5,41.5,52.0,Over,19.0,33.0,Cam Ward,Matthew Stafford,Brian Callahan,Sean McVay,2025_02_LA_TEN
+2025-09-21,Sunday,13:00,2025,REG,3,TEN,IND,Home,1,Home,Nissan Stadium,outdoors,grass,7,6.0,43.5,61.0,Over,20.0,41.0,Cam Ward,Daniel Jones,Brian Callahan,Shane Steichen,2025_03_IND_TEN
+2025-09-28,Sunday,13:00,2025,REG,4,TEN,HOU,Away,1,Home,NRG Stadium,closed,astroturf,7,7.5,39.5,26.0,Under,0.0,26.0,Cam Ward,C.J. Stroud,Brian Callahan,DeMeco Ryans,2025_04_TEN_HOU
+2025-10-05,Sunday,16:05,2025,REG,5,TEN,ARI,Away,0,Home,State Farm Stadium,closed,grass,7,7.5,41.5,43.0,Over,22.0,21.0,Cam Ward,Kyler Murray,Brian Callahan,Jonathan Gannon,2025_05_TEN_ARI
+2025-10-12,Sunday,16:05,2025,REG,6,TEN,LV,Away,0,Home,Allegiant Stadium,dome,grass,7,3.5,41.5,30.0,Under,10.0,20.0,Cam Ward,Geno Smith,Brian Callahan,Pete Carroll,2025_06_TEN_LV
+2025-10-19,Sunday,13:00,2025,REG,7,TEN,NE,Home,0,Home,Nissan Stadium,outdoors,grass,7,6.5,40.5,44.0,Over,13.0,31.0,Cam Ward,Drake Maye,Brian Callahan,Mike Vrabel,2025_07_NE_TEN
+2025-10-26,Sunday,16:25,2025,REG,8,TEN,IND,Away,1,Home,Lucas Oil Stadium,closed,fieldturf,7,15.5,47.5,52.0,Over,14.0,38.0,Cam Ward,Daniel Jones,Brian Callahan,Shane Steichen,2025_08_TEN_IND
+2025-11-02,Sunday,13:00,2025,REG,9,TEN,LAC,Home,0,Home,Nissan Stadium,outdoors,grass,7,10.0,44.5,47.0,Over,20.0,27.0,Cam Ward,Justin Herbert,Brian Callahan,Jim Harbaugh,2025_09_LAC_TEN
+2025-11-16,Sunday,13:00,2025,REG,11,TEN,HOU,Home,1,Home,Nissan Stadium,outdoors,grass,14,5.5,37.5,29.0,Under,13.0,16.0,Cam Ward,Davis Mills,Brian Callahan,DeMeco Ryans,2025_11_HOU_TEN
+2025-11-23,Sunday,13:00,2025,REG,12,TEN,SEA,Home,0,Home,Nissan Stadium,outdoors,grass,7,12.5,41.5,54.0,Over,24.0,30.0,Cam Ward,Sam Darnold,Brian Callahan,Mike Macdonald,2025_12_SEA_TEN
+2025-11-30,Sunday,13:00,2025,REG,13,TEN,JAX,Home,1,Home,Nissan Stadium,outdoors,grass,7,6.0,42.5,28.0,Under,3.0,25.0,Cam Ward,Trevor Lawrence,Brian Callahan,Liam Coen,2025_13_JAX_TEN
+2025-12-07,Sunday,13:00,2025,REG,14,TEN,CLE,Away,0,Home,FirstEnergy Stadium,outdoors,grass,7,4.5,33.5,60.0,Over,31.0,29.0,Cam Ward,Shedeur Sanders,Brian Callahan,Kevin Stefanski,2025_14_TEN_CLE
+2025-12-14,Sunday,16:25,2025,REG,15,TEN,SF,Away,0,Home,Levi's Stadium,outdoors,grass,7,12.5,44.5,61.0,Over,24.0,37.0,Cam Ward,Brock Purdy,Brian Callahan,Kyle Shanahan,2025_15_TEN_SF
+2025-12-21,Sunday,13:00,2025,REG,16,TEN,KC,Home,0,Home,Nissan Stadium,outdoors,grass,7,3.5,37.5,35.0,Under,26.0,9.0,Cam Ward,Gardner Minshew,Brian Callahan,Andy Reid,2025_16_KC_TEN
+2025-12-28,Sunday,13:00,2025,REG,17,TEN,NO,Home,0,Home,Nissan Stadium,outdoors,grass,7,1.5,39.5,60.0,Over,26.0,34.0,Cam Ward,Tyler Shough,Brian Callahan,Kellen Moore,2025_17_NO_TEN
+2026-01-04,Sunday,13:00,2025,REG,18,TEN,JAX,Away,1,Home,TIAA Bank Stadium,outdoors,grass,7,12.5,46.5,48.0,Over,7.0,41.0,Cam Ward,Trevor Lawrence,Brian Callahan,Liam Coen,2025_18_TEN_JAX
+2025-09-07,Sunday,13:00,2025,REG,1,WAS,NYG,Home,1,Home,FedExField,outdoors,grass,7,-6.0,45.5,27.0,Under,21.0,6.0,Jayden Daniels,Russell Wilson,Dan Quinn,Brian Daboll,2025_01_NYG_WAS
+2025-09-11,Thursday,20:15,2025,REG,2,WAS,GB,Away,0,Home,Lambeau Field,outdoors,grass,4,3.5,48.5,45.0,Under,18.0,27.0,Jayden Daniels,Jordan Love,Dan Quinn,Matt LaFleur,2025_02_WAS_GB
+2025-09-21,Sunday,13:00,2025,REG,3,WAS,LV,Home,0,Home,FedExField,outdoors,grass,10,-2.5,43.5,65.0,Over,41.0,24.0,Marcus Mariota,Geno Smith,Dan Quinn,Pete Carroll,2025_03_LV_WAS
+2025-09-28,Sunday,13:00,2025,REG,4,WAS,ATL,Away,0,Home,Mercedes-Benz Stadium,closed,fieldturf,7,2.5,43.5,61.0,Over,27.0,34.0,Jayden Daniels,Michael Penix,Dan Quinn,Raheem Morris,2025_04_WAS_ATL
+2025-10-05,Sunday,16:25,2025,REG,5,WAS,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,7,2.5,47.5,37.0,Under,27.0,10.0,Jayden Daniels,Justin Herbert,Dan Quinn,Jim Harbaugh,2025_05_WAS_LAC
+2025-10-13,Monday,20:15,2025,REG,6,WAS,CHI,Home,0,Home,FedExField,outdoors,grass,8,-5.5,49.5,49.0,Under,24.0,25.0,Jayden Daniels,Caleb Williams,Dan Quinn,Ben Johnson,2025_06_CHI_WAS
+2025-10-19,Sunday,16:25,2025,REG,7,WAS,DAL,Away,1,Home,AT&T Stadium,closed,matrixturf,6,1.5,54.5,66.0,Over,22.0,44.0,Jayden Daniels,Dak Prescott,Dan Quinn,Brian Schottenheimer,2025_07_WAS_DAL
+2025-10-27,Monday,20:15,2025,REG,8,WAS,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,8,10.5,48.5,35.0,Under,7.0,28.0,Jayden Daniels,Patrick Mahomes,Dan Quinn,Andy Reid,2025_08_WAS_KC
+2025-11-02,Sunday,20:20,2025,REG,9,WAS,SEA,Home,0,Home,FedExField,outdoors,grass,6,2.5,47.5,52.0,Over,14.0,38.0,Jayden Daniels,Sam Darnold,Dan Quinn,Mike Macdonald,2025_09_SEA_WAS
+2025-11-09,Sunday,16:25,2025,REG,10,WAS,DET,Home,0,Home,FedExField,outdoors,grass,7,8.5,49.5,66.0,Over,22.0,44.0,Marcus Mariota,Jared Goff,Dan Quinn,Dan Campbell,2025_10_DET_WAS
+2025-11-16,Sunday,09:30,2025,REG,11,WAS,MIA,Away,0,Neutral,Hard Rock Stadium,outdoors,grass,7,2.5,47.5,29.0,Under,13.0,16.0,Marcus Mariota,Tua Tagovailoa,Dan Quinn,Mike McDaniel,2025_11_WAS_MIA
+2025-11-30,Sunday,20:20,2025,REG,13,WAS,DEN,Home,0,Home,FedExField,outdoors,grass,14,6.5,43.5,53.0,Over,26.0,27.0,Marcus Mariota,Bo Nix,Dan Quinn,Sean Payton,2025_13_DEN_WAS
+2025-12-07,Sunday,13:00,2025,REG,14,WAS,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,7,-1.5,43.5,31.0,Under,0.0,31.0,Marcus Mariota,J.J. McCarthy,Dan Quinn,Kevin O'Connell,2025_14_WAS_MIN
+2025-12-14,Sunday,13:00,2025,REG,15,WAS,NYG,Away,1,Home,MetLife Stadium,outdoors,fieldturf,7,2.5,46.5,50.0,Over,29.0,21.0,Marcus Mariota,Jaxson Dart,Dan Quinn,Brian Daboll,2025_15_WAS_NYG
+2025-12-20,Saturday,17:00,2025,REG,16,WAS,PHI,Home,1,Home,FedExField,outdoors,grass,6,7.0,43.5,47.0,Over,18.0,29.0,Marcus Mariota,Jalen Hurts,Dan Quinn,Nick Sirianni,2025_16_PHI_WAS
+2025-12-25,Thursday,13:00,2025,REG,17,WAS,DAL,Home,1,Home,FedExField,outdoors,grass,5,8.5,50.5,53.0,Over,23.0,30.0,Josh Johnson,Dak Prescott,Dan Quinn,Brian Schottenheimer,2025_17_DAL_WAS
+2026-01-04,Sunday,16:25,2025,REG,18,WAS,PHI,Away,1,Home,Lincoln Financial Field,outdoors,grass,10,3.0,38.5,41.0,Over,24.0,17.0,Josh Johnson,Tanner McKee,Dan Quinn,Nick Sirianni,2025_18_WAS_PHI
