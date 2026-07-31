@@ -140,30 +140,34 @@ def add_game_context(boxscores: pd.DataFrame, season: int) -> pd.DataFrame:
     return merged[id_cols + stat_cols]
 
 
-def add_team_ratings(boxscores: pd.DataFrame) -> pd.DataFrame:
-    """Add cumulative offensive/defensive ranks and a power rating through each week.
+RATING_WINDOW = 4
 
-    Rankings and ratings only use games played up to and including each row's week,
-    so no future results leak into earlier weeks. Ranks are computed within each
-    (season_type, week) snapshot: 1 = best offense (most points/game), 1 = best
-    defense (fewest points allowed/game). power_rating is the team's average
-    scoring margin per game to date.
+
+def add_team_ratings(boxscores: pd.DataFrame) -> pd.DataFrame:
+    """Add rolling offensive/defensive ranks and a power rating over the last N games.
+
+    For each team-game row, only that team's most recent completed games are used
+    (up to RATING_WINDOW, fewer early in the season). Future results never leak into
+    earlier weeks. Ranks are computed within each (season_type, week) snapshot:
+    1 = best offense (most points/game), 1 = best defense (fewest points allowed/game).
+    power_rating is the team's average scoring margin over that same window.
     """
-    df = boxscores.sort_values(["season_type", "gameday", "team"], kind="stable").copy()
+    df = boxscores.sort_values(["gameday", "gametime", "team"], kind="stable").copy()
 
     played = df["team_score"].notna() & df["opponent_score"].notna()
     df["_scored"] = df["team_score"].where(played)
     df["_allowed"] = df["opponent_score"].where(played)
-    df["_played"] = played.astype(int)
+    df["_played"] = played.astype(float)
 
     by_team = df.groupby("team", sort=False)
-    df["_games"] = by_team["_played"].cumsum()
-    df["_cum_scored"] = by_team["_scored"].cumsum()
-    df["_cum_allowed"] = by_team["_allowed"].cumsum()
+    window = by_team.rolling(RATING_WINDOW, min_periods=1)
+    df["_games"] = window["_played"].sum().reset_index(level=0, drop=True)
+    df["_window_scored"] = window["_scored"].sum().reset_index(level=0, drop=True)
+    df["_window_allowed"] = window["_allowed"].sum().reset_index(level=0, drop=True)
 
     games = df["_games"].where(df["_games"] > 0)
-    df["_pts_scored_pg"] = df["_cum_scored"] / games
-    df["_pts_allowed_pg"] = df["_cum_allowed"] / games
+    df["_pts_scored_pg"] = df["_window_scored"] / games
+    df["_pts_allowed_pg"] = df["_window_allowed"] / games
 
     df["power_rating"] = (df["_pts_scored_pg"] - df["_pts_allowed_pg"]).round(2)
 
@@ -181,8 +185,8 @@ def add_team_ratings(boxscores: pd.DataFrame) -> pd.DataFrame:
             "_allowed",
             "_played",
             "_games",
-            "_cum_scored",
-            "_cum_allowed",
+            "_window_scored",
+            "_window_allowed",
             "_pts_scored_pg",
             "_pts_allowed_pg",
         ]
