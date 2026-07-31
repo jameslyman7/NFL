@@ -9,7 +9,8 @@ from pathlib import Path
 import nfl_data_py as nfl
 import pandas as pd
 
-SEASON = 2025
+from build_team_boxscores import SEASON
+
 WEEKLY_FILE_PATTERN = "week_*_team_boxscore.csv"
 
 
@@ -139,10 +140,66 @@ def add_game_context(boxscores: pd.DataFrame, season: int) -> pd.DataFrame:
     return merged[id_cols + stat_cols]
 
 
+def add_team_ratings(boxscores: pd.DataFrame) -> pd.DataFrame:
+    """Add cumulative offensive/defensive ranks and a power rating through each week.
+
+    Rankings and ratings only use games played up to and including each row's week,
+    so no future results leak into earlier weeks. Ranks are computed within each
+    (season_type, week) snapshot: 1 = best offense (most points/game), 1 = best
+    defense (fewest points allowed/game). power_rating is the team's average
+    scoring margin per game to date.
+    """
+    df = boxscores.sort_values(["season_type", "gameday", "team"], kind="stable").copy()
+
+    played = df["team_score"].notna() & df["opponent_score"].notna()
+    df["_scored"] = df["team_score"].where(played)
+    df["_allowed"] = df["opponent_score"].where(played)
+    df["_played"] = played.astype(int)
+
+    by_team = df.groupby("team", sort=False)
+    df["_games"] = by_team["_played"].cumsum()
+    df["_cum_scored"] = by_team["_scored"].cumsum()
+    df["_cum_allowed"] = by_team["_allowed"].cumsum()
+
+    games = df["_games"].where(df["_games"] > 0)
+    df["_pts_scored_pg"] = df["_cum_scored"] / games
+    df["_pts_allowed_pg"] = df["_cum_allowed"] / games
+
+    df["power_rating"] = (df["_pts_scored_pg"] - df["_pts_allowed_pg"]).round(2)
+
+    by_week = df.groupby(["season_type", "week"])
+    df["offensive_rank"] = (
+        by_week["_pts_scored_pg"].rank(ascending=False, method="min").astype("Int64")
+    )
+    df["defensive_rank"] = (
+        by_week["_pts_allowed_pg"].rank(ascending=True, method="min").astype("Int64")
+    )
+
+    df = df.drop(
+        columns=[
+            "_scored",
+            "_allowed",
+            "_played",
+            "_games",
+            "_cum_scored",
+            "_cum_allowed",
+            "_pts_scored_pg",
+            "_pts_allowed_pg",
+        ]
+    )
+
+    rating_cols = ["offensive_rank", "defensive_rank", "power_rating"]
+    other_cols = [c for c in df.columns if c not in rating_cols]
+    anchor = other_cols.index("over_under") + 1
+    ordered = other_cols[:anchor] + rating_cols + other_cols[anchor:]
+    return df[ordered]
+
+
 def concat_team_boxscores(season: int) -> pd.DataFrame:
     """Build one combined team boxscore dataframe for the season."""
     combined = load_weekly_boxscore_files(season)
     combined = add_game_context(combined, season)
+    combined = add_team_ratings(combined)
 
     sort_cols = ["gameday", "team"]
     return combined.sort_values(sort_cols, kind="stable").reset_index(drop=True)
