@@ -194,18 +194,15 @@ def load_team_weekly_boxscores(season: int) -> pd.DataFrame:
 
 
 def export_boxscores(boxscores: pd.DataFrame, season: int) -> Path:
-    """Write season archive CSV and one CSV per week."""
+    """Write one CSV per week."""
     archive_dir = Path("archive") / str(season) / "team"
     archive_dir.mkdir(parents=True, exist_ok=True)
-
-    season_file = archive_dir / f"{season}_team_weekly_boxscores.csv"
-    boxscores.to_csv(season_file, index=False, encoding="utf-8-sig")
 
     for week, week_df in boxscores.groupby("week", sort=True):
         week_file = archive_dir / f"week_{int(week):02d}_team_boxscore.csv"
         week_df.to_csv(week_file, index=False, encoding="utf-8-sig")
 
-    return season_file
+    return archive_dir
 
 
 def main() -> None:
@@ -219,9 +216,8 @@ def main() -> None:
     print(f"  {teams} teams")
     print(f"  weeks {weeks[0]}–{weeks[-1]} ({boxscores['season_type'].nunique()} season types)\n")
 
-    output_file = export_boxscores(boxscores, SEASON)
-    print(f"Saved season file:\n  {output_file.resolve()}")
-    print(f"Saved weekly files in:\n  {output_file.parent.resolve()}")
+    archive_dir = export_boxscores(boxscores, SEASON)
+    print(f"Saved weekly files in:\n  {archive_dir.resolve()}")
 
     print("\nRunning concat_team_boxscores.py...")
     subprocess.run([sys.executable, "concat_team_boxscores.py"], check=True)

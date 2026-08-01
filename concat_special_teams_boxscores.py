@@ -11,7 +11,8 @@ from pathlib import Path
 import nfl_data_py as nfl
 import pandas as pd
 
-SEASON = 2025
+from build_special_teams_boxscores import SEASON
+
 WEEKLY_FILE_PATTERN = "week_*_special_teams_boxscore.csv"
 
 

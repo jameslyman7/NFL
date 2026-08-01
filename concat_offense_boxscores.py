@@ -11,7 +11,8 @@ from pathlib import Path
 import nfl_data_py as nfl
 import pandas as pd
 
-SEASON = 2025
+from build_offense_boxscores import SEASON
+
 WEEKLY_FILE_PATTERN = "week_*_offense_boxscore.csv"
 
 
@@ -91,8 +92,8 @@ def main() -> None:
     print(f"Saved combined file:\n  {output_file.resolve()}")
     print("\nSort in Excel by gameday, then group/filter by player_display_name and team.")
 
-    print("\nRunning build_special_teams_boxscores.py...")
-    subprocess.run([sys.executable, "build_special_teams_boxscores.py"], check=True)
+    # print("\nRunning build_special_teams_boxscores.py...")
+    # subprocess.run([sys.executable, "build_special_teams_boxscores.py"], check=True)
 
 
 if __name__ == "__main__":

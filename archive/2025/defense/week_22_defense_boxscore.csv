@@ -1,39 +1,39 @@
-﻿season,week,season_type,team,opponent,player_id,player_name,player_display_name,position,position_group,tackles_solo,tackle_assists,tackles_with_assist,tfl,tfl_yds,fumbles_forced,sacks,sack_yds,qb_hits,interceptions,int_yds,pass_defended,def_td,def_fumbles,safeties,fum_rec_own,fum_rec_yds_own,fum_rec_opp,fum_rec_yds_opp,fum_rec_td,tackles_total
-2025,22,POST,NE,SEA,00-0034778,C.Davis,Carlton Davis III,CB,DB,5,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,6
-2025,22,POST,NE,SEA,00-0039147,C.Gonzalez,Christian Gonzalez,CB,DB,4,0,0,0,0,0,0.0,0.0,0,0,0,3,0,0,0,0,0,0,0,0,4
-2025,22,POST,NE,SEA,00-0040716,C.Woodson,Craig Woodson,SAF,DB,7,3,0,3,9,0,0.0,0.0,0,0,0,2,0,0,0,0,0,0,0,0,10
-2025,22,POST,NE,SEA,00-0039692,D.Pettus,Dell Pettus,SAF,DB,1,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,2
-2025,22,POST,NE,SEA,00-0036302,J.Hawkins,Jaylinn Hawkins,SAF,DB,4,1,0,0,0,0,0.0,0.0,1,0,0,0,0,0,0,0,0,0,0,0,5
-2025,22,POST,NE,SEA,00-0037253,M.Jones,Marcus Jones,CB,DB,7,0,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,7
-2025,22,POST,NE,SEA,00-0036981,C.Barmore,Christian Barmore,DT,DL,2,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,3
-2025,22,POST,NE,SEA,00-0038653,C.Durden,Cory Durden,DT,DL,0,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,1
-2025,22,POST,NE,SEA,00-0036909,K.Tonga,Khyiris Tonga,DT,DL,0,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,1
-2025,22,POST,NE,SEA,00-0039289,L.Taylor,Leonard Taylor III,DT,DL,0,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,1
-2025,22,POST,NE,SEA,00-0036916,M.Williams,Milton Williams,DT,DL,2,0,0,2,14,0,1.0,8.0,1,0,0,1,0,0,0,0,0,0,0,0,2
-2025,22,POST,NE,SEA,00-0036193,A.Jennings,Anfernee Jennings,LB,LB,3,2,1,1,2,0,0.0,0.0,1,0,0,1,0,0,0,0,0,0,0,0,5
-2025,22,POST,NE,SEA,00-0037811,C.Muma,Chad Muma,LB,LB,1,0,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,1
-2025,22,POST,NE,SEA,00-0036813,C.Elliss,Christian Elliss,LB,LB,1,2,0,0,0,0,0.0,0.0,1,0,0,0,0,0,0,0,0,0,0,0,3
-2025,22,POST,NE,SEA,00-0040574,E.Ponder,Elijah Ponder,LB,LB,1,0,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,1
-2025,22,POST,NE,SEA,00-0034828,H.Landry,Harold Landry III,LB,LB,1,0,0,0,0,0,0.0,0.0,1,0,0,0,0,0,0,0,0,0,0,0,1
-2025,22,POST,NE,SEA,00-0037596,J.Gibbens,Jack Gibbens,LB,LB,3,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,4
-2025,22,POST,NE,SEA,00-0035240,J.Tavai,Jahlani Tavai,LB,LB,0,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,1
-2025,22,POST,NE,SEA,00-0036286,K.Chaisson,K'Lavon Chaisson,LB,LB,1,0,0,1,1,0,0.0,0.0,1,0,0,0,0,0,0,0,0,0,0,0,1
-2025,22,POST,NE,SEA,00-0034720,R.Spillane,Robert Spillane,LB,LB,1,3,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,4
-2025,22,POST,SEA,NE,00-0038136,C.Bryant,Coby Bryant,CB,DB,3,1,0,0,0,0,0.0,0.0,0,0,0,1,0,0,0,0,0,0,0,0,4
-2025,22,POST,SEA,NE,00-0039169,D.Witherspoon,Devon Witherspoon,CB,DB,4,0,0,1,10,0,1.0,10.0,3,0,0,1,0,0,0,0,0,0,0,0,4
-2025,22,POST,SEA,NE,00-0037137,J.Jobe,Josh Jobe,CB,DB,6,1,0,1,2,0,0.0,0.0,0,0,0,1,0,0,0,0,0,0,0,0,7
-2025,22,POST,SEA,NE,00-0034974,J.Love,Julian Love,SAF,DB,2,1,0,0,0,0,0.0,0.0,0,1,35,1,0,0,0,0,0,0,0,0,3
-2025,22,POST,SEA,NE,00-0040733,N.Emmanwori,Nick Emmanwori,SAF,DB,4,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,5
-2025,22,POST,SEA,NE,00-0037079,T.Woolen,Riq Woolen,CB,DB,4,0,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,4
-2025,22,POST,SEA,NE,00-0038133,B.Mafe,Boye Mafe,DE,DL,1,0,0,0,0,0,0.0,0.0,1,0,0,0,0,0,0,0,0,0,0,0,1
-2025,22,POST,SEA,NE,00-0039309,B.Murphy,Byron Murphy II,DT,DL,2,0,0,2,6,0,2.0,6.0,2,0,0,0,0,0,0,0,0,1,0,0,2
-2025,22,POST,SEA,NE,00-0032387,J.Reed,Jarran Reed,DT,DL,0,2,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,2
-2025,22,POST,SEA,NE,00-0031933,L.Williams,Leonard Williams,DE,DL,0,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,1
-2025,22,POST,SEA,NE,00-0040647,R.Mills,Rylie Mills,DT,DL,1,0,0,1,10,0,1.0,10.0,1,0,0,0,0,0,0,0,0,0,0,0,1
-2025,22,POST,SEA,NE,00-0031411,D.Lawrence,DeMarcus Lawrence,LB,LB,1,1,0,0,0,0,0.0,0.0,1,0,0,1,0,0,0,0,0,0,0,0,2
-2025,22,POST,SEA,NE,00-0039047,D.Hall,Derick Hall,LB,LB,2,0,0,2,17,1,2.0,17.0,2,0,0,0,0,0,0,0,0,0,0,0,2
-2025,22,POST,SEA,NE,00-0038922,D.Thomas,Drake Thomas,LB,LB,3,3,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,6
-2025,22,POST,SEA,NE,00-0036994,E.Jones,Ernest Jones,LB,LB,10,1,0,1,3,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,11
-2025,22,POST,SEA,NE,00-0038764,P.O'Connell,Patrick O'Connell,LB,LB,0,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,1
-2025,22,POST,SEA,NE,00-0039815,T.Knight,Tyrice Knight,LB,LB,1,0,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,1
-2025,22,POST,SEA,NE,00-0034350,U.Nwosu,Uchenna Nwosu,LB,LB,0,0,0,0,0,0,0.0,0.0,1,1,45,1,1,0,0,0,0,0,0,0,0
+﻿season,week,season_type,team,opponent,player_id,player_name,player_display_name,position,position_group,tackles_solo,tackle_assists,tackles_with_assist,tfl,tfl_yds,fumbles_forced,sacks,sack_yds,qb_hits,interceptions,int_yds,pass_defended,def_td,def_fumbles,safeties,fum_rec_own,fum_rec_yds_own,fum_rec_opp,fum_rec_yds_opp,fum_rec_td,penalties,penalty_yds,tackles_total
+2025,22,POST,NE,SEA,00-0034778,C.Davis,Carlton Davis III,CB,DB,5,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6
+2025,22,POST,NE,SEA,00-0039147,C.Gonzalez,Christian Gonzalez,CB,DB,4,0,0,0,0,0,0.0,0.0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,4
+2025,22,POST,NE,SEA,00-0040716,C.Woodson,Craig Woodson,SAF,DB,7,3,0,3,9,0,0.0,0.0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,10
+2025,22,POST,NE,SEA,00-0039692,D.Pettus,Dell Pettus,SAF,DB,1,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,1,10,2
+2025,22,POST,NE,SEA,00-0036302,J.Hawkins,Jaylinn Hawkins,SAF,DB,4,1,0,0,0,0,0.0,0.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,5
+2025,22,POST,NE,SEA,00-0037253,M.Jones,Marcus Jones,CB,DB,7,0,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7
+2025,22,POST,NE,SEA,00-0036981,C.Barmore,Christian Barmore,DT,DL,2,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3
+2025,22,POST,NE,SEA,00-0038653,C.Durden,Cory Durden,DT,DL,0,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2025,22,POST,NE,SEA,00-0036909,K.Tonga,Khyiris Tonga,DT,DL,0,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2025,22,POST,NE,SEA,00-0039289,L.Taylor,Leonard Taylor III,DT,DL,0,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2025,22,POST,NE,SEA,00-0036916,M.Williams,Milton Williams,DT,DL,2,0,0,2,14,0,1.0,8.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,2
+2025,22,POST,NE,SEA,00-0036193,A.Jennings,Anfernee Jennings,LB,LB,3,2,1,1,2,0,0.0,0.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,5
+2025,22,POST,NE,SEA,00-0037811,C.Muma,Chad Muma,LB,LB,1,0,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2025,22,POST,NE,SEA,00-0036813,C.Elliss,Christian Elliss,LB,LB,1,2,0,0,0,0,0.0,0.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,3
+2025,22,POST,NE,SEA,00-0040574,E.Ponder,Elijah Ponder,LB,LB,1,0,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2025,22,POST,NE,SEA,00-0034828,H.Landry,Harold Landry III,LB,LB,1,0,0,0,0,0,0.0,0.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2025,22,POST,NE,SEA,00-0037596,J.Gibbens,Jack Gibbens,LB,LB,3,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4
+2025,22,POST,NE,SEA,00-0035240,J.Tavai,Jahlani Tavai,LB,LB,0,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2025,22,POST,NE,SEA,00-0036286,K.Chaisson,K'Lavon Chaisson,LB,LB,1,0,0,1,1,0,0.0,0.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2025,22,POST,NE,SEA,00-0034720,R.Spillane,Robert Spillane,LB,LB,1,3,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4
+2025,22,POST,SEA,NE,00-0038136,C.Bryant,Coby Bryant,CB,DB,3,1,0,0,0,0,0.0,0.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,4
+2025,22,POST,SEA,NE,00-0039169,D.Witherspoon,Devon Witherspoon,CB,DB,4,0,0,1,10,0,1.0,10.0,3,0,0,1,0,0,0,0,0,0,0,0,1,5,4
+2025,22,POST,SEA,NE,00-0037137,J.Jobe,Josh Jobe,CB,DB,6,1,0,1,2,0,0.0,0.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,7
+2025,22,POST,SEA,NE,00-0034974,J.Love,Julian Love,SAF,DB,2,1,0,0,0,0,0.0,0.0,0,1,35,1,0,0,0,0,0,0,0,0,0,0,3
+2025,22,POST,SEA,NE,00-0040733,N.Emmanwori,Nick Emmanwori,SAF,DB,4,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5
+2025,22,POST,SEA,NE,00-0037079,T.Woolen,Riq Woolen,CB,DB,4,0,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,1,5,4
+2025,22,POST,SEA,NE,00-0038133,B.Mafe,Boye Mafe,DE,DL,1,0,0,0,0,0,0.0,0.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2025,22,POST,SEA,NE,00-0039309,B.Murphy,Byron Murphy II,DT,DL,2,0,0,2,6,0,2.0,6.0,2,0,0,0,0,0,0,0,0,1,0,0,0,0,2
+2025,22,POST,SEA,NE,00-0032387,J.Reed,Jarran Reed,DT,DL,0,2,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+2025,22,POST,SEA,NE,00-0031933,L.Williams,Leonard Williams,DE,DL,0,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2025,22,POST,SEA,NE,00-0040647,R.Mills,Rylie Mills,DT,DL,1,0,0,1,10,0,1.0,10.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2025,22,POST,SEA,NE,00-0031411,D.Lawrence,DeMarcus Lawrence,LB,LB,1,1,0,0,0,0,0.0,0.0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,2
+2025,22,POST,SEA,NE,00-0039047,D.Hall,Derick Hall,LB,LB,2,0,0,2,17,1,2.0,17.0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+2025,22,POST,SEA,NE,00-0038922,D.Thomas,Drake Thomas,LB,LB,3,3,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6
+2025,22,POST,SEA,NE,00-0036994,E.Jones,Ernest Jones,LB,LB,10,1,0,1,3,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11
+2025,22,POST,SEA,NE,00-0038764,P.O'Connell,Patrick O'Connell,LB,LB,0,1,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2025,22,POST,SEA,NE,00-0039815,T.Knight,Tyrice Knight,LB,LB,1,0,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2025,22,POST,SEA,NE,00-0034350,U.Nwosu,Uchenna Nwosu,LB,LB,0,0,0,0,0,0,0.0,0.0,1,1,45,1,1,0,0,0,0,0,0,0,1,5,0

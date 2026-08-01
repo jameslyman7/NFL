@@ -1,25 +1,25 @@
-﻿season,week,season_type,team,opponent,player_id,player_name,player_display_name,position,position_group,pass_cmp,pass_att,pass_yds,pass_td,pass_int,pass_sacks,pass_sack_yds,pass_fd,pass_2pt,rush_att,rush_yds,rush_td,rush_fum,rush_fum_lost,rush_fd,rush_2pt,rec,targets,rec_yds,rec_td,rec_fum,rec_fum_lost,rec_fd,rec_2pt
-2025,22,POST,NE,SEA,00-0035588,G.Bradbury,Garrett Bradbury,C,OL,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-2025,22,POST,NE,SEA,00-0040699,W.Campbell,Will Campbell,OT,OL,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-2025,22,POST,NE,SEA,00-0039851,D.Maye,Drake Maye,QB,QB,27,43,295,2,2,6,-43,14,0,5,37,0,0,0,1,0,0,0,0,0,0,0,0,0
-2025,22,POST,NE,SEA,00-0035628,D.Johnson,D'Ernest Johnson,RB,RB,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-2025,22,POST,NE,SEA,00-0036875,R.Stevenson,Rhamondre Stevenson,RB,RB,0,0,0,0,0,0,0,0,0,7,23,0,0,0,1,0,5,5,40,1,0,0,3,0
-2025,22,POST,NE,SEA,00-0040734,T.Henderson,TreVeyon Henderson,RB,RB,0,0,0,0,0,0,0,0,0,6,19,0,0,0,0,0,3,3,26,0,0,0,1,0
-2025,22,POST,NE,SEA,00-0032392,A.Hooper,Austin Hooper,TE,TE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,3,10,0,0,0,2,0
-2025,22,POST,NE,SEA,00-0033090,H.Henry,Hunter Henry,TE,TE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,5,31,0,0,0,1,0
-2025,22,POST,NE,SEA,00-0038621,D.Douglas,DeMario Douglas,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,7,45,0,0,0,2,0
-2025,22,POST,NE,SEA,00-0038608,K.Boutte,Kayshon Boutte,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,5,21,0,0,0,1,0
-2025,22,POST,NE,SEA,00-0040131,K.Williams,Kyle Williams,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,7,0,0,0,0,0
-2025,22,POST,NE,SEA,00-0033555,M.Hollins,Mack Hollins,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,8,78,1,0,0,3,0
-2025,22,POST,NE,SEA,00-0031588,S.Diggs,Stefon Diggs,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,37,0,0,0,1,0
-2025,22,POST,SEA,NE,00-0039926,J.Sundell,Jalen Sundell,OT,OL,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-2025,22,POST,SEA,NE,00-0034869,S.Darnold,Sam Darnold,QB,QB,19,38,202,1,0,1,-8,11,0,2,5,0,0,0,1,0,0,0,0,0,0,0,0,0
-2025,22,POST,SEA,NE,00-0038488,B.Russell,Brady Russell,RB,RB,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-2025,22,POST,SEA,NE,00-0039299,G.Holani,George Holani,RB,RB,0,0,0,0,0,0,0,0,0,2,6,0,0,0,1,0,1,1,7,0,0,0,0,0
-2025,22,POST,SEA,NE,00-0038134,K.Walker,Kenneth Walker III,RB,RB,0,0,0,0,0,0,0,0,0,27,135,0,0,0,7,0,2,4,26,0,0,0,2,0
-2025,22,POST,SEA,NE,00-0039793,A.Barner,AJ Barner,TE,TE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,54,1,0,0,4,0
-2025,22,POST,SEA,NE,00-0033908,C.Kupp,Cooper Kupp,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,12,61,0,0,0,2,0
-2025,22,POST,SEA,NE,00-0037093,D.Young,Dareke Young,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-2025,22,POST,SEA,NE,00-0038752,J.Bobo,Jake Bobo,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-2025,22,POST,SEA,NE,00-0038543,J.Smith-Njigba,Jaxon Smith-Njigba,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,10,27,0,0,0,1,0
-2025,22,POST,SEA,NE,00-0037545,R.Shaheed,Rashid Shaheed,WR,WR,0,0,0,0,0,0,0,0,0,1,-5,0,0,0,0,0,2,5,27,0,0,0,2,0
+﻿season,week,season_type,team,opponent,player_id,player_name,player_display_name,position,position_group,pass_cmp,pass_att,pass_yds,pass_td,pass_int,pass_sacks,pass_sack_yds,pass_fd,pass_2pt,rush_att,rush_yds,rush_td,rush_fum,rush_fum_lost,rush_fd,rush_2pt,rec,targets,rec_yds,rec_td,rec_fum,rec_fum_lost,rec_fd,rec_2pt,penalties,penalty_yds
+2025,22,POST,NE,SEA,00-0035588,G.Bradbury,Garrett Bradbury,C,OL,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10
+2025,22,POST,NE,SEA,00-0040699,W.Campbell,Will Campbell,OT,OL,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,5
+2025,22,POST,NE,SEA,00-0039851,D.Maye,Drake Maye,QB,QB,27,43,295,2,2,6,-43,14,0,5,37,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+2025,22,POST,NE,SEA,00-0035628,D.Johnson,D'Ernest Johnson,RB,RB,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025,22,POST,NE,SEA,00-0036875,R.Stevenson,Rhamondre Stevenson,RB,RB,0,0,0,0,0,0,0,0,0,7,23,0,0,0,1,0,5,5,40,1,0,0,3,0,0,0
+2025,22,POST,NE,SEA,00-0040734,T.Henderson,TreVeyon Henderson,RB,RB,0,0,0,0,0,0,0,0,0,6,19,0,0,0,0,0,3,3,26,0,0,0,1,0,0,0
+2025,22,POST,NE,SEA,00-0032392,A.Hooper,Austin Hooper,TE,TE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,3,10,0,0,0,2,0,0,0
+2025,22,POST,NE,SEA,00-0033090,H.Henry,Hunter Henry,TE,TE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,5,31,0,0,0,1,0,0,0
+2025,22,POST,NE,SEA,00-0038621,D.Douglas,DeMario Douglas,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,7,45,0,0,0,2,0,0,0
+2025,22,POST,NE,SEA,00-0038608,K.Boutte,Kayshon Boutte,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,5,21,0,0,0,1,0,0,0
+2025,22,POST,NE,SEA,00-0040131,K.Williams,Kyle Williams,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,7,0,0,0,0,0,0,0
+2025,22,POST,NE,SEA,00-0033555,M.Hollins,Mack Hollins,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,8,78,1,0,0,3,0,0,0
+2025,22,POST,NE,SEA,00-0031588,S.Diggs,Stefon Diggs,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,37,0,0,0,1,0,0,0
+2025,22,POST,SEA,NE,00-0039926,J.Sundell,Jalen Sundell,OT,OL,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,10
+2025,22,POST,SEA,NE,00-0034869,S.Darnold,Sam Darnold,QB,QB,19,38,202,1,0,1,-8,11,0,2,5,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+2025,22,POST,SEA,NE,00-0038488,B.Russell,Brady Russell,RB,RB,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025,22,POST,SEA,NE,00-0039299,G.Holani,George Holani,RB,RB,0,0,0,0,0,0,0,0,0,2,6,0,0,0,1,0,1,1,7,0,0,0,0,0,0,0
+2025,22,POST,SEA,NE,00-0038134,K.Walker,Kenneth Walker III,RB,RB,0,0,0,0,0,0,0,0,0,27,135,0,0,0,7,0,2,4,26,0,0,0,2,0,0,0
+2025,22,POST,SEA,NE,00-0039793,A.Barner,AJ Barner,TE,TE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,54,1,0,0,4,0,0,0
+2025,22,POST,SEA,NE,00-0033908,C.Kupp,Cooper Kupp,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,12,61,0,0,0,2,0,0,0
+2025,22,POST,SEA,NE,00-0037093,D.Young,Dareke Young,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025,22,POST,SEA,NE,00-0038752,J.Bobo,Jake Bobo,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025,22,POST,SEA,NE,00-0038543,J.Smith-Njigba,Jaxon Smith-Njigba,WR,WR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,10,27,0,0,0,1,0,0,0
+2025,22,POST,SEA,NE,00-0037545,R.Shaheed,Rashid Shaheed,WR,WR,0,0,0,0,0,0,0,0,0,1,-5,0,0,0,0,0,2,5,27,0,0,0,2,0,0,0

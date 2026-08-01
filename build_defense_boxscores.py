@@ -2,11 +2,16 @@
 
 from __future__ import annotations
 
-import win_ssl  # noqa: F401 — must run before pandas (HTTPS downloads)
-
+import os
 import subprocess
 import sys
 from pathlib import Path
+
+if sys.platform == "win32":
+    os.environ.pop("SSLKEYLOGFILE", None)
+    import ssl
+
+    _ = ssl.OPENSSL_VERSION
 
 import pandas as pd
 
@@ -49,6 +54,8 @@ BOXSCORE_COLUMNS = {
     "fumble_recovery_opp": "fum_rec_opp",
     "fumble_recovery_yards_opp": "fum_rec_yds_opp",
     "fumble_recovery_tds": "fum_rec_td",
+    "penalties": "penalties",
+    "penalty_yards": "penalty_yds",
 }
 
 COUNTING_STAT_COLUMNS = [
@@ -72,6 +79,8 @@ COUNTING_STAT_COLUMNS = [
     "fum_rec_opp",
     "fum_rec_yds_opp",
     "fum_rec_td",
+    "penalties",
+    "penalty_yds",
 ]
 
 
@@ -91,18 +100,15 @@ def load_defense_weekly_boxscores(season: int) -> pd.DataFrame:
 
 
 def export_boxscores(boxscores: pd.DataFrame, season: int) -> Path:
-    """Write season archive CSV and one CSV per week."""
+    """Write one CSV per week."""
     archive_dir = Path("archive") / str(season) / "defense"
     archive_dir.mkdir(parents=True, exist_ok=True)
-
-    season_file = archive_dir / f"{season}_defense_weekly_boxscores.csv"
-    boxscores.to_csv(season_file, index=False, encoding="utf-8-sig")
 
     for week, week_df in boxscores.groupby("week", sort=True):
         week_file = archive_dir / f"week_{int(week):02d}_defense_boxscore.csv"
         week_df.to_csv(week_file, index=False, encoding="utf-8-sig")
 
-    return season_file
+    return archive_dir
 
 
 def main() -> None:
@@ -116,12 +122,12 @@ def main() -> None:
     print(f"  {players:,} unique defensive players")
     print(f"  weeks {weeks[0]}–{weeks[-1]} ({boxscores['season_type'].nunique()} season types)\n")
 
-    output_file = export_boxscores(boxscores, SEASON)
-    print(f"Saved season file:\n  {output_file.resolve()}")
-    print(f"Saved weekly files in:\n  {output_file.parent.resolve()}")
+    archive_dir = export_boxscores(boxscores, SEASON)
+    print(f"Saved weekly files in:\n  {archive_dir.resolve()}")
 
+    concat_script = Path(__file__).with_name("concat_defense_boxscores.py")
     print("\nRunning concat_defense_boxscores.py...")
-    subprocess.run([sys.executable, "concat_defense_boxscores.py"], check=True)
+    subprocess.run([sys.executable, str(concat_script)], check=True)
 
 
 if __name__ == "__main__":

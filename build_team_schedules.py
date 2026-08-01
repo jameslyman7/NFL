@@ -9,7 +9,7 @@ from pathlib import Path
 import nfl_data_py as nfl
 import pandas as pd
 
-SEASON = 2025
+SEASON = 2026
 
 OUTPUT_COLUMNS = [
     "gameday",
