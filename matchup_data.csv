@@ -1,17 +1,3 @@
-date,team_name,home_team,value1,value2
-Wednesday 5:20PM PDT,Patriots,Seahawks,44.5,-3.5
-Thursday 5:35PM PDT,49ers,Rams,48.5,-3
-Sunday 10:00AM PDT,Browns,Jaguars,40.5,-7.5
-Sunday 10:00AM PDT,Buccaneers,Bengals,50.5,-3.5
-Sunday 10:00AM PDT,Ravens,Colts,-3.5,49.5
-Sunday 10:00AM PDT,Falcons,Steelers,42.5,-3
-Sunday 10:00AM PDT,Bills,Texans,-1.5,45.5
-Sunday 10:00AM PDT,Bears,Panthers,-2.5,44.5
-Sunday 10:00AM PDT,Jets,Titans,39.5,-3
-Sunday 10:00AM PDT,Saints,Lions,48.5,-7
-Sunday 1:25PM PDT,Cardinals,Chargers,45.5,-11.5
-Sunday 1:25PM PDT,Dolphins,Raiders,41.5,-3
-Sunday 1:25PM PDT,Commanders,Eagles,46.5,-5.5
-Sunday 1:25PM PDT,Packers,Vikings,-1.5,44.5
-Sunday 5:20PM PDT,Cowboys,Giants,-2.5,48.5
-Monday 5:15PM PDT,Broncos,Chiefs,42.5,-2.5
+﻿week,week_label,season,date,time,away_team,away_code,home_team,home_code,away_spread,home_spread,total
+1,Week 1,2026,2026-09-09,17:20,Patriots,NE,Seahawks,SEA,+3.5,-3.5,44.5
+1,Week 1,2026,2026-09-10,17:35,49ers,SF,Rams,LA,+2.5,-2.5,48.5
