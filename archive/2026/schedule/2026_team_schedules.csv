@@ -1,545 +1,545 @@
-﻿gameday,weekday,gametime,season,season_type,week,team,opponent,home_away,div_game,location,stadium,roof,surface,team_rest,team_spread,total_line,total_points,over_under,team_score,opponent_score,team_qb,opponent_qb,team_coach,opponent_coach,game_id
-2026-09-13,Sunday,16:25,2026,REG,1,ARI,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,7,11.5,46.5,,,,,,,Jonathan Gannon,Jim Harbaugh,2026_01_ARI_LAC
-2026-09-20,Sunday,16:25,2026,REG,2,ARI,SEA,Home,1,Home,State Farm Stadium,,grass,7,10.0,44.5,,,,,,,Jonathan Gannon,Mike Macdonald,2026_02_SEA_ARI
-2026-09-27,Sunday,16:05,2026,REG,3,ARI,SF,Away,1,Home,Levi's Stadium,outdoors,grass,7,11.5,46.5,,,,,,,Jonathan Gannon,Kyle Shanahan,2026_03_ARI_SF
-2026-10-04,Sunday,13:00,2026,REG,4,ARI,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Jonathan Gannon,John Harbaugh,2026_04_ARI_NYG
-2026-10-11,Sunday,16:25,2026,REG,5,ARI,DET,Home,0,Home,State Farm Stadium,,grass,7,,,,,,,,,Jonathan Gannon,Dan Campbell,2026_05_DET_ARI
-2026-10-18,Sunday,16:05,2026,REG,6,ARI,LA,Away,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,Jonathan Gannon,Sean McVay,2026_06_ARI_LA
-2026-10-25,Sunday,16:05,2026,REG,7,ARI,DEN,Home,0,Home,State Farm Stadium,,grass,7,,,,,,,,,Jonathan Gannon,Sean Payton,2026_07_DEN_ARI
-2026-11-01,Sunday,13:00,2026,REG,8,ARI,DAL,Away,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,Jonathan Gannon,Brian Schottenheimer,2026_08_ARI_DAL
-2026-11-08,Sunday,16:25,2026,REG,9,ARI,SEA,Away,1,Home,Lumen Field,outdoors,fieldturf,7,,,,,,,,,Jonathan Gannon,Mike Macdonald,2026_09_ARI_SEA
-2026-11-15,Sunday,16:05,2026,REG,10,ARI,LA,Home,1,Home,State Farm Stadium,,grass,7,,,,,,,,,Jonathan Gannon,Sean McVay,2026_10_LA_ARI
-2026-11-22,Sunday,13:00,2026,REG,11,ARI,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,Jonathan Gannon,Andy Reid,2026_11_ARI_KC
-2026-11-29,Sunday,16:25,2026,REG,12,ARI,WAS,Home,0,Home,State Farm Stadium,,grass,7,,,,,,,,,Jonathan Gannon,Dan Quinn,2026_12_WAS_ARI
-2026-12-06,Sunday,16:05,2026,REG,13,ARI,PHI,Home,0,Home,State Farm Stadium,,grass,7,,,,,,,,,Jonathan Gannon,Nick Sirianni,2026_13_PHI_ARI
-2026-12-20,Sunday,16:05,2026,REG,15,ARI,NYJ,Home,0,Home,State Farm Stadium,,grass,14,,,,,,,,,Jonathan Gannon,Aaron Glenn,2026_15_NYJ_ARI
-2026-12-27,Sunday,13:00,2026,REG,16,ARI,NO,Away,0,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,Jonathan Gannon,Kellen Moore,2026_16_ARI_NO
-2027-01-03,Sunday,16:05,2026,REG,17,ARI,LV,Home,0,Home,State Farm Stadium,,grass,7,,,,,,,,,Jonathan Gannon,Klint Kubliak,2026_17_LV_ARI
-2027-01-10,Sunday,13:00,2026,REG,18,ARI,SF,Home,1,Home,State Farm Stadium,,grass,7,,,,,,,,,Jonathan Gannon,Kyle Shanahan,2026_18_SF_ARI
-2026-09-13,Sunday,13:00,2026,REG,1,ATL,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,7,3.0,41.5,,,,,,,Raheem Morris,Mike McCarthy,2026_01_ATL_PIT
-2026-09-20,Sunday,13:00,2026,REG,2,ATL,CAR,Home,1,Home,Mercedes-Benz Stadium,,fieldturf,7,-1.5,43.5,,,,,,,Raheem Morris,Dave Canales,2026_02_CAR_ATL
-2026-09-24,Thursday,20:15,2026,REG,3,ATL,GB,Away,0,Home,Lambeau Field,outdoors,grass,4,7.5,46.5,,,,,,,Raheem Morris,Matt LaFleur,2026_03_ATL_GB
-2026-10-05,Monday,20:15,2026,REG,4,ATL,NO,Away,1,Home,Caesars Superdome,dome,sportturf,11,,,,,,,,,Raheem Morris,Kellen Moore,2026_04_ATL_NO
-2026-10-11,Sunday,20:20,2026,REG,5,ATL,BAL,Home,0,Home,Mercedes-Benz Stadium,,fieldturf,6,,,,,,,,,Raheem Morris,Jesse Minter,2026_05_BAL_ATL
-2026-10-18,Sunday,13:00,2026,REG,6,ATL,CHI,Home,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,Raheem Morris,Ben Johnson,2026_06_CHI_ATL
-2026-10-25,Sunday,13:00,2026,REG,7,ATL,SF,Home,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,Raheem Morris,Kyle Shanahan,2026_07_SF_ATL
-2026-11-01,Sunday,13:00,2026,REG,8,ATL,TB,Away,1,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,Raheem Morris,Todd Bowles,2026_08_ATL_TB
-2026-11-08,Sunday,09:30,2026,REG,9,ATL,CIN,Home,0,Neutral,Bernabeu,,fieldturf,7,,,,,,,,,Raheem Morris,Zac Taylor,2026_09_CIN_ATL
-2026-11-15,Sunday,13:00,2026,REG,10,ATL,KC,Home,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,Raheem Morris,Andy Reid,2026_10_KC_ATL
-2026-11-29,Sunday,13:00,2026,REG,12,ATL,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,14,,,,,,,,,Raheem Morris,Kevin O'Connell,2026_12_ATL_MIN
-2026-12-06,Sunday,13:00,2026,REG,13,ATL,DET,Home,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,Raheem Morris,Dan Campbell,2026_13_DET_ATL
-2026-12-13,Sunday,13:00,2026,REG,14,ATL,CLE,Away,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,Raheem Morris,Todd Monken,2026_14_ATL_CLE
-2026-12-20,Sunday,13:00,2026,REG,15,ATL,WAS,Away,0,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,Raheem Morris,Dan Quinn,2026_15_ATL_WAS
-2026-12-27,Sunday,13:00,2026,REG,16,ATL,TB,Home,1,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,Raheem Morris,Todd Bowles,2026_16_TB_ATL
-2027-01-03,Sunday,13:00,2026,REG,17,ATL,NO,Home,1,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,Raheem Morris,Kellen Moore,2026_17_NO_ATL
-2027-01-10,Sunday,13:00,2026,REG,18,ATL,CAR,Away,1,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,Raheem Morris,Dave Canales,2026_18_ATL_CAR
-2026-09-13,Sunday,13:00,2026,REG,1,BAL,IND,Away,0,Home,Lucas Oil Stadium,,fieldturf,7,-3.5,49.5,,,,,,,Jesse Minter,Shane Steichen,2026_01_BAL_IND
-2026-09-20,Sunday,13:00,2026,REG,2,BAL,NO,Home,0,Home,M&T Bank Stadium,outdoors,grass,7,-7.5,46.5,,,,,,,Jesse Minter,Kellen Moore,2026_02_NO_BAL
-2026-09-27,Sunday,16:25,2026,REG,3,BAL,DAL,Away,0,Neutral,Maracana Stadium,,matrixturf,7,-2.5,51.5,,,,,,,Jesse Minter,Brian Schottenheimer,2026_03_BAL_DAL
-2026-10-04,Sunday,13:00,2026,REG,4,BAL,TEN,Home,0,Home,M&T Bank Stadium,outdoors,grass,7,,,,,,,,,Jesse Minter,Robert Saleh,2026_04_TEN_BAL
-2026-10-11,Sunday,20:20,2026,REG,5,BAL,ATL,Away,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,Jesse Minter,Raheem Morris,2026_05_BAL_ATL
-2026-10-18,Sunday,13:00,2026,REG,6,BAL,CLE,Away,1,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,Jesse Minter,Todd Monken,2026_06_BAL_CLE
-2026-10-25,Sunday,13:00,2026,REG,7,BAL,CIN,Home,1,Home,M&T Bank Stadium,outdoors,grass,7,,,,,,,,,Jesse Minter,Zac Taylor,2026_07_CIN_BAL
-2026-11-01,Sunday,13:00,2026,REG,8,BAL,BUF,Away,0,Home,Highmark Stadium,outdoors,a_turf,7,,,,,,,,,Jesse Minter,Sean McDermott,2026_08_BAL_BUF
-2026-11-05,Thursday,20:15,2026,REG,9,BAL,JAX,Home,0,Home,M&T Bank Stadium,outdoors,grass,4,,,,,,,,,Jesse Minter,Liam Coen,2026_09_JAX_BAL
-2026-11-16,Monday,20:15,2026,REG,10,BAL,LAC,Home,0,Home,M&T Bank Stadium,outdoors,grass,11,,,,,,,,,Jesse Minter,Jim Harbaugh,2026_10_LAC_BAL
-2026-11-22,Sunday,13:00,2026,REG,11,BAL,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,6,,,,,,,,,Jesse Minter,Dave Canales,2026_11_BAL_CAR
-2026-11-29,Sunday,13:00,2026,REG,12,BAL,HOU,Away,0,Home,Reliant Stadium,,astroturf,7,,,,,,,,,Jesse Minter,DeMeco Ryans,2026_12_BAL_HOU
-2026-12-13,Sunday,13:00,2026,REG,14,BAL,TB,Home,0,Home,M&T Bank Stadium,outdoors,grass,14,,,,,,,,,Jesse Minter,Todd Bowles,2026_14_TB_BAL
-2026-12-20,Sunday,13:00,2026,REG,15,BAL,PIT,Away,1,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,Jesse Minter,Mike McCarthy,2026_15_BAL_PIT
-2026-12-27,Sunday,13:00,2026,REG,16,BAL,CLE,Home,1,Home,M&T Bank Stadium,outdoors,grass,7,,,,,,,,,Jesse Minter,Todd Monken,2026_16_CLE_BAL
-2026-12-31,Thursday,20:15,2026,REG,17,BAL,CIN,Away,1,Home,Paycor Stadium,outdoors,fieldturf,4,,,,,,,,,Jesse Minter,Zac Taylor,2026_17_BAL_CIN
-2027-01-10,Sunday,13:00,2026,REG,18,BAL,PIT,Home,1,Home,M&T Bank Stadium,outdoors,grass,10,,,,,,,,,Jesse Minter,Mike McCarthy,2026_18_PIT_BAL
-2026-09-13,Sunday,13:00,2026,REG,1,BUF,HOU,Away,0,Home,Reliant Stadium,,astroturf,7,-1.5,44.5,,,,,,,Sean McDermott,DeMeco Ryans,2026_01_BUF_HOU
-2026-09-17,Thursday,20:15,2026,REG,2,BUF,DET,Home,0,Home,Highmark Stadium,outdoors,a_turf,4,-3.0,52.5,,,,,,,Sean McDermott,Dan Campbell,2026_02_DET_BUF
-2026-09-27,Sunday,13:00,2026,REG,3,BUF,LAC,Home,0,Home,Highmark Stadium,outdoors,a_turf,10,-3.0,48.5,,,,,,,Sean McDermott,Jim Harbaugh,2026_03_LAC_BUF
-2026-10-04,Sunday,13:00,2026,REG,4,BUF,NE,Home,1,Home,Highmark Stadium,outdoors,a_turf,7,,,,,,,,,Sean McDermott,Mike Vrabel,2026_04_NE_BUF
-2026-10-12,Monday,20:15,2026,REG,5,BUF,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,8,,,,,,,,,Sean McDermott,Sean McVay,2026_05_BUF_LA
-2026-10-18,Sunday,16:25,2026,REG,6,BUF,LV,Away,0,Home,Allegiant Stadium,dome,grass,6,,,,,,,,,Sean McDermott,Klint Kubliak,2026_06_BUF_LV
-2026-11-01,Sunday,13:00,2026,REG,8,BUF,BAL,Home,0,Home,Highmark Stadium,outdoors,a_turf,14,,,,,,,,,Sean McDermott,Jesse Minter,2026_08_BAL_BUF
-2026-11-09,Monday,20:15,2026,REG,9,BUF,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,8,,,,,,,,,Sean McDermott,Kevin O'Connell,2026_09_BUF_MIN
-2026-11-15,Sunday,13:00,2026,REG,10,BUF,NYJ,Away,1,Home,MetLife Stadium,outdoors,fieldturf,6,,,,,,,,,Sean McDermott,Aaron Glenn,2026_10_BUF_NYJ
-2026-11-22,Sunday,13:00,2026,REG,11,BUF,MIA,Home,1,Home,Highmark Stadium,outdoors,a_turf,7,,,,,,,,,Sean McDermott,Jeff Hafley,2026_11_MIA_BUF
-2026-11-26,Thursday,20:20,2026,REG,12,BUF,KC,Home,0,Home,Highmark Stadium,outdoors,a_turf,4,,,,,,,,,Sean McDermott,Andy Reid,2026_12_KC_BUF
-2026-12-06,Sunday,16:25,2026,REG,13,BUF,NE,Away,1,Home,Gillette Stadium,outdoors,fieldturf,10,,,,,,,,,Sean McDermott,Mike Vrabel,2026_13_BUF_NE
-2026-12-13,Sunday,20:20,2026,REG,14,BUF,GB,Away,0,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,Sean McDermott,Matt LaFleur,2026_14_BUF_GB
-2026-12-19,Saturday,20:20,2026,REG,15,BUF,CHI,Home,0,Home,Highmark Stadium,outdoors,a_turf,6,,,,,,,,,Sean McDermott,Ben Johnson,2026_15_CHI_BUF
-2026-12-25,Friday,16:30,2026,REG,16,BUF,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,6,,,,,,,,,Sean McDermott,Sean Payton,2026_16_BUF_DEN
-2027-01-03,Sunday,13:00,2026,REG,17,BUF,MIA,Away,1,Home,Hard Rock Stadium,outdoors,grass,9,,,,,,,,,Sean McDermott,Jeff Hafley,2026_17_BUF_MIA
-2027-01-10,Sunday,13:00,2026,REG,18,BUF,NYJ,Home,1,Home,Highmark Stadium,outdoors,a_turf,7,,,,,,,,,Sean McDermott,Aaron Glenn,2026_18_NYJ_BUF
-2026-09-13,Sunday,13:00,2026,REG,1,CAR,CHI,Home,0,Home,Bank of America Stadium,outdoors,grass,7,2.5,44.5,,,,,,,Dave Canales,Ben Johnson,2026_01_CHI_CAR
-2026-09-20,Sunday,13:00,2026,REG,2,CAR,ATL,Away,1,Home,Mercedes-Benz Stadium,,fieldturf,7,1.5,43.5,,,,,,,Dave Canales,Raheem Morris,2026_02_CAR_ATL
-2026-09-27,Sunday,13:00,2026,REG,3,CAR,CLE,Away,0,Home,Huntington Bank Field,outdoors,grass,7,-1.5,39.5,,,,,,,Dave Canales,Todd Monken,2026_03_CAR_CLE
-2026-10-04,Sunday,20:20,2026,REG,4,CAR,DET,Home,0,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,Dave Canales,Dan Campbell,2026_04_DET_CAR
-2026-10-18,Sunday,13:00,2026,REG,6,CAR,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,14,,,,,,,,,Dave Canales,Nick Sirianni,2026_06_CAR_PHI
-2026-10-25,Sunday,13:00,2026,REG,7,CAR,TB,Home,1,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,Dave Canales,Todd Bowles,2026_07_TB_CAR
-2026-10-29,Thursday,20:15,2026,REG,8,CAR,GB,Away,0,Home,Lambeau Field,outdoors,grass,4,,,,,,,,,Dave Canales,Matt LaFleur,2026_08_CAR_GB
-2026-11-08,Sunday,13:00,2026,REG,9,CAR,DEN,Home,0,Home,Bank of America Stadium,outdoors,grass,10,,,,,,,,,Dave Canales,Sean Payton,2026_09_DEN_CAR
-2026-11-15,Sunday,13:00,2026,REG,10,CAR,NO,Away,1,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,Dave Canales,Kellen Moore,2026_10_CAR_NO
-2026-11-22,Sunday,13:00,2026,REG,11,CAR,BAL,Home,0,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,Dave Canales,Jesse Minter,2026_11_BAL_CAR
-2026-11-30,Monday,20:15,2026,REG,12,CAR,TB,Away,1,Home,Raymond James Stadium,outdoors,grass,8,,,,,,,,,Dave Canales,Todd Bowles,2026_12_CAR_TB
-2026-12-06,Sunday,16:25,2026,REG,13,CAR,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,6,,,,,,,,,Dave Canales,Kevin O'Connell,2026_13_CAR_MIN
-2026-12-13,Sunday,13:00,2026,REG,14,CAR,NO,Home,1,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,Dave Canales,Kellen Moore,2026_14_NO_CAR
-2026-12-20,Sunday,13:00,2026,REG,15,CAR,CIN,Home,0,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,Dave Canales,Zac Taylor,2026_15_CIN_CAR
-2026-12-27,Sunday,13:00,2026,REG,16,CAR,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,Dave Canales,Mike McCarthy,2026_16_CAR_PIT
-2027-01-03,Sunday,13:00,2026,REG,17,CAR,SEA,Home,0,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,Dave Canales,Mike Macdonald,2026_17_SEA_CAR
-2027-01-10,Sunday,13:00,2026,REG,18,CAR,ATL,Home,1,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,Dave Canales,Raheem Morris,2026_18_ATL_CAR
-2026-09-13,Sunday,13:00,2026,REG,1,CHI,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,7,-2.5,44.5,,,,,,,Ben Johnson,Dave Canales,2026_01_CHI_CAR
-2026-09-20,Sunday,13:00,2026,REG,2,CHI,MIN,Home,1,Home,Soldier Field,outdoors,grass,7,-3.5,45.5,,,,,,,Ben Johnson,Kevin O'Connell,2026_02_MIN_CHI
-2026-09-28,Monday,20:15,2026,REG,3,CHI,PHI,Home,0,Home,Soldier Field,outdoors,grass,8,-1.5,46.5,,,,,,,Ben Johnson,Nick Sirianni,2026_03_PHI_CHI
-2026-10-04,Sunday,13:00,2026,REG,4,CHI,NYJ,Home,0,Home,Soldier Field,outdoors,grass,6,-8.5,45.5,,,,,,,Ben Johnson,Aaron Glenn,2026_04_NYJ_CHI
-2026-10-11,Sunday,16:25,2026,REG,5,CHI,GB,Away,1,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,Ben Johnson,Matt LaFleur,2026_05_CHI_GB
-2026-10-18,Sunday,13:00,2026,REG,6,CHI,ATL,Away,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,Ben Johnson,Raheem Morris,2026_06_CHI_ATL
-2026-10-22,Thursday,20:15,2026,REG,7,CHI,NE,Home,0,Home,Soldier Field,outdoors,grass,4,,,,,,,,,Ben Johnson,Mike Vrabel,2026_07_NE_CHI
-2026-11-02,Monday,20:15,2026,REG,8,CHI,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,11,,,,,,,,,Ben Johnson,Mike Macdonald,2026_08_CHI_SEA
-2026-11-08,Sunday,20:20,2026,REG,9,CHI,TB,Home,0,Home,Soldier Field,outdoors,grass,6,,,,,,,,,Ben Johnson,Todd Bowles,2026_09_TB_CHI
-2026-11-22,Sunday,13:00,2026,REG,11,CHI,NO,Home,0,Home,Soldier Field,outdoors,grass,14,,,,,,,,,Ben Johnson,Kellen Moore,2026_11_NO_CHI
-2026-11-26,Thursday,13:00,2026,REG,12,CHI,DET,Away,1,Home,Ford Field,dome,fieldturf,4,,,,,,,,,Ben Johnson,Dan Campbell,2026_12_CHI_DET
-2026-12-06,Sunday,13:00,2026,REG,13,CHI,JAX,Home,0,Home,Soldier Field,outdoors,grass,10,,,,,,,,,Ben Johnson,Liam Coen,2026_13_JAX_CHI
-2026-12-13,Sunday,13:00,2026,REG,14,CHI,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,Ben Johnson,Jeff Hafley,2026_14_CHI_MIA
-2026-12-19,Saturday,20:20,2026,REG,15,CHI,BUF,Away,0,Home,Highmark Stadium,outdoors,a_turf,6,,,,,,,,,Ben Johnson,Sean McDermott,2026_15_CHI_BUF
-2026-12-25,Friday,13:00,2026,REG,16,CHI,GB,Home,1,Home,Soldier Field,outdoors,grass,6,,,,,,,,,Ben Johnson,Matt LaFleur,2026_16_GB_CHI
-2027-01-03,Sunday,16:25,2026,REG,17,CHI,DET,Home,1,Home,Soldier Field,outdoors,grass,9,,,,,,,,,Ben Johnson,Dan Campbell,2026_17_DET_CHI
-2027-01-10,Sunday,13:00,2026,REG,18,CHI,MIN,Away,1,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,Ben Johnson,Kevin O'Connell,2026_18_CHI_MIN
-2026-09-13,Sunday,13:00,2026,REG,1,CIN,TB,Home,0,Home,Paycor Stadium,outdoors,fieldturf,7,-3.5,52.5,,,,,,,Zac Taylor,Todd Bowles,2026_01_TB_CIN
-2026-09-20,Sunday,13:00,2026,REG,2,CIN,HOU,Away,0,Home,Reliant Stadium,,astroturf,7,2.5,46.5,,,,,,,Zac Taylor,DeMeco Ryans,2026_02_CIN_HOU
-2026-09-27,Sunday,13:00,2026,REG,3,CIN,PIT,Away,1,Home,Acrisure Stadium,outdoors,grass,7,-1.5,47.5,,,,,,,Zac Taylor,Mike McCarthy,2026_03_CIN_PIT
-2026-10-04,Sunday,13:00,2026,REG,4,CIN,JAX,Home,0,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,Zac Taylor,Liam Coen,2026_04_JAX_CIN
-2026-10-11,Sunday,13:00,2026,REG,5,CIN,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,Zac Taylor,Jeff Hafley,2026_05_CIN_MIA
-2026-10-25,Sunday,13:00,2026,REG,7,CIN,BAL,Away,1,Home,M&T Bank Stadium,outdoors,grass,14,,,,,,,,,Zac Taylor,Jesse Minter,2026_07_CIN_BAL
-2026-11-01,Sunday,13:00,2026,REG,8,CIN,TEN,Home,0,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,Zac Taylor,Robert Saleh,2026_08_TEN_CIN
-2026-11-08,Sunday,09:30,2026,REG,9,CIN,ATL,Away,0,Neutral,Bernabeu,,fieldturf,7,,,,,,,,,Zac Taylor,Raheem Morris,2026_09_CIN_ATL
-2026-11-15,Sunday,20:20,2026,REG,10,CIN,PIT,Home,1,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,Zac Taylor,Mike McCarthy,2026_10_PIT_CIN
-2026-11-23,Monday,20:15,2026,REG,11,CIN,WAS,Away,0,Home,Northwest Stadium,outdoors,grass,8,,,,,,,,,Zac Taylor,Dan Quinn,2026_11_CIN_WAS
-2026-11-29,Sunday,13:00,2026,REG,12,CIN,NO,Home,0,Home,Paycor Stadium,outdoors,fieldturf,6,,,,,,,,,Zac Taylor,Kellen Moore,2026_12_NO_CIN
-2026-12-06,Sunday,13:00,2026,REG,13,CIN,CLE,Away,1,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,Zac Taylor,Todd Monken,2026_13_CIN_CLE
-2026-12-13,Sunday,16:25,2026,REG,14,CIN,KC,Home,0,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,Zac Taylor,Andy Reid,2026_14_KC_CIN
-2026-12-20,Sunday,13:00,2026,REG,15,CIN,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,Zac Taylor,Dave Canales,2026_15_CIN_CAR
-2026-12-27,Sunday,13:00,2026,REG,16,CIN,IND,Away,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,Zac Taylor,Shane Steichen,2026_16_CIN_IND
-2026-12-31,Thursday,20:15,2026,REG,17,CIN,BAL,Home,1,Home,Paycor Stadium,outdoors,fieldturf,4,,,,,,,,,Zac Taylor,Jesse Minter,2026_17_BAL_CIN
-2027-01-10,Sunday,13:00,2026,REG,18,CIN,CLE,Home,1,Home,Paycor Stadium,outdoors,fieldturf,10,,,,,,,,,Zac Taylor,Todd Monken,2026_18_CLE_CIN
-2026-09-13,Sunday,13:00,2026,REG,1,CLE,JAX,Away,0,Home,EverBank Stadium,outdoors,grass,7,7.5,40.5,,,,,,,Todd Monken,Liam Coen,2026_01_CLE_JAX
-2026-09-20,Sunday,13:00,2026,REG,2,CLE,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,7,6.0,42.5,,,,,,,Todd Monken,Todd Bowles,2026_02_CLE_TB
-2026-09-27,Sunday,13:00,2026,REG,3,CLE,CAR,Home,0,Home,Huntington Bank Field,outdoors,grass,7,1.5,39.5,,,,,,,Todd Monken,Dave Canales,2026_03_CAR_CLE
-2026-10-01,Thursday,20:15,2026,REG,4,CLE,PIT,Home,1,Home,Huntington Bank Field,outdoors,grass,4,2.5,40.5,,,,,,,Todd Monken,Mike McCarthy,2026_04_PIT_CLE
-2026-10-11,Sunday,13:00,2026,REG,5,CLE,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,10,,,,,,,,,Todd Monken,Aaron Glenn,2026_05_CLE_NYJ
-2026-10-18,Sunday,13:00,2026,REG,6,CLE,BAL,Home,1,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,Todd Monken,Jesse Minter,2026_06_BAL_CLE
-2026-10-25,Sunday,13:00,2026,REG,7,CLE,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,Todd Monken,Robert Saleh,2026_07_CLE_TEN
-2026-11-01,Sunday,13:00,2026,REG,8,CLE,PIT,Away,1,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,Todd Monken,Mike McCarthy,2026_08_CLE_PIT
-2026-11-08,Sunday,13:00,2026,REG,9,CLE,NO,Away,0,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,Todd Monken,Kellen Moore,2026_09_CLE_NO
-2026-11-15,Sunday,13:00,2026,REG,10,CLE,HOU,Home,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,Todd Monken,DeMeco Ryans,2026_10_HOU_CLE
-2026-11-29,Sunday,13:00,2026,REG,12,CLE,LV,Home,0,Home,Huntington Bank Field,outdoors,grass,14,,,,,,,,,Todd Monken,Klint Kubliak,2026_12_LV_CLE
-2026-12-06,Sunday,13:00,2026,REG,13,CLE,CIN,Home,1,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,Todd Monken,Zac Taylor,2026_13_CIN_CLE
-2026-12-13,Sunday,13:00,2026,REG,14,CLE,ATL,Home,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,Todd Monken,Raheem Morris,2026_14_ATL_CLE
-2026-12-20,Sunday,13:00,2026,REG,15,CLE,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Todd Monken,John Harbaugh,2026_15_CLE_NYG
-2026-12-27,Sunday,13:00,2026,REG,16,CLE,BAL,Away,1,Home,M&T Bank Stadium,outdoors,grass,7,,,,,,,,,Todd Monken,Jesse Minter,2026_16_CLE_BAL
-2027-01-03,Sunday,13:00,2026,REG,17,CLE,IND,Home,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,Todd Monken,Shane Steichen,2026_17_IND_CLE
-2027-01-10,Sunday,13:00,2026,REG,18,CLE,CIN,Away,1,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,Todd Monken,Zac Taylor,2026_18_CLE_CIN
-2026-09-13,Sunday,20:20,2026,REG,1,DAL,NYG,Away,1,Home,MetLife Stadium,outdoors,fieldturf,7,-2.5,47.5,,,,,,,Brian Schottenheimer,John Harbaugh,2026_01_DAL_NYG
-2026-09-20,Sunday,16:25,2026,REG,2,DAL,WAS,Home,1,Home,AT&T Stadium,,matrixturf,7,-4.5,51.5,,,,,,,Brian Schottenheimer,Dan Quinn,2026_02_WAS_DAL
-2026-09-27,Sunday,16:25,2026,REG,3,DAL,BAL,Home,0,Neutral,Maracana Stadium,,matrixturf,7,2.5,51.5,,,,,,,Brian Schottenheimer,Jesse Minter,2026_03_BAL_DAL
-2026-10-04,Sunday,13:00,2026,REG,4,DAL,HOU,Away,0,Home,Reliant Stadium,,astroturf,7,,,,,,,,,Brian Schottenheimer,DeMeco Ryans,2026_04_DAL_HOU
-2026-10-08,Thursday,20:15,2026,REG,5,DAL,TB,Home,0,Home,AT&T Stadium,,matrixturf,4,,,,,,,,,Brian Schottenheimer,Todd Bowles,2026_05_TB_DAL
-2026-10-18,Sunday,20:20,2026,REG,6,DAL,GB,Away,0,Home,Lambeau Field,outdoors,grass,10,,,,,,,,,Brian Schottenheimer,Matt LaFleur,2026_06_DAL_GB
-2026-10-26,Monday,20:15,2026,REG,7,DAL,PHI,Away,1,Home,Lincoln Financial Field,outdoors,grass,8,,,,,,,,,Brian Schottenheimer,Nick Sirianni,2026_07_DAL_PHI
-2026-11-01,Sunday,13:00,2026,REG,8,DAL,ARI,Home,0,Home,AT&T Stadium,,matrixturf,6,,,,,,,,,Brian Schottenheimer,Jonathan Gannon,2026_08_ARI_DAL
-2026-11-08,Sunday,13:00,2026,REG,9,DAL,IND,Away,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,Brian Schottenheimer,Shane Steichen,2026_09_DAL_IND
-2026-11-15,Sunday,16:25,2026,REG,10,DAL,SF,Home,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,Brian Schottenheimer,Kyle Shanahan,2026_10_SF_DAL
-2026-11-22,Sunday,13:00,2026,REG,11,DAL,TEN,Home,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,Brian Schottenheimer,Robert Saleh,2026_11_TEN_DAL
-2026-11-26,Thursday,16:30,2026,REG,12,DAL,PHI,Home,1,Home,AT&T Stadium,,matrixturf,4,,,,,,,,,Brian Schottenheimer,Nick Sirianni,2026_12_PHI_DAL
-2026-12-07,Monday,20:15,2026,REG,13,DAL,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,11,,,,,,,,,Brian Schottenheimer,Mike Macdonald,2026_13_DAL_SEA
-2026-12-20,Sunday,16:25,2026,REG,15,DAL,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,13,,,,,,,,,Brian Schottenheimer,Sean McVay,2026_15_DAL_LA
-2026-12-27,Sunday,20:20,2026,REG,16,DAL,JAX,Home,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,Brian Schottenheimer,Liam Coen,2026_16_JAX_DAL
-2027-01-03,Sunday,13:00,2026,REG,17,DAL,NYG,Home,1,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,Brian Schottenheimer,John Harbaugh,2026_17_NYG_DAL
-2027-01-10,Sunday,13:00,2026,REG,18,DAL,WAS,Away,1,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,Brian Schottenheimer,Dan Quinn,2026_18_DAL_WAS
-2026-09-14,Monday,20:15,2026,REG,1,DEN,KC,Away,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,3.0,42.5,,,,,,,Sean Payton,Andy Reid,2026_01_DEN_KC
-2026-09-20,Sunday,16:05,2026,REG,2,DEN,JAX,Home,0,Home,Empower Field at Mile High,outdoors,grass,6,-2.5,43.5,,,,,,,Sean Payton,Liam Coen,2026_02_JAX_DEN
-2026-09-27,Sunday,20:20,2026,REG,3,DEN,LA,Home,0,Home,Empower Field at Mile High,outdoors,grass,7,3.0,45.5,,,,,,,Sean Payton,Sean McVay,2026_03_LA_DEN
-2026-10-04,Sunday,16:25,2026,REG,4,DEN,SF,Away,0,Home,Levi's Stadium,outdoors,grass,7,,,,,,,,,Sean Payton,Kyle Shanahan,2026_04_DEN_SF
-2026-10-11,Sunday,16:05,2026,REG,5,DEN,LAC,Away,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,Sean Payton,Jim Harbaugh,2026_05_DEN_LAC
-2026-10-15,Thursday,20:15,2026,REG,6,DEN,SEA,Home,0,Home,Empower Field at Mile High,outdoors,grass,4,,,,,,,,,Sean Payton,Mike Macdonald,2026_06_SEA_DEN
-2026-10-25,Sunday,16:05,2026,REG,7,DEN,ARI,Away,0,Home,State Farm Stadium,,grass,10,,,,,,,,,Sean Payton,Jonathan Gannon,2026_07_DEN_ARI
-2026-11-01,Sunday,16:25,2026,REG,8,DEN,KC,Home,1,Home,Empower Field at Mile High,outdoors,grass,7,,,,,,,,,Sean Payton,Andy Reid,2026_08_KC_DEN
-2026-11-08,Sunday,13:00,2026,REG,9,DEN,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,Sean Payton,Dave Canales,2026_09_DEN_CAR
-2026-11-22,Sunday,16:25,2026,REG,11,DEN,LV,Home,1,Home,Empower Field at Mile High,outdoors,grass,14,,,,,,,,,Sean Payton,Klint Kubliak,2026_11_LV_DEN
-2026-11-27,Friday,15:00,2026,REG,12,DEN,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,5,,,,,,,,,Sean Payton,Mike McCarthy,2026_12_DEN_PIT
-2026-12-06,Sunday,16:05,2026,REG,13,DEN,MIA,Home,0,Home,Empower Field at Mile High,outdoors,grass,9,,,,,,,,,Sean Payton,Jeff Hafley,2026_13_MIA_DEN
-2026-12-13,Sunday,13:00,2026,REG,14,DEN,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Sean Payton,Aaron Glenn,2026_14_DEN_NYJ
-2026-12-20,Sunday,16:25,2026,REG,15,DEN,LV,Away,1,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,Sean Payton,Klint Kubliak,2026_15_DEN_LV
-2026-12-25,Friday,16:30,2026,REG,16,DEN,BUF,Home,0,Home,Empower Field at Mile High,outdoors,grass,5,,,,,,,,,Sean Payton,Sean McDermott,2026_16_BUF_DEN
-2027-01-03,Sunday,13:00,2026,REG,17,DEN,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,9,,,,,,,,,Sean Payton,Mike Vrabel,2026_17_DEN_NE
-2027-01-10,Sunday,13:00,2026,REG,18,DEN,LAC,Home,1,Home,Empower Field at Mile High,outdoors,grass,7,,,,,,,,,Sean Payton,Jim Harbaugh,2026_18_LAC_DEN
-2026-09-13,Sunday,13:00,2026,REG,1,DET,NO,Home,0,Home,Ford Field,dome,fieldturf,7,-7.0,49.5,,,,,,,Dan Campbell,Kellen Moore,2026_01_NO_DET
-2026-09-17,Thursday,20:15,2026,REG,2,DET,BUF,Away,0,Home,Highmark Stadium,outdoors,a_turf,4,3.0,52.5,,,,,,,Dan Campbell,Sean McDermott,2026_02_DET_BUF
-2026-09-27,Sunday,13:00,2026,REG,3,DET,NYJ,Home,0,Home,Ford Field,dome,fieldturf,10,-9.5,45.5,,,,,,,Dan Campbell,Aaron Glenn,2026_03_NYJ_DET
-2026-10-04,Sunday,20:20,2026,REG,4,DET,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,Dan Campbell,Dave Canales,2026_04_DET_CAR
-2026-10-11,Sunday,16:25,2026,REG,5,DET,ARI,Away,0,Home,State Farm Stadium,,grass,7,,,,,,,,,Dan Campbell,Jonathan Gannon,2026_05_DET_ARI
-2026-10-25,Sunday,16:25,2026,REG,7,DET,GB,Home,1,Home,Ford Field,dome,fieldturf,14,,,,,,,,,Dan Campbell,Matt LaFleur,2026_07_GB_DET
-2026-11-01,Sunday,13:00,2026,REG,8,DET,MIN,Home,1,Home,Ford Field,dome,fieldturf,7,,,,,,,,,Dan Campbell,Kevin O'Connell,2026_08_MIN_DET
-2026-11-08,Sunday,13:00,2026,REG,9,DET,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,Dan Campbell,Jeff Hafley,2026_09_DET_MIA
-2026-11-15,Sunday,09:30,2026,REG,10,DET,NE,Home,0,Neutral,FC Bayern Munich Stadium,dome,fieldturf,7,,,,,,,,,Dan Campbell,Mike Vrabel,2026_10_NE_DET
-2026-11-22,Sunday,13:00,2026,REG,11,DET,TB,Home,0,Home,Ford Field,dome,fieldturf,7,,,,,,,,,Dan Campbell,Todd Bowles,2026_11_TB_DET
-2026-11-26,Thursday,13:00,2026,REG,12,DET,CHI,Home,1,Home,Ford Field,dome,fieldturf,4,,,,,,,,,Dan Campbell,Ben Johnson,2026_12_CHI_DET
-2026-12-06,Sunday,13:00,2026,REG,13,DET,ATL,Away,0,Home,Mercedes-Benz Stadium,,fieldturf,10,,,,,,,,,Dan Campbell,Raheem Morris,2026_13_DET_ATL
-2026-12-13,Sunday,13:00,2026,REG,14,DET,TEN,Home,0,Home,Ford Field,dome,fieldturf,7,,,,,,,,,Dan Campbell,Robert Saleh,2026_14_TEN_DET
-2026-12-20,Sunday,20:20,2026,REG,15,DET,MIN,Away,1,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,Dan Campbell,Kevin O'Connell,2026_15_DET_MIN
-2026-12-28,Monday,20:15,2026,REG,16,DET,NYG,Home,0,Home,Ford Field,dome,fieldturf,8,,,,,,,,,Dan Campbell,John Harbaugh,2026_16_NYG_DET
-2027-01-03,Sunday,16:25,2026,REG,17,DET,CHI,Away,1,Home,Soldier Field,outdoors,grass,6,,,,,,,,,Dan Campbell,Ben Johnson,2026_17_DET_CHI
-2027-01-10,Sunday,13:00,2026,REG,18,DET,GB,Away,1,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,Dan Campbell,Matt LaFleur,2026_18_DET_GB
-2026-09-13,Sunday,16:25,2026,REG,1,GB,MIN,Away,1,Home,U.S. Bank Stadium,dome,sportturf,7,-1.5,45.5,,,,,,,Matt LaFleur,Kevin O'Connell,2026_01_GB_MIN
-2026-09-20,Sunday,13:00,2026,REG,2,GB,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,-6.0,42.5,,,,,,,Matt LaFleur,Aaron Glenn,2026_02_GB_NYJ
-2026-09-24,Thursday,20:15,2026,REG,3,GB,ATL,Home,0,Home,Lambeau Field,outdoors,grass,4,-7.5,46.5,,,,,,,Matt LaFleur,Raheem Morris,2026_03_ATL_GB
-2026-10-04,Sunday,13:00,2026,REG,4,GB,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,10,,,,,,,,,Matt LaFleur,Todd Bowles,2026_04_GB_TB
-2026-10-11,Sunday,16:25,2026,REG,5,GB,CHI,Home,1,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,Matt LaFleur,Ben Johnson,2026_05_CHI_GB
-2026-10-18,Sunday,20:20,2026,REG,6,GB,DAL,Home,0,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,Matt LaFleur,Brian Schottenheimer,2026_06_DAL_GB
-2026-10-25,Sunday,16:25,2026,REG,7,GB,DET,Away,1,Home,Ford Field,dome,fieldturf,7,,,,,,,,,Matt LaFleur,Dan Campbell,2026_07_GB_DET
-2026-10-29,Thursday,20:15,2026,REG,8,GB,CAR,Home,0,Home,Lambeau Field,outdoors,grass,4,,,,,,,,,Matt LaFleur,Dave Canales,2026_08_CAR_GB
-2026-11-08,Sunday,16:25,2026,REG,9,GB,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,10,,,,,,,,,Matt LaFleur,Mike Vrabel,2026_09_GB_NE
-2026-11-15,Sunday,13:00,2026,REG,10,GB,MIN,Home,1,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,Matt LaFleur,Kevin O'Connell,2026_10_MIN_GB
-2026-11-25,Wednesday,20:00,2026,REG,12,GB,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,10,,,,,,,,,Matt LaFleur,Sean McVay,2026_12_GB_LA
-2026-12-06,Sunday,13:00,2026,REG,13,GB,NO,Away,0,Home,Caesars Superdome,dome,sportturf,11,,,,,,,,,Matt LaFleur,Kellen Moore,2026_13_GB_NO
-2026-12-13,Sunday,20:20,2026,REG,14,GB,BUF,Home,0,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,Matt LaFleur,Sean McDermott,2026_14_BUF_GB
-2026-12-20,Sunday,13:00,2026,REG,15,GB,MIA,Home,0,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,Matt LaFleur,Jeff Hafley,2026_15_MIA_GB
-2026-12-25,Friday,13:00,2026,REG,16,GB,CHI,Away,1,Home,Soldier Field,outdoors,grass,5,,,,,,,,,Matt LaFleur,Ben Johnson,2026_16_GB_CHI
-2027-01-04,Monday,20:15,2026,REG,17,GB,HOU,Home,0,Home,Lambeau Field,outdoors,grass,10,,,,,,,,,Matt LaFleur,DeMeco Ryans,2026_17_HOU_GB
-2027-01-10,Sunday,13:00,2026,REG,18,GB,DET,Home,1,Home,Lambeau Field,outdoors,grass,6,,,,,,,,,Matt LaFleur,Dan Campbell,2026_18_DET_GB
-2026-09-13,Sunday,13:00,2026,REG,1,HOU,BUF,Home,0,Home,Reliant Stadium,,astroturf,7,1.5,44.5,,,,,,,DeMeco Ryans,Sean McDermott,2026_01_BUF_HOU
-2026-09-20,Sunday,13:00,2026,REG,2,HOU,CIN,Home,0,Home,Reliant Stadium,,astroturf,7,-2.5,46.5,,,,,,,DeMeco Ryans,Zac Taylor,2026_02_CIN_HOU
-2026-09-27,Sunday,13:00,2026,REG,3,HOU,IND,Away,1,Home,Lucas Oil Stadium,,fieldturf,7,-1.5,45.5,,,,,,,DeMeco Ryans,Shane Steichen,2026_03_HOU_IND
-2026-10-04,Sunday,13:00,2026,REG,4,HOU,DAL,Home,0,Home,Reliant Stadium,,astroturf,7,,,,,,,,,DeMeco Ryans,Brian Schottenheimer,2026_04_DAL_HOU
-2026-10-11,Sunday,13:00,2026,REG,5,HOU,TEN,Away,1,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,DeMeco Ryans,Robert Saleh,2026_05_HOU_TEN
-2026-10-18,Sunday,09:30,2026,REG,6,HOU,JAX,Away,1,Neutral,Wembley Stadium,outdoors,grass,7,,,,,,,,,DeMeco Ryans,Liam Coen,2026_06_HOU_JAX
-2026-10-25,Sunday,13:00,2026,REG,7,HOU,NYG,Home,0,Home,Reliant Stadium,,astroturf,7,,,,,,,,,DeMeco Ryans,John Harbaugh,2026_07_NYG_HOU
-2026-11-08,Sunday,16:05,2026,REG,9,HOU,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,14,,,,,,,,,DeMeco Ryans,Jim Harbaugh,2026_09_HOU_LAC
-2026-11-15,Sunday,13:00,2026,REG,10,HOU,CLE,Away,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,DeMeco Ryans,Todd Monken,2026_10_HOU_CLE
-2026-11-19,Thursday,20:15,2026,REG,11,HOU,IND,Home,1,Home,Reliant Stadium,,astroturf,4,,,,,,,,,DeMeco Ryans,Shane Steichen,2026_11_IND_HOU
-2026-11-29,Sunday,13:00,2026,REG,12,HOU,BAL,Home,0,Home,Reliant Stadium,,astroturf,10,,,,,,,,,DeMeco Ryans,Jesse Minter,2026_12_BAL_HOU
-2026-12-06,Sunday,20:20,2026,REG,13,HOU,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,DeMeco Ryans,Mike McCarthy,2026_13_HOU_PIT
-2026-12-13,Sunday,13:00,2026,REG,14,HOU,WAS,Away,0,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,DeMeco Ryans,Dan Quinn,2026_14_HOU_WAS
-2026-12-20,Sunday,13:00,2026,REG,15,HOU,JAX,Home,1,Home,Reliant Stadium,,astroturf,7,,,,,,,,,DeMeco Ryans,Liam Coen,2026_15_JAX_HOU
-2026-12-24,Thursday,20:15,2026,REG,16,HOU,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,4,,,,,,,,,DeMeco Ryans,Nick Sirianni,2026_16_HOU_PHI
-2027-01-04,Monday,20:15,2026,REG,17,HOU,GB,Away,0,Home,Lambeau Field,outdoors,grass,11,,,,,,,,,DeMeco Ryans,Matt LaFleur,2026_17_HOU_GB
-2027-01-10,Sunday,13:00,2026,REG,18,HOU,TEN,Home,1,Home,Reliant Stadium,,astroturf,6,,,,,,,,,DeMeco Ryans,Robert Saleh,2026_18_TEN_HOU
-2026-09-13,Sunday,13:00,2026,REG,1,IND,BAL,Home,0,Home,Lucas Oil Stadium,,fieldturf,7,3.5,49.5,,,,,,,Shane Steichen,Jesse Minter,2026_01_BAL_IND
-2026-09-20,Sunday,20:20,2026,REG,2,IND,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,6.5,47.5,,,,,,,Shane Steichen,Andy Reid,2026_02_IND_KC
-2026-09-27,Sunday,13:00,2026,REG,3,IND,HOU,Home,1,Home,Lucas Oil Stadium,,fieldturf,7,1.5,45.5,,,,,,,Shane Steichen,DeMeco Ryans,2026_03_HOU_IND
-2026-10-04,Sunday,09:30,2026,REG,4,IND,WAS,Away,0,Neutral,Tottenham Hotspur Stadium,outdoors,grass,7,1.5,50.5,,,,,,,Shane Steichen,Dan Quinn,2026_04_IND_WAS
-2026-10-11,Sunday,13:00,2026,REG,5,IND,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,Shane Steichen,Mike McCarthy,2026_05_IND_PIT
-2026-10-18,Sunday,13:00,2026,REG,6,IND,TEN,Home,1,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,Shane Steichen,Robert Saleh,2026_06_TEN_IND
-2026-10-25,Sunday,13:00,2026,REG,7,IND,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,Shane Steichen,Kevin O'Connell,2026_07_IND_MIN
-2026-11-01,Sunday,13:00,2026,REG,8,IND,JAX,Away,1,Home,EverBank Stadium,outdoors,grass,7,,,,,,,,,Shane Steichen,Liam Coen,2026_08_IND_JAX
-2026-11-08,Sunday,13:00,2026,REG,9,IND,DAL,Home,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,Shane Steichen,Brian Schottenheimer,2026_09_DAL_IND
-2026-11-15,Sunday,13:00,2026,REG,10,IND,MIA,Home,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,Shane Steichen,Jeff Hafley,2026_10_MIA_IND
-2026-11-19,Thursday,20:15,2026,REG,11,IND,HOU,Away,1,Home,Reliant Stadium,,astroturf,4,,,,,,,,,Shane Steichen,DeMeco Ryans,2026_11_IND_HOU
-2026-11-29,Sunday,13:00,2026,REG,12,IND,NYG,Home,0,Home,Lucas Oil Stadium,,fieldturf,10,,,,,,,,,Shane Steichen,John Harbaugh,2026_12_NYG_IND
-2026-12-13,Sunday,13:00,2026,REG,14,IND,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,14,,,,,,,,,Shane Steichen,Nick Sirianni,2026_14_IND_PHI
-2026-12-20,Sunday,13:00,2026,REG,15,IND,TEN,Away,1,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,Shane Steichen,Robert Saleh,2026_15_IND_TEN
-2026-12-27,Sunday,13:00,2026,REG,16,IND,CIN,Home,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,Shane Steichen,Zac Taylor,2026_16_CIN_IND
-2027-01-03,Sunday,13:00,2026,REG,17,IND,CLE,Away,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,Shane Steichen,Todd Monken,2026_17_IND_CLE
-2027-01-10,Sunday,13:00,2026,REG,18,IND,JAX,Home,1,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,Shane Steichen,Liam Coen,2026_18_JAX_IND
-2026-09-13,Sunday,13:00,2026,REG,1,JAX,CLE,Home,0,Home,EverBank Stadium,outdoors,grass,7,-7.5,40.5,,,,,,,Liam Coen,Todd Monken,2026_01_CLE_JAX
-2026-09-20,Sunday,16:05,2026,REG,2,JAX,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,7,2.5,43.5,,,,,,,Liam Coen,Sean Payton,2026_02_JAX_DEN
-2026-09-27,Sunday,13:00,2026,REG,3,JAX,NE,Home,0,Home,EverBank Stadium,outdoors,grass,7,-1.5,45.5,,,,,,,Liam Coen,Mike Vrabel,2026_03_NE_JAX
-2026-10-04,Sunday,13:00,2026,REG,4,JAX,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,Liam Coen,Zac Taylor,2026_04_JAX_CIN
-2026-10-11,Sunday,09:30,2026,REG,5,JAX,PHI,Home,0,Home,Tottenham Hotspur Stadium,outdoors,grass,7,,,,,,,,,Liam Coen,Nick Sirianni,2026_05_PHI_JAX
-2026-10-18,Sunday,09:30,2026,REG,6,JAX,HOU,Home,1,Neutral,Wembley Stadium,outdoors,grass,7,,,,,,,,,Liam Coen,DeMeco Ryans,2026_06_HOU_JAX
-2026-11-01,Sunday,13:00,2026,REG,8,JAX,IND,Home,1,Home,EverBank Stadium,outdoors,grass,14,,,,,,,,,Liam Coen,Shane Steichen,2026_08_IND_JAX
-2026-11-05,Thursday,20:15,2026,REG,9,JAX,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,4,,,,,,,,,Liam Coen,Jesse Minter,2026_09_JAX_BAL
-2026-11-15,Sunday,13:00,2026,REG,10,JAX,TEN,Away,1,Home,Nissan Stadium,outdoors,grass,10,,,,,,,,,Liam Coen,Robert Saleh,2026_10_JAX_TEN
-2026-11-22,Sunday,13:00,2026,REG,11,JAX,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Liam Coen,John Harbaugh,2026_11_JAX_NYG
-2026-11-29,Sunday,16:05,2026,REG,12,JAX,TEN,Home,1,Home,EverBank Stadium,outdoors,grass,7,,,,,,,,,Liam Coen,Robert Saleh,2026_12_TEN_JAX
-2026-12-06,Sunday,13:00,2026,REG,13,JAX,CHI,Away,0,Home,Soldier Field,outdoors,grass,7,,,,,,,,,Liam Coen,Ben Johnson,2026_13_JAX_CHI
-2026-12-14,Monday,20:15,2026,REG,14,JAX,PIT,Home,0,Home,EverBank Stadium,outdoors,grass,8,,,,,,,,,Liam Coen,Mike McCarthy,2026_14_PIT_JAX
-2026-12-20,Sunday,13:00,2026,REG,15,JAX,HOU,Away,1,Home,Reliant Stadium,,astroturf,6,,,,,,,,,Liam Coen,DeMeco Ryans,2026_15_JAX_HOU
-2026-12-27,Sunday,20:20,2026,REG,16,JAX,DAL,Away,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,Liam Coen,Brian Schottenheimer,2026_16_JAX_DAL
-2027-01-03,Sunday,13:00,2026,REG,17,JAX,WAS,Home,0,Home,EverBank Stadium,outdoors,grass,7,,,,,,,,,Liam Coen,Dan Quinn,2026_17_WAS_JAX
-2027-01-10,Sunday,13:00,2026,REG,18,JAX,IND,Away,1,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,Liam Coen,Shane Steichen,2026_18_JAX_IND
-2026-09-14,Monday,20:15,2026,REG,1,KC,DEN,Home,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,-3.0,42.5,,,,,,,Andy Reid,Sean Payton,2026_01_DEN_KC
-2026-09-20,Sunday,20:20,2026,REG,2,KC,IND,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,6,-6.5,47.5,,,,,,,Andy Reid,Shane Steichen,2026_02_IND_KC
-2026-09-27,Sunday,13:00,2026,REG,3,KC,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,7,-7.5,44.5,,,,,,,Andy Reid,Jeff Hafley,2026_03_KC_MIA
-2026-10-04,Sunday,16:25,2026,REG,4,KC,LV,Away,1,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,Andy Reid,Klint Kubliak,2026_04_KC_LV
-2026-10-18,Sunday,16:25,2026,REG,6,KC,LAC,Home,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,14,,,,,,,,,Andy Reid,Jim Harbaugh,2026_06_LAC_KC
-2026-10-25,Sunday,20:20,2026,REG,7,KC,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,7,,,,,,,,,Andy Reid,Mike Macdonald,2026_07_KC_SEA
-2026-11-01,Sunday,16:25,2026,REG,8,KC,DEN,Away,1,Home,Empower Field at Mile High,outdoors,grass,7,,,,,,,,,Andy Reid,Sean Payton,2026_08_KC_DEN
-2026-11-08,Sunday,13:00,2026,REG,9,KC,NYJ,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,Andy Reid,Aaron Glenn,2026_09_NYJ_KC
-2026-11-15,Sunday,13:00,2026,REG,10,KC,ATL,Away,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,Andy Reid,Raheem Morris,2026_10_KC_ATL
-2026-11-22,Sunday,13:00,2026,REG,11,KC,ARI,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,Andy Reid,Jonathan Gannon,2026_11_ARI_KC
-2026-11-26,Thursday,20:20,2026,REG,12,KC,BUF,Away,0,Home,Highmark Stadium,outdoors,a_turf,4,,,,,,,,,Andy Reid,Sean McDermott,2026_12_KC_BUF
-2026-12-03,Thursday,20:15,2026,REG,13,KC,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,Andy Reid,Sean McVay,2026_13_KC_LA
-2026-12-13,Sunday,16:25,2026,REG,14,KC,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,10,,,,,,,,,Andy Reid,Zac Taylor,2026_14_KC_CIN
-2026-12-21,Monday,20:15,2026,REG,15,KC,NE,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,8,,,,,,,,,Andy Reid,Mike Vrabel,2026_15_NE_KC
-2026-12-27,Sunday,16:25,2026,REG,16,KC,SF,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,6,,,,,,,,,Andy Reid,Kyle Shanahan,2026_16_SF_KC
-2027-01-03,Sunday,13:00,2026,REG,17,KC,LAC,Away,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,Andy Reid,Jim Harbaugh,2026_17_KC_LAC
-2027-01-10,Sunday,13:00,2026,REG,18,KC,LV,Home,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,Andy Reid,Klint Kubliak,2026_18_LV_KC
-2026-09-10,Thursday,20:35,2026,REG,1,LA,SF,Home,1,Neutral,Melbourne Cricket Ground,dome,matrixturf,7,-3.5,48.5,,,,,,,Sean McVay,Kyle Shanahan,2026_01_SF_LA
-2026-09-21,Monday,20:15,2026,REG,2,LA,NYG,Home,0,Home,SoFi Stadium,dome,matrixturf,11,-8.5,48.5,,,,,,,Sean McVay,John Harbaugh,2026_02_NYG_LA
-2026-09-27,Sunday,20:20,2026,REG,3,LA,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,6,-3.0,45.5,,,,,,,Sean McVay,Sean Payton,2026_03_LA_DEN
-2026-10-04,Sunday,13:00,2026,REG,4,LA,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,7,,,,,,,,,Sean McVay,Nick Sirianni,2026_04_LA_PHI
-2026-10-12,Monday,20:15,2026,REG,5,LA,BUF,Home,0,Home,SoFi Stadium,dome,matrixturf,8,,,,,,,,,Sean McVay,Sean McDermott,2026_05_BUF_LA
-2026-10-18,Sunday,16:05,2026,REG,6,LA,ARI,Home,1,Home,SoFi Stadium,dome,matrixturf,6,,,,,,,,,Sean McVay,Jonathan Gannon,2026_06_ARI_LA
-2026-10-25,Sunday,16:25,2026,REG,7,LA,LV,Away,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,Sean McVay,Klint Kubliak,2026_07_LA_LV
-2026-11-01,Sunday,16:05,2026,REG,8,LA,LAC,Home,0,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,Sean McVay,Jim Harbaugh,2026_08_LAC_LA
-2026-11-08,Sunday,13:00,2026,REG,9,LA,WAS,Away,0,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,Sean McVay,Dan Quinn,2026_09_LA_WAS
-2026-11-15,Sunday,16:05,2026,REG,10,LA,ARI,Away,1,Home,State Farm Stadium,,grass,7,,,,,,,,,Sean McVay,Jonathan Gannon,2026_10_LA_ARI
-2026-11-25,Wednesday,20:00,2026,REG,12,LA,GB,Home,0,Home,SoFi Stadium,dome,matrixturf,10,,,,,,,,,Sean McVay,Matt LaFleur,2026_12_GB_LA
-2026-12-03,Thursday,20:15,2026,REG,13,LA,KC,Home,0,Home,SoFi Stadium,dome,matrixturf,8,,,,,,,,,Sean McVay,Andy Reid,2026_13_KC_LA
-2026-12-13,Sunday,16:25,2026,REG,14,LA,SF,Away,1,Home,Levi's Stadium,outdoors,grass,10,,,,,,,,,Sean McVay,Kyle Shanahan,2026_14_LA_SF
-2026-12-20,Sunday,16:25,2026,REG,15,LA,DAL,Home,0,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,Sean McVay,Brian Schottenheimer,2026_15_DAL_LA
-2026-12-25,Friday,20:15,2026,REG,16,LA,SEA,Away,1,Home,Lumen Field,outdoors,fieldturf,5,,,,,,,,,Sean McVay,Mike Macdonald,2026_16_LA_SEA
-2027-01-03,Sunday,13:00,2026,REG,17,LA,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,9,,,,,,,,,Sean McVay,Todd Bowles,2026_17_LA_TB
-2027-01-10,Sunday,13:00,2026,REG,18,LA,SEA,Home,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,Sean McVay,Mike Macdonald,2026_18_SEA_LA
-2026-09-13,Sunday,16:25,2026,REG,1,LAC,ARI,Home,0,Home,SoFi Stadium,dome,matrixturf,7,-11.5,46.5,,,,,,,Jim Harbaugh,Jonathan Gannon,2026_01_ARI_LAC
-2026-09-20,Sunday,16:05,2026,REG,2,LAC,LV,Home,1,Home,SoFi Stadium,dome,matrixturf,7,-8.5,42.5,,,,,,,Jim Harbaugh,Klint Kubliak,2026_02_LV_LAC
-2026-09-27,Sunday,13:00,2026,REG,3,LAC,BUF,Away,0,Home,Highmark Stadium,outdoors,a_turf,7,3.0,48.5,,,,,,,Jim Harbaugh,Sean McDermott,2026_03_LAC_BUF
-2026-10-04,Sunday,16:25,2026,REG,4,LAC,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,7,,,,,,,,,Jim Harbaugh,Mike Macdonald,2026_04_LAC_SEA
-2026-10-11,Sunday,16:05,2026,REG,5,LAC,DEN,Home,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,Jim Harbaugh,Sean Payton,2026_05_DEN_LAC
-2026-10-18,Sunday,16:25,2026,REG,6,LAC,KC,Away,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,Jim Harbaugh,Andy Reid,2026_06_LAC_KC
-2026-11-01,Sunday,16:05,2026,REG,8,LAC,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,14,,,,,,,,,Jim Harbaugh,Sean McVay,2026_08_LAC_LA
-2026-11-08,Sunday,16:05,2026,REG,9,LAC,HOU,Home,0,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,Jim Harbaugh,DeMeco Ryans,2026_09_HOU_LAC
-2026-11-16,Monday,20:15,2026,REG,10,LAC,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,8,,,,,,,,,Jim Harbaugh,Jesse Minter,2026_10_LAC_BAL
-2026-11-22,Sunday,16:05,2026,REG,11,LAC,NYJ,Home,0,Home,SoFi Stadium,dome,matrixturf,6,,,,,,,,,Jim Harbaugh,Aaron Glenn,2026_11_NYJ_LAC
-2026-11-29,Sunday,20:20,2026,REG,12,LAC,NE,Home,0,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,Jim Harbaugh,Mike Vrabel,2026_12_NE_LAC
-2026-12-06,Sunday,13:00,2026,REG,13,LAC,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,Jim Harbaugh,Todd Bowles,2026_13_LAC_TB
-2026-12-13,Sunday,16:05,2026,REG,14,LAC,LV,Away,1,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,Jim Harbaugh,Klint Kubliak,2026_14_LAC_LV
-2026-12-17,Thursday,20:15,2026,REG,15,LAC,SF,Home,0,Home,SoFi Stadium,dome,matrixturf,4,,,,,,,,,Jim Harbaugh,Kyle Shanahan,2026_15_SF_LAC
-2026-12-27,Sunday,13:00,2026,REG,16,LAC,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,10,,,,,,,,,Jim Harbaugh,Jeff Hafley,2026_16_LAC_MIA
-2027-01-03,Sunday,13:00,2026,REG,17,LAC,KC,Home,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,Jim Harbaugh,Andy Reid,2026_17_KC_LAC
-2027-01-10,Sunday,13:00,2026,REG,18,LAC,DEN,Away,1,Home,Empower Field at Mile High,outdoors,grass,7,,,,,,,,,Jim Harbaugh,Sean Payton,2026_18_LAC_DEN
-2026-09-13,Sunday,16:25,2026,REG,1,LV,MIA,Home,0,Home,Allegiant Stadium,dome,grass,7,-3.5,40.5,,,,,,,Klint Kubliak,Jeff Hafley,2026_01_MIA_LV
-2026-09-20,Sunday,16:05,2026,REG,2,LV,LAC,Away,1,Home,SoFi Stadium,dome,matrixturf,7,8.5,42.5,,,,,,,Klint Kubliak,Jim Harbaugh,2026_02_LV_LAC
-2026-09-27,Sunday,16:25,2026,REG,3,LV,NO,Away,0,Home,Caesars Superdome,dome,sportturf,7,3.5,42.5,,,,,,,Klint Kubliak,Kellen Moore,2026_03_LV_NO
-2026-10-04,Sunday,16:25,2026,REG,4,LV,KC,Home,1,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,Klint Kubliak,Andy Reid,2026_04_KC_LV
-2026-10-11,Sunday,13:00,2026,REG,5,LV,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,Klint Kubliak,Mike Vrabel,2026_05_LV_NE
-2026-10-18,Sunday,16:25,2026,REG,6,LV,BUF,Home,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,Klint Kubliak,Sean McDermott,2026_06_BUF_LV
-2026-10-25,Sunday,16:25,2026,REG,7,LV,LA,Home,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,Klint Kubliak,Sean McVay,2026_07_LA_LV
-2026-11-01,Sunday,13:00,2026,REG,8,LV,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Klint Kubliak,Aaron Glenn,2026_08_LV_NYJ
-2026-11-08,Sunday,16:05,2026,REG,9,LV,SF,Away,0,Home,Levi's Stadium,outdoors,grass,7,,,,,,,,,Klint Kubliak,Kyle Shanahan,2026_09_LV_SF
-2026-11-15,Sunday,16:05,2026,REG,10,LV,SEA,Home,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,Klint Kubliak,Mike Macdonald,2026_10_SEA_LV
-2026-11-22,Sunday,16:25,2026,REG,11,LV,DEN,Away,1,Home,Empower Field at Mile High,outdoors,grass,7,,,,,,,,,Klint Kubliak,Sean Payton,2026_11_LV_DEN
-2026-11-29,Sunday,13:00,2026,REG,12,LV,CLE,Away,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,Klint Kubliak,Todd Monken,2026_12_LV_CLE
-2026-12-13,Sunday,16:05,2026,REG,14,LV,LAC,Home,1,Home,Allegiant Stadium,dome,grass,14,,,,,,,,,Klint Kubliak,Jim Harbaugh,2026_14_LAC_LV
-2026-12-20,Sunday,16:25,2026,REG,15,LV,DEN,Home,1,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,Klint Kubliak,Sean Payton,2026_15_DEN_LV
-2026-12-27,Sunday,16:05,2026,REG,16,LV,TEN,Home,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,Klint Kubliak,Robert Saleh,2026_16_TEN_LV
-2027-01-03,Sunday,16:05,2026,REG,17,LV,ARI,Away,0,Home,State Farm Stadium,,grass,7,,,,,,,,,Klint Kubliak,Jonathan Gannon,2026_17_LV_ARI
-2027-01-10,Sunday,13:00,2026,REG,18,LV,KC,Away,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,Klint Kubliak,Andy Reid,2026_18_LV_KC
-2026-09-13,Sunday,16:25,2026,REG,1,MIA,LV,Away,0,Home,Allegiant Stadium,dome,grass,7,3.5,40.5,,,,,,,Jeff Hafley,Klint Kubliak,2026_01_MIA_LV
-2026-09-20,Sunday,16:25,2026,REG,2,MIA,SF,Away,0,Home,Levi's Stadium,outdoors,grass,7,10.5,46.5,,,,,,,Jeff Hafley,Kyle Shanahan,2026_02_MIA_SF
-2026-09-27,Sunday,13:00,2026,REG,3,MIA,KC,Home,0,Home,Hard Rock Stadium,outdoors,grass,7,7.5,44.5,,,,,,,Jeff Hafley,Andy Reid,2026_03_KC_MIA
-2026-10-04,Sunday,16:05,2026,REG,4,MIA,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,Jeff Hafley,Kevin O'Connell,2026_04_MIA_MIN
-2026-10-11,Sunday,13:00,2026,REG,5,MIA,CIN,Home,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,Jeff Hafley,Zac Taylor,2026_05_CIN_MIA
-2026-10-25,Sunday,13:00,2026,REG,7,MIA,NYJ,Away,1,Home,MetLife Stadium,outdoors,fieldturf,14,,,,,,,,,Jeff Hafley,Aaron Glenn,2026_07_MIA_NYJ
-2026-11-01,Sunday,16:25,2026,REG,8,MIA,NE,Home,1,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,Jeff Hafley,Mike Vrabel,2026_08_NE_MIA
-2026-11-08,Sunday,13:00,2026,REG,9,MIA,DET,Home,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,Jeff Hafley,Dan Campbell,2026_09_DET_MIA
-2026-11-15,Sunday,13:00,2026,REG,10,MIA,IND,Away,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,Jeff Hafley,Shane Steichen,2026_10_MIA_IND
-2026-11-22,Sunday,13:00,2026,REG,11,MIA,BUF,Away,1,Home,Highmark Stadium,outdoors,a_turf,7,,,,,,,,,Jeff Hafley,Sean McDermott,2026_11_MIA_BUF
-2026-11-29,Sunday,13:00,2026,REG,12,MIA,NYJ,Home,1,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,Jeff Hafley,Aaron Glenn,2026_12_NYJ_MIA
-2026-12-06,Sunday,16:05,2026,REG,13,MIA,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,7,,,,,,,,,Jeff Hafley,Sean Payton,2026_13_MIA_DEN
-2026-12-13,Sunday,13:00,2026,REG,14,MIA,CHI,Home,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,Jeff Hafley,Ben Johnson,2026_14_CHI_MIA
-2026-12-20,Sunday,13:00,2026,REG,15,MIA,GB,Away,0,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,Jeff Hafley,Matt LaFleur,2026_15_MIA_GB
-2026-12-27,Sunday,13:00,2026,REG,16,MIA,LAC,Home,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,Jeff Hafley,Jim Harbaugh,2026_16_LAC_MIA
-2027-01-03,Sunday,13:00,2026,REG,17,MIA,BUF,Home,1,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,Jeff Hafley,Sean McDermott,2026_17_BUF_MIA
-2027-01-10,Sunday,13:00,2026,REG,18,MIA,NE,Away,1,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,Jeff Hafley,Mike Vrabel,2026_18_MIA_NE
-2026-09-13,Sunday,16:25,2026,REG,1,MIN,GB,Home,1,Home,U.S. Bank Stadium,dome,sportturf,7,1.5,45.5,,,,,,,Kevin O'Connell,Matt LaFleur,2026_01_GB_MIN
-2026-09-20,Sunday,13:00,2026,REG,2,MIN,CHI,Away,1,Home,Soldier Field,outdoors,grass,7,3.5,45.5,,,,,,,Kevin O'Connell,Ben Johnson,2026_02_MIN_CHI
-2026-09-27,Sunday,16:05,2026,REG,3,MIN,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,7,1.5,44.5,,,,,,,Kevin O'Connell,Todd Bowles,2026_03_MIN_TB
-2026-10-04,Sunday,16:05,2026,REG,4,MIN,MIA,Home,0,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,Kevin O'Connell,Jeff Hafley,2026_04_MIA_MIN
-2026-10-11,Sunday,13:00,2026,REG,5,MIN,NO,Away,0,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,Kevin O'Connell,Kellen Moore,2026_05_MIN_NO
-2026-10-25,Sunday,13:00,2026,REG,7,MIN,IND,Home,0,Home,U.S. Bank Stadium,dome,sportturf,14,,,,,,,,,Kevin O'Connell,Shane Steichen,2026_07_IND_MIN
-2026-11-01,Sunday,13:00,2026,REG,8,MIN,DET,Away,1,Home,Ford Field,dome,fieldturf,7,,,,,,,,,Kevin O'Connell,Dan Campbell,2026_08_MIN_DET
-2026-11-09,Monday,20:15,2026,REG,9,MIN,BUF,Home,0,Home,U.S. Bank Stadium,dome,sportturf,8,,,,,,,,,Kevin O'Connell,Sean McDermott,2026_09_BUF_MIN
-2026-11-15,Sunday,13:00,2026,REG,10,MIN,GB,Away,1,Home,Lambeau Field,outdoors,grass,6,,,,,,,,,Kevin O'Connell,Matt LaFleur,2026_10_MIN_GB
-2026-11-22,Sunday,20:20,2026,REG,11,MIN,SF,Away,0,Neutral,Estadio Banorte,outdoors,grass,7,,,,,,,,,Kevin O'Connell,Kyle Shanahan,2026_11_MIN_SF
-2026-11-29,Sunday,13:00,2026,REG,12,MIN,ATL,Home,0,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,Kevin O'Connell,Raheem Morris,2026_12_ATL_MIN
-2026-12-06,Sunday,16:25,2026,REG,13,MIN,CAR,Home,0,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,Kevin O'Connell,Dave Canales,2026_13_CAR_MIN
-2026-12-10,Thursday,20:15,2026,REG,14,MIN,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,4,,,,,,,,,Kevin O'Connell,Mike Vrabel,2026_14_MIN_NE
-2026-12-20,Sunday,20:20,2026,REG,15,MIN,DET,Home,1,Home,U.S. Bank Stadium,dome,sportturf,10,,,,,,,,,Kevin O'Connell,Dan Campbell,2026_15_DET_MIN
-2026-12-27,Sunday,13:00,2026,REG,16,MIN,WAS,Home,0,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,Kevin O'Connell,Dan Quinn,2026_16_WAS_MIN
-2027-01-03,Sunday,13:00,2026,REG,17,MIN,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Kevin O'Connell,Aaron Glenn,2026_17_MIN_NYJ
-2027-01-10,Sunday,13:00,2026,REG,18,MIN,CHI,Home,1,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,Kevin O'Connell,Ben Johnson,2026_18_CHI_MIN
-2026-09-09,Wednesday,20:20,2026,REG,1,NE,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,7,3.5,44.5,,,,,,,Mike Vrabel,Mike Macdonald,2026_01_NE_SEA
-2026-09-20,Sunday,13:00,2026,REG,2,NE,PIT,Home,0,Home,Gillette Stadium,outdoors,fieldturf,11,-4.5,43.5,,,,,,,Mike Vrabel,Mike McCarthy,2026_02_PIT_NE
-2026-09-27,Sunday,13:00,2026,REG,3,NE,JAX,Away,0,Home,EverBank Stadium,outdoors,grass,7,1.5,45.5,,,,,,,Mike Vrabel,Liam Coen,2026_03_NE_JAX
-2026-10-04,Sunday,13:00,2026,REG,4,NE,BUF,Away,1,Home,Highmark Stadium,outdoors,a_turf,7,,,,,,,,,Mike Vrabel,Sean McDermott,2026_04_NE_BUF
-2026-10-11,Sunday,13:00,2026,REG,5,NE,LV,Home,0,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,Mike Vrabel,Klint Kubliak,2026_05_LV_NE
-2026-10-18,Sunday,13:00,2026,REG,6,NE,NYJ,Home,1,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,Mike Vrabel,Aaron Glenn,2026_06_NYJ_NE
-2026-10-22,Thursday,20:15,2026,REG,7,NE,CHI,Away,0,Home,Soldier Field,outdoors,grass,4,,,,,,,,,Mike Vrabel,Ben Johnson,2026_07_NE_CHI
-2026-11-01,Sunday,16:25,2026,REG,8,NE,MIA,Away,1,Home,Hard Rock Stadium,outdoors,grass,10,,,,,,,,,Mike Vrabel,Jeff Hafley,2026_08_NE_MIA
-2026-11-08,Sunday,16:25,2026,REG,9,NE,GB,Home,0,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,Mike Vrabel,Matt LaFleur,2026_09_GB_NE
-2026-11-15,Sunday,09:30,2026,REG,10,NE,DET,Away,0,Neutral,FC Bayern Munich Stadium,dome,fieldturf,7,,,,,,,,,Mike Vrabel,Dan Campbell,2026_10_NE_DET
-2026-11-29,Sunday,20:20,2026,REG,12,NE,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,14,,,,,,,,,Mike Vrabel,Jim Harbaugh,2026_12_NE_LAC
-2026-12-06,Sunday,16:25,2026,REG,13,NE,BUF,Home,1,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,Mike Vrabel,Sean McDermott,2026_13_BUF_NE
-2026-12-10,Thursday,20:15,2026,REG,14,NE,MIN,Home,0,Home,Gillette Stadium,outdoors,fieldturf,4,,,,,,,,,Mike Vrabel,Kevin O'Connell,2026_14_MIN_NE
-2026-12-21,Monday,20:15,2026,REG,15,NE,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,11,,,,,,,,,Mike Vrabel,Andy Reid,2026_15_NE_KC
-2026-12-27,Sunday,13:00,2026,REG,16,NE,NYJ,Away,1,Home,MetLife Stadium,outdoors,fieldturf,6,,,,,,,,,Mike Vrabel,Aaron Glenn,2026_16_NE_NYJ
-2027-01-03,Sunday,13:00,2026,REG,17,NE,DEN,Home,0,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,Mike Vrabel,Sean Payton,2026_17_DEN_NE
-2027-01-10,Sunday,13:00,2026,REG,18,NE,MIA,Home,1,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,Mike Vrabel,Jeff Hafley,2026_18_MIA_NE
-2026-09-13,Sunday,13:00,2026,REG,1,NO,DET,Away,0,Home,Ford Field,dome,fieldturf,7,7.0,49.5,,,,,,,Kellen Moore,Dan Campbell,2026_01_NO_DET
-2026-09-20,Sunday,13:00,2026,REG,2,NO,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,7,7.5,46.5,,,,,,,Kellen Moore,Jesse Minter,2026_02_NO_BAL
-2026-09-27,Sunday,16:25,2026,REG,3,NO,LV,Home,0,Home,Caesars Superdome,dome,sportturf,7,-3.5,42.5,,,,,,,Kellen Moore,Klint Kubliak,2026_03_LV_NO
-2026-10-05,Monday,20:15,2026,REG,4,NO,ATL,Home,1,Home,Caesars Superdome,dome,sportturf,8,,,,,,,,,Kellen Moore,Raheem Morris,2026_04_ATL_NO
-2026-10-11,Sunday,13:00,2026,REG,5,NO,MIN,Home,0,Home,Caesars Superdome,dome,sportturf,6,,,,,,,,,Kellen Moore,Kevin O'Connell,2026_05_MIN_NO
-2026-10-18,Sunday,13:00,2026,REG,6,NO,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Kellen Moore,John Harbaugh,2026_06_NO_NYG
-2026-10-25,Sunday,09:30,2026,REG,7,NO,PIT,Home,0,Neutral,Stade de France,dome,sportturf,7,,,,,,,,,Kellen Moore,Mike McCarthy,2026_07_PIT_NO
-2026-11-08,Sunday,13:00,2026,REG,9,NO,CLE,Home,0,Home,Caesars Superdome,dome,sportturf,14,,,,,,,,,Kellen Moore,Todd Monken,2026_09_CLE_NO
-2026-11-15,Sunday,13:00,2026,REG,10,NO,CAR,Home,1,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,Kellen Moore,Dave Canales,2026_10_CAR_NO
-2026-11-22,Sunday,13:00,2026,REG,11,NO,CHI,Away,0,Home,Soldier Field,outdoors,grass,7,,,,,,,,,Kellen Moore,Ben Johnson,2026_11_NO_CHI
-2026-11-29,Sunday,13:00,2026,REG,12,NO,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,Kellen Moore,Zac Taylor,2026_12_NO_CIN
-2026-12-06,Sunday,13:00,2026,REG,13,NO,GB,Home,0,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,Kellen Moore,Matt LaFleur,2026_13_GB_NO
-2026-12-13,Sunday,13:00,2026,REG,14,NO,CAR,Away,1,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,Kellen Moore,Dave Canales,2026_14_NO_CAR
-2026-12-20,Sunday,13:00,2026,REG,15,NO,TB,Away,1,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,Kellen Moore,Todd Bowles,2026_15_NO_TB
-2026-12-27,Sunday,13:00,2026,REG,16,NO,ARI,Home,0,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,Kellen Moore,Jonathan Gannon,2026_16_ARI_NO
-2027-01-03,Sunday,13:00,2026,REG,17,NO,ATL,Away,1,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,Kellen Moore,Raheem Morris,2026_17_NO_ATL
-2027-01-10,Sunday,13:00,2026,REG,18,NO,TB,Home,1,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,Kellen Moore,Todd Bowles,2026_18_TB_NO
-2026-09-13,Sunday,20:20,2026,REG,1,NYG,DAL,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,2.5,47.5,,,,,,,John Harbaugh,Brian Schottenheimer,2026_01_DAL_NYG
-2026-09-21,Monday,20:15,2026,REG,2,NYG,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,8,8.5,48.5,,,,,,,John Harbaugh,Sean McVay,2026_02_NYG_LA
-2026-09-27,Sunday,13:00,2026,REG,3,NYG,TEN,Home,0,Home,MetLife Stadium,outdoors,fieldturf,6,-3.0,44.5,,,,,,,John Harbaugh,Robert Saleh,2026_03_TEN_NYG
-2026-10-04,Sunday,13:00,2026,REG,4,NYG,ARI,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,John Harbaugh,Jonathan Gannon,2026_04_ARI_NYG
-2026-10-11,Sunday,13:00,2026,REG,5,NYG,WAS,Away,1,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,John Harbaugh,Dan Quinn,2026_05_NYG_WAS
-2026-10-18,Sunday,13:00,2026,REG,6,NYG,NO,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,John Harbaugh,Kellen Moore,2026_06_NO_NYG
-2026-10-25,Sunday,13:00,2026,REG,7,NYG,HOU,Away,0,Home,Reliant Stadium,,astroturf,7,,,,,,,,,John Harbaugh,DeMeco Ryans,2026_07_NYG_HOU
-2026-11-08,Sunday,13:00,2026,REG,9,NYG,PHI,Away,1,Home,Lincoln Financial Field,outdoors,grass,14,,,,,,,,,John Harbaugh,Nick Sirianni,2026_09_NYG_PHI
-2026-11-12,Thursday,20:15,2026,REG,10,NYG,WAS,Home,1,Home,MetLife Stadium,outdoors,fieldturf,4,,,,,,,,,John Harbaugh,Dan Quinn,2026_10_WAS_NYG
-2026-11-22,Sunday,13:00,2026,REG,11,NYG,JAX,Home,0,Home,MetLife Stadium,outdoors,fieldturf,10,,,,,,,,,John Harbaugh,Liam Coen,2026_11_JAX_NYG
-2026-11-29,Sunday,13:00,2026,REG,12,NYG,IND,Away,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,John Harbaugh,Shane Steichen,2026_12_NYG_IND
-2026-12-06,Sunday,13:00,2026,REG,13,NYG,SF,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,John Harbaugh,Kyle Shanahan,2026_13_SF_NYG
-2026-12-13,Sunday,16:25,2026,REG,14,NYG,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,7,,,,,,,,,John Harbaugh,Mike Macdonald,2026_14_NYG_SEA
-2026-12-20,Sunday,13:00,2026,REG,15,NYG,CLE,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,John Harbaugh,Todd Monken,2026_15_CLE_NYG
-2026-12-28,Monday,20:15,2026,REG,16,NYG,DET,Away,0,Home,Ford Field,dome,fieldturf,8,,,,,,,,,John Harbaugh,Dan Campbell,2026_16_NYG_DET
-2027-01-03,Sunday,13:00,2026,REG,17,NYG,DAL,Away,1,Home,AT&T Stadium,,matrixturf,6,,,,,,,,,John Harbaugh,Brian Schottenheimer,2026_17_NYG_DAL
-2027-01-10,Sunday,13:00,2026,REG,18,NYG,PHI,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,John Harbaugh,Nick Sirianni,2026_18_PHI_NYG
-2026-09-13,Sunday,13:00,2026,REG,1,NYJ,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,3.0,38.5,,,,,,,Aaron Glenn,Robert Saleh,2026_01_NYJ_TEN
-2026-09-20,Sunday,13:00,2026,REG,2,NYJ,GB,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,6.0,42.5,,,,,,,Aaron Glenn,Matt LaFleur,2026_02_GB_NYJ
-2026-09-27,Sunday,13:00,2026,REG,3,NYJ,DET,Away,0,Home,Ford Field,dome,fieldturf,7,9.5,45.5,,,,,,,Aaron Glenn,Dan Campbell,2026_03_NYJ_DET
-2026-10-04,Sunday,13:00,2026,REG,4,NYJ,CHI,Away,0,Home,Soldier Field,outdoors,grass,7,8.5,45.5,,,,,,,Aaron Glenn,Ben Johnson,2026_04_NYJ_CHI
-2026-10-11,Sunday,13:00,2026,REG,5,NYJ,CLE,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Aaron Glenn,Todd Monken,2026_05_CLE_NYJ
-2026-10-18,Sunday,13:00,2026,REG,6,NYJ,NE,Away,1,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,Aaron Glenn,Mike Vrabel,2026_06_NYJ_NE
-2026-10-25,Sunday,13:00,2026,REG,7,NYJ,MIA,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Aaron Glenn,Jeff Hafley,2026_07_MIA_NYJ
-2026-11-01,Sunday,13:00,2026,REG,8,NYJ,LV,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Aaron Glenn,Klint Kubliak,2026_08_LV_NYJ
-2026-11-08,Sunday,13:00,2026,REG,9,NYJ,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,Aaron Glenn,Andy Reid,2026_09_NYJ_KC
-2026-11-15,Sunday,13:00,2026,REG,10,NYJ,BUF,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Aaron Glenn,Sean McDermott,2026_10_BUF_NYJ
-2026-11-22,Sunday,16:05,2026,REG,11,NYJ,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,Aaron Glenn,Jim Harbaugh,2026_11_NYJ_LAC
-2026-11-29,Sunday,13:00,2026,REG,12,NYJ,MIA,Away,1,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,Aaron Glenn,Jeff Hafley,2026_12_NYJ_MIA
-2026-12-13,Sunday,13:00,2026,REG,14,NYJ,DEN,Home,0,Home,MetLife Stadium,outdoors,fieldturf,14,,,,,,,,,Aaron Glenn,Sean Payton,2026_14_DEN_NYJ
-2026-12-20,Sunday,16:05,2026,REG,15,NYJ,ARI,Away,0,Home,State Farm Stadium,,grass,7,,,,,,,,,Aaron Glenn,Jonathan Gannon,2026_15_NYJ_ARI
-2026-12-27,Sunday,13:00,2026,REG,16,NYJ,NE,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Aaron Glenn,Mike Vrabel,2026_16_NE_NYJ
-2027-01-03,Sunday,13:00,2026,REG,17,NYJ,MIN,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Aaron Glenn,Kevin O'Connell,2026_17_MIN_NYJ
-2027-01-10,Sunday,13:00,2026,REG,18,NYJ,BUF,Away,1,Home,Highmark Stadium,outdoors,a_turf,7,,,,,,,,,Aaron Glenn,Sean McDermott,2026_18_NYJ_BUF
-2026-09-13,Sunday,16:25,2026,REG,1,PHI,WAS,Home,1,Home,Lincoln Financial Field,outdoors,grass,7,-4.5,47.5,,,,,,,Nick Sirianni,Dan Quinn,2026_01_WAS_PHI
-2026-09-20,Sunday,13:00,2026,REG,2,PHI,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,-4.5,42.5,,,,,,,Nick Sirianni,Robert Saleh,2026_02_PHI_TEN
-2026-09-28,Monday,20:15,2026,REG,3,PHI,CHI,Away,0,Home,Soldier Field,outdoors,grass,8,1.5,46.5,,,,,,,Nick Sirianni,Ben Johnson,2026_03_PHI_CHI
-2026-10-04,Sunday,13:00,2026,REG,4,PHI,LA,Home,0,Home,Lincoln Financial Field,outdoors,grass,6,,,,,,,,,Nick Sirianni,Sean McVay,2026_04_LA_PHI
-2026-10-11,Sunday,09:30,2026,REG,5,PHI,JAX,Away,0,Home,Tottenham Hotspur Stadium,outdoors,grass,7,,,,,,,,,Nick Sirianni,Liam Coen,2026_05_PHI_JAX
-2026-10-18,Sunday,13:00,2026,REG,6,PHI,CAR,Home,0,Home,Lincoln Financial Field,outdoors,grass,7,,,,,,,,,Nick Sirianni,Dave Canales,2026_06_CAR_PHI
-2026-10-26,Monday,20:15,2026,REG,7,PHI,DAL,Home,1,Home,Lincoln Financial Field,outdoors,grass,8,,,,,,,,,Nick Sirianni,Brian Schottenheimer,2026_07_DAL_PHI
-2026-11-01,Sunday,20:20,2026,REG,8,PHI,WAS,Away,1,Home,Northwest Stadium,outdoors,grass,6,,,,,,,,,Nick Sirianni,Dan Quinn,2026_08_PHI_WAS
-2026-11-08,Sunday,13:00,2026,REG,9,PHI,NYG,Home,1,Home,Lincoln Financial Field,outdoors,grass,7,,,,,,,,,Nick Sirianni,John Harbaugh,2026_09_NYG_PHI
-2026-11-22,Sunday,16:25,2026,REG,11,PHI,PIT,Home,0,Home,Lincoln Financial Field,outdoors,grass,14,,,,,,,,,Nick Sirianni,Mike McCarthy,2026_11_PIT_PHI
-2026-11-26,Thursday,16:30,2026,REG,12,PHI,DAL,Away,1,Home,AT&T Stadium,,matrixturf,4,,,,,,,,,Nick Sirianni,Brian Schottenheimer,2026_12_PHI_DAL
-2026-12-06,Sunday,16:05,2026,REG,13,PHI,ARI,Away,0,Home,State Farm Stadium,,grass,10,,,,,,,,,Nick Sirianni,Jonathan Gannon,2026_13_PHI_ARI
-2026-12-13,Sunday,13:00,2026,REG,14,PHI,IND,Home,0,Home,Lincoln Financial Field,outdoors,grass,7,,,,,,,,,Nick Sirianni,Shane Steichen,2026_14_IND_PHI
-2026-12-19,Saturday,17:00,2026,REG,15,PHI,SEA,Home,0,Home,Lincoln Financial Field,outdoors,grass,6,,,,,,,,,Nick Sirianni,Mike Macdonald,2026_15_SEA_PHI
-2026-12-24,Thursday,20:15,2026,REG,16,PHI,HOU,Home,0,Home,Lincoln Financial Field,outdoors,grass,5,,,,,,,,,Nick Sirianni,DeMeco Ryans,2026_16_HOU_PHI
-2027-01-03,Sunday,20:20,2026,REG,17,PHI,SF,Away,0,Home,Levi's Stadium,outdoors,grass,10,,,,,,,,,Nick Sirianni,Kyle Shanahan,2026_17_PHI_SF
-2027-01-10,Sunday,13:00,2026,REG,18,PHI,NYG,Away,1,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Nick Sirianni,John Harbaugh,2026_18_PHI_NYG
-2026-09-13,Sunday,13:00,2026,REG,1,PIT,ATL,Home,0,Home,Acrisure Stadium,outdoors,grass,7,-3.0,41.5,,,,,,,Mike McCarthy,Raheem Morris,2026_01_ATL_PIT
-2026-09-20,Sunday,13:00,2026,REG,2,PIT,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,7,4.5,43.5,,,,,,,Mike McCarthy,Mike Vrabel,2026_02_PIT_NE
-2026-09-27,Sunday,13:00,2026,REG,3,PIT,CIN,Home,1,Home,Acrisure Stadium,outdoors,grass,7,1.5,47.5,,,,,,,Mike McCarthy,Zac Taylor,2026_03_CIN_PIT
-2026-10-01,Thursday,20:15,2026,REG,4,PIT,CLE,Away,1,Home,Huntington Bank Field,outdoors,grass,4,-2.5,40.5,,,,,,,Mike McCarthy,Todd Monken,2026_04_PIT_CLE
-2026-10-11,Sunday,13:00,2026,REG,5,PIT,IND,Home,0,Home,Acrisure Stadium,outdoors,grass,10,,,,,,,,,Mike McCarthy,Shane Steichen,2026_05_IND_PIT
-2026-10-18,Sunday,13:00,2026,REG,6,PIT,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,Mike McCarthy,Todd Bowles,2026_06_PIT_TB
-2026-10-25,Sunday,09:30,2026,REG,7,PIT,NO,Away,0,Neutral,Stade de France,dome,sportturf,7,,,,,,,,,Mike McCarthy,Kellen Moore,2026_07_PIT_NO
-2026-11-01,Sunday,13:00,2026,REG,8,PIT,CLE,Home,1,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,Mike McCarthy,Todd Monken,2026_08_CLE_PIT
-2026-11-15,Sunday,20:20,2026,REG,10,PIT,CIN,Away,1,Home,Paycor Stadium,outdoors,fieldturf,14,,,,,,,,,Mike McCarthy,Zac Taylor,2026_10_PIT_CIN
-2026-11-22,Sunday,16:25,2026,REG,11,PIT,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,7,,,,,,,,,Mike McCarthy,Nick Sirianni,2026_11_PIT_PHI
-2026-11-27,Friday,15:00,2026,REG,12,PIT,DEN,Home,0,Home,Acrisure Stadium,outdoors,grass,5,,,,,,,,,Mike McCarthy,Sean Payton,2026_12_DEN_PIT
-2026-12-06,Sunday,20:20,2026,REG,13,PIT,HOU,Home,0,Home,Acrisure Stadium,outdoors,grass,9,,,,,,,,,Mike McCarthy,DeMeco Ryans,2026_13_HOU_PIT
-2026-12-14,Monday,20:15,2026,REG,14,PIT,JAX,Away,0,Home,EverBank Stadium,outdoors,grass,8,,,,,,,,,Mike McCarthy,Liam Coen,2026_14_PIT_JAX
-2026-12-20,Sunday,13:00,2026,REG,15,PIT,BAL,Home,1,Home,Acrisure Stadium,outdoors,grass,6,,,,,,,,,Mike McCarthy,Jesse Minter,2026_15_BAL_PIT
-2026-12-27,Sunday,13:00,2026,REG,16,PIT,CAR,Home,0,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,Mike McCarthy,Dave Canales,2026_16_CAR_PIT
-2027-01-03,Sunday,13:00,2026,REG,17,PIT,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,Mike McCarthy,Robert Saleh,2026_17_PIT_TEN
-2027-01-10,Sunday,13:00,2026,REG,18,PIT,BAL,Away,1,Home,M&T Bank Stadium,outdoors,grass,7,,,,,,,,,Mike McCarthy,Jesse Minter,2026_18_PIT_BAL
-2026-09-09,Wednesday,20:20,2026,REG,1,SEA,NE,Home,0,Home,Lumen Field,outdoors,fieldturf,7,-3.5,44.5,,,,,,,Mike Macdonald,Mike Vrabel,2026_01_NE_SEA
-2026-09-20,Sunday,16:25,2026,REG,2,SEA,ARI,Away,1,Home,State Farm Stadium,,grass,11,-10.0,44.5,,,,,,,Mike Macdonald,Jonathan Gannon,2026_02_SEA_ARI
-2026-09-27,Sunday,13:00,2026,REG,3,SEA,WAS,Away,0,Home,Northwest Stadium,outdoors,grass,7,-3.5,46.5,,,,,,,Mike Macdonald,Dan Quinn,2026_03_SEA_WAS
-2026-10-04,Sunday,16:25,2026,REG,4,SEA,LAC,Home,0,Home,Lumen Field,outdoors,fieldturf,7,,,,,,,,,Mike Macdonald,Jim Harbaugh,2026_04_LAC_SEA
-2026-10-11,Sunday,16:25,2026,REG,5,SEA,SF,Home,1,Home,Lumen Field,outdoors,fieldturf,7,,,,,,,,,Mike Macdonald,Kyle Shanahan,2026_05_SF_SEA
-2026-10-15,Thursday,20:15,2026,REG,6,SEA,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,4,,,,,,,,,Mike Macdonald,Sean Payton,2026_06_SEA_DEN
-2026-10-25,Sunday,20:20,2026,REG,7,SEA,KC,Home,0,Home,Lumen Field,outdoors,fieldturf,10,,,,,,,,,Mike Macdonald,Andy Reid,2026_07_KC_SEA
-2026-11-02,Monday,20:15,2026,REG,8,SEA,CHI,Home,0,Home,Lumen Field,outdoors,fieldturf,8,,,,,,,,,Mike Macdonald,Ben Johnson,2026_08_CHI_SEA
-2026-11-08,Sunday,16:25,2026,REG,9,SEA,ARI,Home,1,Home,Lumen Field,outdoors,fieldturf,6,,,,,,,,,Mike Macdonald,Jonathan Gannon,2026_09_ARI_SEA
-2026-11-15,Sunday,16:05,2026,REG,10,SEA,LV,Away,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,Mike Macdonald,Klint Kubliak,2026_10_SEA_LV
-2026-11-29,Sunday,16:25,2026,REG,12,SEA,SF,Away,1,Home,Levi's Stadium,outdoors,grass,14,,,,,,,,,Mike Macdonald,Kyle Shanahan,2026_12_SEA_SF
-2026-12-07,Monday,20:15,2026,REG,13,SEA,DAL,Home,0,Home,Lumen Field,outdoors,fieldturf,8,,,,,,,,,Mike Macdonald,Brian Schottenheimer,2026_13_DAL_SEA
-2026-12-13,Sunday,16:25,2026,REG,14,SEA,NYG,Home,0,Home,Lumen Field,outdoors,fieldturf,6,,,,,,,,,Mike Macdonald,John Harbaugh,2026_14_NYG_SEA
-2026-12-19,Saturday,17:00,2026,REG,15,SEA,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,6,,,,,,,,,Mike Macdonald,Nick Sirianni,2026_15_SEA_PHI
-2026-12-25,Friday,20:15,2026,REG,16,SEA,LA,Home,1,Home,Lumen Field,outdoors,fieldturf,6,,,,,,,,,Mike Macdonald,Sean McVay,2026_16_LA_SEA
-2027-01-03,Sunday,13:00,2026,REG,17,SEA,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,9,,,,,,,,,Mike Macdonald,Dave Canales,2026_17_SEA_CAR
-2027-01-10,Sunday,13:00,2026,REG,18,SEA,LA,Away,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,Mike Macdonald,Sean McVay,2026_18_SEA_LA
-2026-09-10,Thursday,20:35,2026,REG,1,SF,LA,Away,1,Neutral,Melbourne Cricket Ground,dome,matrixturf,7,3.5,48.5,,,,,,,Kyle Shanahan,Sean McVay,2026_01_SF_LA
-2026-09-20,Sunday,16:25,2026,REG,2,SF,MIA,Home,0,Home,Levi's Stadium,outdoors,grass,10,-10.5,46.5,,,,,,,Kyle Shanahan,Jeff Hafley,2026_02_MIA_SF
-2026-09-27,Sunday,16:05,2026,REG,3,SF,ARI,Home,1,Home,Levi's Stadium,outdoors,grass,7,-11.5,46.5,,,,,,,Kyle Shanahan,Jonathan Gannon,2026_03_ARI_SF
-2026-10-04,Sunday,16:25,2026,REG,4,SF,DEN,Home,0,Home,Levi's Stadium,outdoors,grass,7,,,,,,,,,Kyle Shanahan,Sean Payton,2026_04_DEN_SF
-2026-10-11,Sunday,16:25,2026,REG,5,SF,SEA,Away,1,Home,Lumen Field,outdoors,fieldturf,7,,,,,,,,,Kyle Shanahan,Mike Macdonald,2026_05_SF_SEA
-2026-10-19,Monday,20:15,2026,REG,6,SF,WAS,Home,0,Home,Levi's Stadium,outdoors,grass,8,,,,,,,,,Kyle Shanahan,Dan Quinn,2026_06_WAS_SF
-2026-10-25,Sunday,13:00,2026,REG,7,SF,ATL,Away,0,Home,Mercedes-Benz Stadium,,fieldturf,6,,,,,,,,,Kyle Shanahan,Raheem Morris,2026_07_SF_ATL
-2026-11-08,Sunday,16:05,2026,REG,9,SF,LV,Home,0,Home,Levi's Stadium,outdoors,grass,14,,,,,,,,,Kyle Shanahan,Klint Kubliak,2026_09_LV_SF
-2026-11-15,Sunday,16:25,2026,REG,10,SF,DAL,Away,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,Kyle Shanahan,Brian Schottenheimer,2026_10_SF_DAL
-2026-11-22,Sunday,20:20,2026,REG,11,SF,MIN,Home,0,Neutral,Estadio Banorte,outdoors,grass,7,,,,,,,,,Kyle Shanahan,Kevin O'Connell,2026_11_MIN_SF
-2026-11-29,Sunday,16:25,2026,REG,12,SF,SEA,Home,1,Home,Levi's Stadium,outdoors,grass,7,,,,,,,,,Kyle Shanahan,Mike Macdonald,2026_12_SEA_SF
-2026-12-06,Sunday,13:00,2026,REG,13,SF,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,Kyle Shanahan,John Harbaugh,2026_13_SF_NYG
-2026-12-13,Sunday,16:25,2026,REG,14,SF,LA,Home,1,Home,Levi's Stadium,outdoors,grass,7,,,,,,,,,Kyle Shanahan,Sean McVay,2026_14_LA_SF
-2026-12-17,Thursday,20:15,2026,REG,15,SF,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,4,,,,,,,,,Kyle Shanahan,Jim Harbaugh,2026_15_SF_LAC
-2026-12-27,Sunday,16:25,2026,REG,16,SF,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,10,,,,,,,,,Kyle Shanahan,Andy Reid,2026_16_SF_KC
-2027-01-03,Sunday,20:20,2026,REG,17,SF,PHI,Home,0,Home,Levi's Stadium,outdoors,grass,7,,,,,,,,,Kyle Shanahan,Nick Sirianni,2026_17_PHI_SF
-2027-01-10,Sunday,13:00,2026,REG,18,SF,ARI,Away,1,Home,State Farm Stadium,,grass,7,,,,,,,,,Kyle Shanahan,Jonathan Gannon,2026_18_SF_ARI
-2026-09-13,Sunday,13:00,2026,REG,1,TB,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,7,3.5,52.5,,,,,,,Todd Bowles,Zac Taylor,2026_01_TB_CIN
-2026-09-20,Sunday,13:00,2026,REG,2,TB,CLE,Home,0,Home,Raymond James Stadium,outdoors,grass,7,-6.0,42.5,,,,,,,Todd Bowles,Todd Monken,2026_02_CLE_TB
-2026-09-27,Sunday,16:05,2026,REG,3,TB,MIN,Home,0,Home,Raymond James Stadium,outdoors,grass,7,-1.5,44.5,,,,,,,Todd Bowles,Kevin O'Connell,2026_03_MIN_TB
-2026-10-04,Sunday,13:00,2026,REG,4,TB,GB,Home,0,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,Todd Bowles,Matt LaFleur,2026_04_GB_TB
-2026-10-08,Thursday,20:15,2026,REG,5,TB,DAL,Away,0,Home,AT&T Stadium,,matrixturf,4,,,,,,,,,Todd Bowles,Brian Schottenheimer,2026_05_TB_DAL
-2026-10-18,Sunday,13:00,2026,REG,6,TB,PIT,Home,0,Home,Raymond James Stadium,outdoors,grass,10,,,,,,,,,Todd Bowles,Mike McCarthy,2026_06_PIT_TB
-2026-10-25,Sunday,13:00,2026,REG,7,TB,CAR,Away,1,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,Todd Bowles,Dave Canales,2026_07_TB_CAR
-2026-11-01,Sunday,13:00,2026,REG,8,TB,ATL,Home,1,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,Todd Bowles,Raheem Morris,2026_08_ATL_TB
-2026-11-08,Sunday,20:20,2026,REG,9,TB,CHI,Away,0,Home,Soldier Field,outdoors,grass,7,,,,,,,,,Todd Bowles,Ben Johnson,2026_09_TB_CHI
-2026-11-22,Sunday,13:00,2026,REG,11,TB,DET,Away,0,Home,Ford Field,dome,fieldturf,14,,,,,,,,,Todd Bowles,Dan Campbell,2026_11_TB_DET
-2026-11-30,Monday,20:15,2026,REG,12,TB,CAR,Home,1,Home,Raymond James Stadium,outdoors,grass,8,,,,,,,,,Todd Bowles,Dave Canales,2026_12_CAR_TB
-2026-12-06,Sunday,13:00,2026,REG,13,TB,LAC,Home,0,Home,Raymond James Stadium,outdoors,grass,6,,,,,,,,,Todd Bowles,Jim Harbaugh,2026_13_LAC_TB
-2026-12-13,Sunday,13:00,2026,REG,14,TB,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,7,,,,,,,,,Todd Bowles,Jesse Minter,2026_14_TB_BAL
-2026-12-20,Sunday,13:00,2026,REG,15,TB,NO,Home,1,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,Todd Bowles,Kellen Moore,2026_15_NO_TB
-2026-12-27,Sunday,13:00,2026,REG,16,TB,ATL,Away,1,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,Todd Bowles,Raheem Morris,2026_16_TB_ATL
-2027-01-03,Sunday,13:00,2026,REG,17,TB,LA,Home,0,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,Todd Bowles,Sean McVay,2026_17_LA_TB
-2027-01-10,Sunday,13:00,2026,REG,18,TB,NO,Away,1,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,Todd Bowles,Kellen Moore,2026_18_TB_NO
-2026-09-13,Sunday,13:00,2026,REG,1,TEN,NYJ,Home,0,Home,Nissan Stadium,outdoors,grass,7,-3.0,38.5,,,,,,,Robert Saleh,Aaron Glenn,2026_01_NYJ_TEN
-2026-09-20,Sunday,13:00,2026,REG,2,TEN,PHI,Home,0,Home,Nissan Stadium,outdoors,grass,7,4.5,42.5,,,,,,,Robert Saleh,Nick Sirianni,2026_02_PHI_TEN
-2026-09-27,Sunday,13:00,2026,REG,3,TEN,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,3.0,44.5,,,,,,,Robert Saleh,John Harbaugh,2026_03_TEN_NYG
-2026-10-04,Sunday,13:00,2026,REG,4,TEN,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,7,,,,,,,,,Robert Saleh,Jesse Minter,2026_04_TEN_BAL
-2026-10-11,Sunday,13:00,2026,REG,5,TEN,HOU,Home,1,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,Robert Saleh,DeMeco Ryans,2026_05_HOU_TEN
-2026-10-18,Sunday,13:00,2026,REG,6,TEN,IND,Away,1,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,Robert Saleh,Shane Steichen,2026_06_TEN_IND
-2026-10-25,Sunday,13:00,2026,REG,7,TEN,CLE,Home,0,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,Robert Saleh,Todd Monken,2026_07_CLE_TEN
-2026-11-01,Sunday,13:00,2026,REG,8,TEN,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,Robert Saleh,Zac Taylor,2026_08_TEN_CIN
-2026-11-15,Sunday,13:00,2026,REG,10,TEN,JAX,Home,1,Home,Nissan Stadium,outdoors,grass,14,,,,,,,,,Robert Saleh,Liam Coen,2026_10_JAX_TEN
-2026-11-22,Sunday,13:00,2026,REG,11,TEN,DAL,Away,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,Robert Saleh,Brian Schottenheimer,2026_11_TEN_DAL
-2026-11-29,Sunday,16:05,2026,REG,12,TEN,JAX,Away,1,Home,EverBank Stadium,outdoors,grass,7,,,,,,,,,Robert Saleh,Liam Coen,2026_12_TEN_JAX
-2026-12-06,Sunday,13:00,2026,REG,13,TEN,WAS,Home,0,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,Robert Saleh,Dan Quinn,2026_13_WAS_TEN
-2026-12-13,Sunday,13:00,2026,REG,14,TEN,DET,Away,0,Home,Ford Field,dome,fieldturf,7,,,,,,,,,Robert Saleh,Dan Campbell,2026_14_TEN_DET
-2026-12-20,Sunday,13:00,2026,REG,15,TEN,IND,Home,1,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,Robert Saleh,Shane Steichen,2026_15_IND_TEN
-2026-12-27,Sunday,16:05,2026,REG,16,TEN,LV,Away,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,Robert Saleh,Klint Kubliak,2026_16_TEN_LV
-2027-01-03,Sunday,13:00,2026,REG,17,TEN,PIT,Home,0,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,Robert Saleh,Mike McCarthy,2026_17_PIT_TEN
-2027-01-10,Sunday,13:00,2026,REG,18,TEN,HOU,Away,1,Home,Reliant Stadium,,astroturf,7,,,,,,,,,Robert Saleh,DeMeco Ryans,2026_18_TEN_HOU
-2026-09-13,Sunday,16:25,2026,REG,1,WAS,PHI,Away,1,Home,Lincoln Financial Field,outdoors,grass,7,4.5,47.5,,,,,,,Dan Quinn,Nick Sirianni,2026_01_WAS_PHI
-2026-09-20,Sunday,16:25,2026,REG,2,WAS,DAL,Away,1,Home,AT&T Stadium,,matrixturf,7,4.5,51.5,,,,,,,Dan Quinn,Brian Schottenheimer,2026_02_WAS_DAL
-2026-09-27,Sunday,13:00,2026,REG,3,WAS,SEA,Home,0,Home,Northwest Stadium,outdoors,grass,7,3.5,46.5,,,,,,,Dan Quinn,Mike Macdonald,2026_03_SEA_WAS
-2026-10-04,Sunday,09:30,2026,REG,4,WAS,IND,Home,0,Neutral,Tottenham Hotspur Stadium,outdoors,grass,7,-1.5,50.5,,,,,,,Dan Quinn,Shane Steichen,2026_04_IND_WAS
-2026-10-11,Sunday,13:00,2026,REG,5,WAS,NYG,Home,1,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,Dan Quinn,John Harbaugh,2026_05_NYG_WAS
-2026-10-19,Monday,20:15,2026,REG,6,WAS,SF,Away,0,Home,Levi's Stadium,outdoors,grass,8,,,,,,,,,Dan Quinn,Kyle Shanahan,2026_06_WAS_SF
-2026-11-01,Sunday,20:20,2026,REG,8,WAS,PHI,Home,1,Home,Northwest Stadium,outdoors,grass,13,,,,,,,,,Dan Quinn,Nick Sirianni,2026_08_PHI_WAS
-2026-11-08,Sunday,13:00,2026,REG,9,WAS,LA,Home,0,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,Dan Quinn,Sean McVay,2026_09_LA_WAS
-2026-11-12,Thursday,20:15,2026,REG,10,WAS,NYG,Away,1,Home,MetLife Stadium,outdoors,fieldturf,4,,,,,,,,,Dan Quinn,John Harbaugh,2026_10_WAS_NYG
-2026-11-23,Monday,20:15,2026,REG,11,WAS,CIN,Home,0,Home,Northwest Stadium,outdoors,grass,11,,,,,,,,,Dan Quinn,Zac Taylor,2026_11_CIN_WAS
-2026-11-29,Sunday,16:25,2026,REG,12,WAS,ARI,Away,0,Home,State Farm Stadium,,grass,6,,,,,,,,,Dan Quinn,Jonathan Gannon,2026_12_WAS_ARI
-2026-12-06,Sunday,13:00,2026,REG,13,WAS,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,Dan Quinn,Robert Saleh,2026_13_WAS_TEN
-2026-12-13,Sunday,13:00,2026,REG,14,WAS,HOU,Home,0,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,Dan Quinn,DeMeco Ryans,2026_14_HOU_WAS
-2026-12-20,Sunday,13:00,2026,REG,15,WAS,ATL,Home,0,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,Dan Quinn,Raheem Morris,2026_15_ATL_WAS
-2026-12-27,Sunday,13:00,2026,REG,16,WAS,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,Dan Quinn,Kevin O'Connell,2026_16_WAS_MIN
-2027-01-03,Sunday,13:00,2026,REG,17,WAS,JAX,Away,0,Home,EverBank Stadium,outdoors,grass,7,,,,,,,,,Dan Quinn,Liam Coen,2026_17_WAS_JAX
-2027-01-10,Sunday,13:00,2026,REG,18,WAS,DAL,Home,1,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,Dan Quinn,Brian Schottenheimer,2026_18_DAL_WAS
+﻿gameday,weekday,gametime,season,season_type,week,team,opponent,home_away,div_game,location,stadium,roof,surface,team_rest,team_spread,ats,total_line,total_points,over_under,team_score,opponent_score,team_qb,opponent_qb,team_coach,opponent_coach,game_id
+2026-09-13,Sunday,16:25,2026,REG,1,ARI,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,7,8.5,Covered,47.5,40.0,Under,26.0,14.0,Jacoby Brissett,Justin Herbert,Jonathan Gannon,Jim Harbaugh,2026_01_ARI_LAC
+2026-09-20,Sunday,16:25,2026,REG,2,ARI,SEA,Home,1,Home,State Farm Stadium,closed,grass,7,3.5,Not Covered,40.5,38.0,Under,7.0,31.0,Jacoby Brissett,Drew Lock,Jonathan Gannon,Mike Macdonald,2026_02_SEA_ARI
+2026-09-27,Sunday,16:05,2026,REG,3,ARI,SF,Away,1,Home,Levi's Stadium,outdoors,grass,7,8.5,,47.5,,,,,Jacoby Brissett,Brock Purdy,Jonathan Gannon,Kyle Shanahan,2026_03_ARI_SF
+2026-10-04,Sunday,13:00,2026,REG,4,ARI,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,2.5,,43.5,,,,,Jacoby Brissett,Jameis Winston,Jonathan Gannon,John Harbaugh,2026_04_ARI_NYG
+2026-10-11,Sunday,16:25,2026,REG,5,ARI,DET,Home,0,Home,State Farm Stadium,,grass,7,,,,,,,,,,Jonathan Gannon,Dan Campbell,2026_05_DET_ARI
+2026-10-18,Sunday,16:05,2026,REG,6,ARI,LA,Away,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,,Jonathan Gannon,Sean McVay,2026_06_ARI_LA
+2026-10-25,Sunday,16:05,2026,REG,7,ARI,DEN,Home,0,Home,State Farm Stadium,,grass,7,,,,,,,,,,Jonathan Gannon,Sean Payton,2026_07_DEN_ARI
+2026-11-01,Sunday,13:00,2026,REG,8,ARI,DAL,Away,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,,Jonathan Gannon,Brian Schottenheimer,2026_08_ARI_DAL
+2026-11-08,Sunday,16:25,2026,REG,9,ARI,SEA,Away,1,Home,Lumen Field,outdoors,fieldturf,7,,,,,,,,,,Jonathan Gannon,Mike Macdonald,2026_09_ARI_SEA
+2026-11-15,Sunday,16:05,2026,REG,10,ARI,LA,Home,1,Home,State Farm Stadium,,grass,7,,,,,,,,,,Jonathan Gannon,Sean McVay,2026_10_LA_ARI
+2026-11-22,Sunday,13:00,2026,REG,11,ARI,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,,Jonathan Gannon,Andy Reid,2026_11_ARI_KC
+2026-11-29,Sunday,16:25,2026,REG,12,ARI,WAS,Home,0,Home,State Farm Stadium,,grass,7,,,,,,,,,,Jonathan Gannon,Dan Quinn,2026_12_WAS_ARI
+2026-12-06,Sunday,16:05,2026,REG,13,ARI,PHI,Home,0,Home,State Farm Stadium,,grass,7,,,,,,,,,,Jonathan Gannon,Nick Sirianni,2026_13_PHI_ARI
+2026-12-20,Sunday,16:05,2026,REG,15,ARI,NYJ,Home,0,Home,State Farm Stadium,,grass,14,,,,,,,,,,Jonathan Gannon,Aaron Glenn,2026_15_NYJ_ARI
+2026-12-27,Sunday,13:00,2026,REG,16,ARI,NO,Away,0,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,,Jonathan Gannon,Kellen Moore,2026_16_ARI_NO
+2027-01-03,Sunday,16:05,2026,REG,17,ARI,LV,Home,0,Home,State Farm Stadium,,grass,7,,,,,,,,,,Jonathan Gannon,Klint Kubliak,2026_17_LV_ARI
+2027-01-10,Sunday,13:00,2026,REG,18,ARI,SF,Home,1,Home,State Farm Stadium,,grass,7,,,,,,,,,,Jonathan Gannon,Kyle Shanahan,2026_18_SF_ARI
+2026-09-13,Sunday,13:00,2026,REG,1,ATL,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,7,6.5,Not Covered,40.5,33.0,Under,13.0,20.0,Cooper Rush,Aaron Rodgers,Raheem Morris,Mike McCarthy,2026_01_ATL_PIT
+2026-09-20,Sunday,13:00,2026,REG,2,ATL,CAR,Home,1,Home,Mercedes-Benz Stadium,closed,fieldturf,7,2.5,Not Covered,43.5,37.0,Under,3.0,34.0,Tua Tagovailoa,Bryce Young,Raheem Morris,Dave Canales,2026_02_CAR_ATL
+2026-09-24,Thursday,20:15,2026,REG,3,ATL,GB,Away,0,Home,Lambeau Field,outdoors,grass,4,5.5,,42.5,,,,,Michael Penix Jr.,Jordan Love,Raheem Morris,Matt LaFleur,2026_03_ATL_GB
+2026-10-05,Monday,20:15,2026,REG,4,ATL,NO,Away,1,Home,Caesars Superdome,dome,sportturf,11,3.5,,45.5,,,,,Michael Penix Jr.,Tyler Shough,Raheem Morris,Kellen Moore,2026_04_ATL_NO
+2026-10-11,Sunday,20:20,2026,REG,5,ATL,BAL,Home,0,Home,Mercedes-Benz Stadium,,fieldturf,6,,,,,,,,,,Raheem Morris,Jesse Minter,2026_05_BAL_ATL
+2026-10-18,Sunday,13:00,2026,REG,6,ATL,CHI,Home,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,,Raheem Morris,Ben Johnson,2026_06_CHI_ATL
+2026-10-25,Sunday,13:00,2026,REG,7,ATL,SF,Home,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,,Raheem Morris,Kyle Shanahan,2026_07_SF_ATL
+2026-11-01,Sunday,13:00,2026,REG,8,ATL,TB,Away,1,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,,Raheem Morris,Todd Bowles,2026_08_ATL_TB
+2026-11-08,Sunday,09:30,2026,REG,9,ATL,CIN,Home,0,Neutral,Bernabeu,,fieldturf,7,,,,,,,,,,Raheem Morris,Zac Taylor,2026_09_CIN_ATL
+2026-11-15,Sunday,13:00,2026,REG,10,ATL,KC,Home,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,,Raheem Morris,Andy Reid,2026_10_KC_ATL
+2026-11-29,Sunday,13:00,2026,REG,12,ATL,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,14,,,,,,,,,,Raheem Morris,Kevin O'Connell,2026_12_ATL_MIN
+2026-12-06,Sunday,13:00,2026,REG,13,ATL,DET,Home,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,,Raheem Morris,Dan Campbell,2026_13_DET_ATL
+2026-12-13,Sunday,13:00,2026,REG,14,ATL,CLE,Away,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,,Raheem Morris,Todd Monken,2026_14_ATL_CLE
+2026-12-20,Sunday,13:00,2026,REG,15,ATL,WAS,Away,0,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,,Raheem Morris,Dan Quinn,2026_15_ATL_WAS
+2026-12-27,Sunday,13:00,2026,REG,16,ATL,TB,Home,1,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,,Raheem Morris,Todd Bowles,2026_16_TB_ATL
+2027-01-03,Sunday,13:00,2026,REG,17,ATL,NO,Home,1,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,,Raheem Morris,Kellen Moore,2026_17_NO_ATL
+2027-01-10,Sunday,13:00,2026,REG,18,ATL,CAR,Away,1,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,,Raheem Morris,Dave Canales,2026_18_ATL_CAR
+2026-09-13,Sunday,13:00,2026,REG,1,BAL,IND,Away,0,Home,Lucas Oil Stadium,closed,fieldturf,7,-3.0,Covered,48.5,64.0,Over,41.0,23.0,Lamar Jackson,Daniel Jones,Jesse Minter,Shane Steichen,2026_01_BAL_IND
+2026-09-20,Sunday,13:00,2026,REG,2,BAL,NO,Home,0,Home,M&T Bank Stadium,outdoors,grass,7,-8.5,Not Covered,45.5,41.0,Under,17.0,24.0,Lamar Jackson,Tyler Shough,Jesse Minter,Kellen Moore,2026_02_NO_BAL
+2026-09-27,Sunday,16:25,2026,REG,3,BAL,DAL,Away,0,Neutral,Maracana Stadium,,matrixturf,7,-3.5,,52.5,,,,,Lamar Jackson,Dak Prescott,Jesse Minter,Brian Schottenheimer,2026_03_BAL_DAL
+2026-10-04,Sunday,13:00,2026,REG,4,BAL,TEN,Home,0,Home,M&T Bank Stadium,outdoors,grass,7,-10.5,,44.5,,,,,Lamar Jackson,Cam Ward,Jesse Minter,Robert Saleh,2026_04_TEN_BAL
+2026-10-11,Sunday,20:20,2026,REG,5,BAL,ATL,Away,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,,Jesse Minter,Raheem Morris,2026_05_BAL_ATL
+2026-10-18,Sunday,13:00,2026,REG,6,BAL,CLE,Away,1,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,,Jesse Minter,Todd Monken,2026_06_BAL_CLE
+2026-10-25,Sunday,13:00,2026,REG,7,BAL,CIN,Home,1,Home,M&T Bank Stadium,outdoors,grass,7,,,,,,,,,,Jesse Minter,Zac Taylor,2026_07_CIN_BAL
+2026-11-01,Sunday,13:00,2026,REG,8,BAL,BUF,Away,0,Home,Highmark Stadium,outdoors,a_turf,7,,,,,,,,,,Jesse Minter,Sean McDermott,2026_08_BAL_BUF
+2026-11-05,Thursday,20:15,2026,REG,9,BAL,JAX,Home,0,Home,M&T Bank Stadium,outdoors,grass,4,,,,,,,,,,Jesse Minter,Liam Coen,2026_09_JAX_BAL
+2026-11-16,Monday,20:15,2026,REG,10,BAL,LAC,Home,0,Home,M&T Bank Stadium,outdoors,grass,11,,,,,,,,,,Jesse Minter,Jim Harbaugh,2026_10_LAC_BAL
+2026-11-22,Sunday,13:00,2026,REG,11,BAL,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,6,,,,,,,,,,Jesse Minter,Dave Canales,2026_11_BAL_CAR
+2026-11-29,Sunday,13:00,2026,REG,12,BAL,HOU,Away,0,Home,Reliant Stadium,,astroturf,7,,,,,,,,,,Jesse Minter,DeMeco Ryans,2026_12_BAL_HOU
+2026-12-13,Sunday,13:00,2026,REG,14,BAL,TB,Home,0,Home,M&T Bank Stadium,outdoors,grass,14,,,,,,,,,,Jesse Minter,Todd Bowles,2026_14_TB_BAL
+2026-12-20,Sunday,13:00,2026,REG,15,BAL,PIT,Away,1,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,,Jesse Minter,Mike McCarthy,2026_15_BAL_PIT
+2026-12-27,Sunday,13:00,2026,REG,16,BAL,CLE,Home,1,Home,M&T Bank Stadium,outdoors,grass,7,,,,,,,,,,Jesse Minter,Todd Monken,2026_16_CLE_BAL
+2026-12-31,Thursday,20:15,2026,REG,17,BAL,CIN,Away,1,Home,Paycor Stadium,outdoors,fieldturf,4,,,,,,,,,,Jesse Minter,Zac Taylor,2026_17_BAL_CIN
+2027-01-10,Sunday,13:00,2026,REG,18,BAL,PIT,Home,1,Home,M&T Bank Stadium,outdoors,grass,10,,,,,,,,,,Jesse Minter,Mike McCarthy,2026_18_PIT_BAL
+2026-09-13,Sunday,13:00,2026,REG,1,BUF,HOU,Away,0,Home,Reliant Stadium,closed,astroturf,7,-1.5,Covered,44.5,67.0,Over,36.0,31.0,Josh Allen,C.J. Stroud,Sean McDermott,DeMeco Ryans,2026_01_BUF_HOU
+2026-09-17,Thursday,20:15,2026,REG,2,BUF,DET,Home,0,Home,Highmark Stadium,outdoors,grass,4,-5.5,Covered,54.5,72.0,Over,41.0,31.0,Josh Allen,Jared Goff,Sean McDermott,Dan Campbell,2026_02_DET_BUF
+2026-09-27,Sunday,13:00,2026,REG,3,BUF,LAC,Home,0,Home,Highmark Stadium,outdoors,a_turf,10,-7.0,,50.5,,,,,Josh Allen,Justin Herbert,Sean McDermott,Jim Harbaugh,2026_03_LAC_BUF
+2026-10-04,Sunday,13:00,2026,REG,4,BUF,NE,Home,1,Home,Highmark Stadium,outdoors,a_turf,7,-5.5,,49.5,,,,,Josh Allen,Drake Maye,Sean McDermott,Mike Vrabel,2026_04_NE_BUF
+2026-10-12,Monday,20:15,2026,REG,5,BUF,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,8,,,,,,,,,,Sean McDermott,Sean McVay,2026_05_BUF_LA
+2026-10-18,Sunday,16:25,2026,REG,6,BUF,LV,Away,0,Home,Allegiant Stadium,dome,grass,6,,,,,,,,,,Sean McDermott,Klint Kubliak,2026_06_BUF_LV
+2026-11-01,Sunday,13:00,2026,REG,8,BUF,BAL,Home,0,Home,Highmark Stadium,outdoors,a_turf,14,,,,,,,,,,Sean McDermott,Jesse Minter,2026_08_BAL_BUF
+2026-11-09,Monday,20:15,2026,REG,9,BUF,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,8,,,,,,,,,,Sean McDermott,Kevin O'Connell,2026_09_BUF_MIN
+2026-11-15,Sunday,13:00,2026,REG,10,BUF,NYJ,Away,1,Home,MetLife Stadium,outdoors,fieldturf,6,,,,,,,,,,Sean McDermott,Aaron Glenn,2026_10_BUF_NYJ
+2026-11-22,Sunday,13:00,2026,REG,11,BUF,MIA,Home,1,Home,Highmark Stadium,outdoors,a_turf,7,,,,,,,,,,Sean McDermott,Jeff Hafley,2026_11_MIA_BUF
+2026-11-26,Thursday,20:20,2026,REG,12,BUF,KC,Home,0,Home,Highmark Stadium,outdoors,a_turf,4,,,,,,,,,,Sean McDermott,Andy Reid,2026_12_KC_BUF
+2026-12-06,Sunday,16:25,2026,REG,13,BUF,NE,Away,1,Home,Gillette Stadium,outdoors,fieldturf,10,,,,,,,,,,Sean McDermott,Mike Vrabel,2026_13_BUF_NE
+2026-12-13,Sunday,20:20,2026,REG,14,BUF,GB,Away,0,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,,Sean McDermott,Matt LaFleur,2026_14_BUF_GB
+2026-12-19,Saturday,20:20,2026,REG,15,BUF,CHI,Home,0,Home,Highmark Stadium,outdoors,a_turf,6,,,,,,,,,,Sean McDermott,Ben Johnson,2026_15_CHI_BUF
+2026-12-25,Friday,16:30,2026,REG,16,BUF,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,6,,,,,,,,,,Sean McDermott,Sean Payton,2026_16_BUF_DEN
+2027-01-03,Sunday,13:00,2026,REG,17,BUF,MIA,Away,1,Home,Hard Rock Stadium,outdoors,grass,9,,,,,,,,,,Sean McDermott,Jeff Hafley,2026_17_BUF_MIA
+2027-01-10,Sunday,13:00,2026,REG,18,BUF,NYJ,Home,1,Home,Highmark Stadium,outdoors,a_turf,7,,,,,,,,,,Sean McDermott,Aaron Glenn,2026_18_NYJ_BUF
+2026-09-13,Sunday,13:00,2026,REG,1,CAR,CHI,Home,0,Home,Bank of America Stadium,outdoors,grass,7,3.0,Not Covered,47.5,96.0,Over,37.0,59.0,Bryce Young,Caleb Williams,Dave Canales,Ben Johnson,2026_01_CHI_CAR
+2026-09-20,Sunday,13:00,2026,REG,2,CAR,ATL,Away,1,Home,Mercedes-Benz Stadium,closed,fieldturf,7,-2.5,Covered,43.5,37.0,Under,34.0,3.0,Bryce Young,Tua Tagovailoa,Dave Canales,Raheem Morris,2026_02_CAR_ATL
+2026-09-27,Sunday,13:00,2026,REG,3,CAR,CLE,Away,0,Home,Huntington Bank Field,outdoors,grass,7,-2.5,,42.5,,,,,Bryce Young,Deshaun Watson,Dave Canales,Todd Monken,2026_03_CAR_CLE
+2026-10-04,Sunday,20:20,2026,REG,4,CAR,DET,Home,0,Home,Bank of America Stadium,outdoors,grass,7,3.0,,49.5,,,,,Bryce Young,Jared Goff,Dave Canales,Dan Campbell,2026_04_DET_CAR
+2026-10-18,Sunday,13:00,2026,REG,6,CAR,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,14,,,,,,,,,,Dave Canales,Nick Sirianni,2026_06_CAR_PHI
+2026-10-25,Sunday,13:00,2026,REG,7,CAR,TB,Home,1,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,,Dave Canales,Todd Bowles,2026_07_TB_CAR
+2026-10-29,Thursday,20:15,2026,REG,8,CAR,GB,Away,0,Home,Lambeau Field,outdoors,grass,4,,,,,,,,,,Dave Canales,Matt LaFleur,2026_08_CAR_GB
+2026-11-08,Sunday,13:00,2026,REG,9,CAR,DEN,Home,0,Home,Bank of America Stadium,outdoors,grass,10,,,,,,,,,,Dave Canales,Sean Payton,2026_09_DEN_CAR
+2026-11-15,Sunday,13:00,2026,REG,10,CAR,NO,Away,1,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,,Dave Canales,Kellen Moore,2026_10_CAR_NO
+2026-11-22,Sunday,13:00,2026,REG,11,CAR,BAL,Home,0,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,,Dave Canales,Jesse Minter,2026_11_BAL_CAR
+2026-11-30,Monday,20:15,2026,REG,12,CAR,TB,Away,1,Home,Raymond James Stadium,outdoors,grass,8,,,,,,,,,,Dave Canales,Todd Bowles,2026_12_CAR_TB
+2026-12-06,Sunday,16:25,2026,REG,13,CAR,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,6,,,,,,,,,,Dave Canales,Kevin O'Connell,2026_13_CAR_MIN
+2026-12-13,Sunday,13:00,2026,REG,14,CAR,NO,Home,1,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,,Dave Canales,Kellen Moore,2026_14_NO_CAR
+2026-12-20,Sunday,13:00,2026,REG,15,CAR,CIN,Home,0,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,,Dave Canales,Zac Taylor,2026_15_CIN_CAR
+2026-12-27,Sunday,13:00,2026,REG,16,CAR,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,,Dave Canales,Mike McCarthy,2026_16_CAR_PIT
+2027-01-03,Sunday,13:00,2026,REG,17,CAR,SEA,Home,0,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,,Dave Canales,Mike Macdonald,2026_17_SEA_CAR
+2027-01-10,Sunday,13:00,2026,REG,18,CAR,ATL,Home,1,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,,Dave Canales,Raheem Morris,2026_18_ATL_CAR
+2026-09-13,Sunday,13:00,2026,REG,1,CHI,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,7,-3.0,Covered,47.5,96.0,Over,59.0,37.0,Caleb Williams,Bryce Young,Ben Johnson,Dave Canales,2026_01_CHI_CAR
+2026-09-20,Sunday,13:00,2026,REG,2,CHI,MIN,Home,1,Home,Soldier Field,outdoors,grass,7,-4.5,Not Covered,46.5,12.0,Under,3.0,9.0,Caleb Williams,Carson Wentz,Ben Johnson,Kevin O'Connell,2026_02_MIN_CHI
+2026-09-28,Monday,20:15,2026,REG,3,CHI,PHI,Home,0,Home,Soldier Field,outdoors,grass,8,4.5,,41.5,,,,,Case Keenum,Jalen Hurts,Ben Johnson,Nick Sirianni,2026_03_PHI_CHI
+2026-10-04,Sunday,13:00,2026,REG,4,CHI,NYJ,Home,0,Home,Soldier Field,outdoors,grass,6,-3.5,,43.5,,,,,Tyson Bagent,Geno Smith,Ben Johnson,Aaron Glenn,2026_04_NYJ_CHI
+2026-10-11,Sunday,16:25,2026,REG,5,CHI,GB,Away,1,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,,Ben Johnson,Matt LaFleur,2026_05_CHI_GB
+2026-10-18,Sunday,13:00,2026,REG,6,CHI,ATL,Away,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,,Ben Johnson,Raheem Morris,2026_06_CHI_ATL
+2026-10-22,Thursday,20:15,2026,REG,7,CHI,NE,Home,0,Home,Soldier Field,outdoors,grass,4,,,,,,,,,,Ben Johnson,Mike Vrabel,2026_07_NE_CHI
+2026-11-02,Monday,20:15,2026,REG,8,CHI,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,11,,,,,,,,,,Ben Johnson,Mike Macdonald,2026_08_CHI_SEA
+2026-11-08,Sunday,20:20,2026,REG,9,CHI,TB,Home,0,Home,Soldier Field,outdoors,grass,6,,,,,,,,,,Ben Johnson,Todd Bowles,2026_09_TB_CHI
+2026-11-22,Sunday,13:00,2026,REG,11,CHI,NO,Home,0,Home,Soldier Field,outdoors,grass,14,,,,,,,,,,Ben Johnson,Kellen Moore,2026_11_NO_CHI
+2026-11-26,Thursday,13:00,2026,REG,12,CHI,DET,Away,1,Home,Ford Field,dome,fieldturf,4,,,,,,,,,,Ben Johnson,Dan Campbell,2026_12_CHI_DET
+2026-12-06,Sunday,13:00,2026,REG,13,CHI,JAX,Home,0,Home,Soldier Field,outdoors,grass,10,,,,,,,,,,Ben Johnson,Liam Coen,2026_13_JAX_CHI
+2026-12-13,Sunday,13:00,2026,REG,14,CHI,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,,Ben Johnson,Jeff Hafley,2026_14_CHI_MIA
+2026-12-19,Saturday,20:20,2026,REG,15,CHI,BUF,Away,0,Home,Highmark Stadium,outdoors,a_turf,6,,,,,,,,,,Ben Johnson,Sean McDermott,2026_15_CHI_BUF
+2026-12-25,Friday,13:00,2026,REG,16,CHI,GB,Home,1,Home,Soldier Field,outdoors,grass,6,,,,,,,,,,Ben Johnson,Matt LaFleur,2026_16_GB_CHI
+2027-01-03,Sunday,16:25,2026,REG,17,CHI,DET,Home,1,Home,Soldier Field,outdoors,grass,9,,,,,,,,,,Ben Johnson,Dan Campbell,2026_17_DET_CHI
+2027-01-10,Sunday,13:00,2026,REG,18,CHI,MIN,Away,1,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,,Ben Johnson,Kevin O'Connell,2026_18_CHI_MIN
+2026-09-13,Sunday,13:00,2026,REG,1,CIN,TB,Home,0,Home,Paycor Stadium,outdoors,fieldturf,7,-3.5,Covered,50.5,60.0,Over,33.0,27.0,Joe Burrow,Baker Mayfield,Zac Taylor,Todd Bowles,2026_01_TB_CIN
+2026-09-20,Sunday,13:00,2026,REG,2,CIN,HOU,Away,0,Home,Reliant Stadium,closed,astroturf,7,3.0,Covered,45.5,26.0,Under,20.0,6.0,Joe Burrow,C.J. Stroud,Zac Taylor,DeMeco Ryans,2026_02_CIN_HOU
+2026-09-27,Sunday,13:00,2026,REG,3,CIN,PIT,Away,1,Home,Acrisure Stadium,outdoors,grass,7,-3.5,,42.5,,,,,Joe Burrow,Aaron Rodgers,Zac Taylor,Mike McCarthy,2026_03_CIN_PIT
+2026-10-04,Sunday,13:00,2026,REG,4,CIN,JAX,Home,0,Home,Paycor Stadium,outdoors,fieldturf,7,-3.0,,49.5,,,,,Joe Burrow,Trevor Lawrence,Zac Taylor,Liam Coen,2026_04_JAX_CIN
+2026-10-11,Sunday,13:00,2026,REG,5,CIN,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,,Zac Taylor,Jeff Hafley,2026_05_CIN_MIA
+2026-10-25,Sunday,13:00,2026,REG,7,CIN,BAL,Away,1,Home,M&T Bank Stadium,outdoors,grass,14,,,,,,,,,,Zac Taylor,Jesse Minter,2026_07_CIN_BAL
+2026-11-01,Sunday,13:00,2026,REG,8,CIN,TEN,Home,0,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,,Zac Taylor,Robert Saleh,2026_08_TEN_CIN
+2026-11-08,Sunday,09:30,2026,REG,9,CIN,ATL,Away,0,Neutral,Bernabeu,,fieldturf,7,,,,,,,,,,Zac Taylor,Raheem Morris,2026_09_CIN_ATL
+2026-11-15,Sunday,20:20,2026,REG,10,CIN,PIT,Home,1,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,,Zac Taylor,Mike McCarthy,2026_10_PIT_CIN
+2026-11-23,Monday,20:15,2026,REG,11,CIN,WAS,Away,0,Home,Northwest Stadium,outdoors,grass,8,,,,,,,,,,Zac Taylor,Dan Quinn,2026_11_CIN_WAS
+2026-11-29,Sunday,13:00,2026,REG,12,CIN,NO,Home,0,Home,Paycor Stadium,outdoors,fieldturf,6,,,,,,,,,,Zac Taylor,Kellen Moore,2026_12_NO_CIN
+2026-12-06,Sunday,13:00,2026,REG,13,CIN,CLE,Away,1,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,,Zac Taylor,Todd Monken,2026_13_CIN_CLE
+2026-12-13,Sunday,16:25,2026,REG,14,CIN,KC,Home,0,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,,Zac Taylor,Andy Reid,2026_14_KC_CIN
+2026-12-20,Sunday,13:00,2026,REG,15,CIN,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,,Zac Taylor,Dave Canales,2026_15_CIN_CAR
+2026-12-27,Sunday,13:00,2026,REG,16,CIN,IND,Away,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,,Zac Taylor,Shane Steichen,2026_16_CIN_IND
+2026-12-31,Thursday,20:15,2026,REG,17,CIN,BAL,Home,1,Home,Paycor Stadium,outdoors,fieldturf,4,,,,,,,,,,Zac Taylor,Jesse Minter,2026_17_BAL_CIN
+2027-01-10,Sunday,13:00,2026,REG,18,CIN,CLE,Home,1,Home,Paycor Stadium,outdoors,fieldturf,10,,,,,,,,,,Zac Taylor,Todd Monken,2026_18_CLE_CIN
+2026-09-13,Sunday,13:00,2026,REG,1,CLE,JAX,Away,0,Home,EverBank Stadium,outdoors,grass,7,8.5,Not Covered,40.5,44.0,Over,10.0,34.0,Deshaun Watson,Trevor Lawrence,Todd Monken,Liam Coen,2026_01_CLE_JAX
+2026-09-20,Sunday,13:00,2026,REG,2,CLE,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,7,8.5,Covered,41.5,42.0,Over,23.0,19.0,Deshaun Watson,Baker Mayfield,Todd Monken,Todd Bowles,2026_02_CLE_TB
+2026-09-27,Sunday,13:00,2026,REG,3,CLE,CAR,Home,0,Home,Huntington Bank Field,outdoors,grass,7,2.5,,42.5,,,,,Deshaun Watson,Bryce Young,Todd Monken,Dave Canales,2026_03_CAR_CLE
+2026-10-01,Thursday,20:15,2026,REG,4,CLE,PIT,Home,1,Home,Huntington Bank Field,outdoors,grass,4,3.0,,38.5,,,,,Deshaun Watson,Aaron Rodgers,Todd Monken,Mike McCarthy,2026_04_PIT_CLE
+2026-10-11,Sunday,13:00,2026,REG,5,CLE,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,10,,,,,,,,,,Todd Monken,Aaron Glenn,2026_05_CLE_NYJ
+2026-10-18,Sunday,13:00,2026,REG,6,CLE,BAL,Home,1,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,,Todd Monken,Jesse Minter,2026_06_BAL_CLE
+2026-10-25,Sunday,13:00,2026,REG,7,CLE,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,,Todd Monken,Robert Saleh,2026_07_CLE_TEN
+2026-11-01,Sunday,13:00,2026,REG,8,CLE,PIT,Away,1,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,,Todd Monken,Mike McCarthy,2026_08_CLE_PIT
+2026-11-08,Sunday,13:00,2026,REG,9,CLE,NO,Away,0,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,,Todd Monken,Kellen Moore,2026_09_CLE_NO
+2026-11-15,Sunday,13:00,2026,REG,10,CLE,HOU,Home,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,,Todd Monken,DeMeco Ryans,2026_10_HOU_CLE
+2026-11-29,Sunday,13:00,2026,REG,12,CLE,LV,Home,0,Home,Huntington Bank Field,outdoors,grass,14,,,,,,,,,,Todd Monken,Klint Kubliak,2026_12_LV_CLE
+2026-12-06,Sunday,13:00,2026,REG,13,CLE,CIN,Home,1,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,,Todd Monken,Zac Taylor,2026_13_CIN_CLE
+2026-12-13,Sunday,13:00,2026,REG,14,CLE,ATL,Home,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,,Todd Monken,Raheem Morris,2026_14_ATL_CLE
+2026-12-20,Sunday,13:00,2026,REG,15,CLE,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Todd Monken,John Harbaugh,2026_15_CLE_NYG
+2026-12-27,Sunday,13:00,2026,REG,16,CLE,BAL,Away,1,Home,M&T Bank Stadium,outdoors,grass,7,,,,,,,,,,Todd Monken,Jesse Minter,2026_16_CLE_BAL
+2027-01-03,Sunday,13:00,2026,REG,17,CLE,IND,Home,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,,Todd Monken,Shane Steichen,2026_17_IND_CLE
+2027-01-10,Sunday,13:00,2026,REG,18,CLE,CIN,Away,1,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,,Todd Monken,Zac Taylor,2026_18_CLE_CIN
+2026-09-13,Sunday,20:20,2026,REG,1,DAL,NYG,Away,1,Home,MetLife Stadium,outdoors,fieldturf,7,-3.0,Not Covered,47.5,48.0,Over,20.0,28.0,Dak Prescott,Jaxson Dart,Brian Schottenheimer,John Harbaugh,2026_01_DAL_NYG
+2026-09-20,Sunday,16:25,2026,REG,2,DAL,WAS,Home,1,Home,AT&T Stadium,closed,matrixturf,7,-3.5,Covered,51.5,57.0,Over,37.0,20.0,Dak Prescott,Jayden Daniels,Brian Schottenheimer,Dan Quinn,2026_02_WAS_DAL
+2026-09-27,Sunday,16:25,2026,REG,3,DAL,BAL,Home,0,Neutral,Maracana Stadium,,matrixturf,7,3.5,,52.5,,,,,Dak Prescott,Lamar Jackson,Brian Schottenheimer,Jesse Minter,2026_03_BAL_DAL
+2026-10-04,Sunday,13:00,2026,REG,4,DAL,HOU,Away,0,Home,Reliant Stadium,,astroturf,7,3.0,,47.5,,,,,Dak Prescott,C.J. Stroud,Brian Schottenheimer,DeMeco Ryans,2026_04_DAL_HOU
+2026-10-08,Thursday,20:15,2026,REG,5,DAL,TB,Home,0,Home,AT&T Stadium,,matrixturf,4,,,,,,,,,,Brian Schottenheimer,Todd Bowles,2026_05_TB_DAL
+2026-10-18,Sunday,20:20,2026,REG,6,DAL,GB,Away,0,Home,Lambeau Field,outdoors,grass,10,,,,,,,,,,Brian Schottenheimer,Matt LaFleur,2026_06_DAL_GB
+2026-10-26,Monday,20:15,2026,REG,7,DAL,PHI,Away,1,Home,Lincoln Financial Field,outdoors,grass,8,,,,,,,,,,Brian Schottenheimer,Nick Sirianni,2026_07_DAL_PHI
+2026-11-01,Sunday,13:00,2026,REG,8,DAL,ARI,Home,0,Home,AT&T Stadium,,matrixturf,6,,,,,,,,,,Brian Schottenheimer,Jonathan Gannon,2026_08_ARI_DAL
+2026-11-08,Sunday,13:00,2026,REG,9,DAL,IND,Away,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,,Brian Schottenheimer,Shane Steichen,2026_09_DAL_IND
+2026-11-15,Sunday,16:25,2026,REG,10,DAL,SF,Home,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,,Brian Schottenheimer,Kyle Shanahan,2026_10_SF_DAL
+2026-11-22,Sunday,13:00,2026,REG,11,DAL,TEN,Home,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,,Brian Schottenheimer,Robert Saleh,2026_11_TEN_DAL
+2026-11-26,Thursday,16:30,2026,REG,12,DAL,PHI,Home,1,Home,AT&T Stadium,,matrixturf,4,,,,,,,,,,Brian Schottenheimer,Nick Sirianni,2026_12_PHI_DAL
+2026-12-07,Monday,20:15,2026,REG,13,DAL,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,11,,,,,,,,,,Brian Schottenheimer,Mike Macdonald,2026_13_DAL_SEA
+2026-12-20,Sunday,16:25,2026,REG,15,DAL,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,13,,,,,,,,,,Brian Schottenheimer,Sean McVay,2026_15_DAL_LA
+2026-12-27,Sunday,20:20,2026,REG,16,DAL,JAX,Home,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,,Brian Schottenheimer,Liam Coen,2026_16_JAX_DAL
+2027-01-03,Sunday,13:00,2026,REG,17,DAL,NYG,Home,1,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,,Brian Schottenheimer,John Harbaugh,2026_17_NYG_DAL
+2027-01-10,Sunday,13:00,2026,REG,18,DAL,WAS,Away,1,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,,Brian Schottenheimer,Dan Quinn,2026_18_DAL_WAS
+2026-09-14,Monday,20:15,2026,REG,1,DEN,KC,Away,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,2.5,Not Covered,42.5,41.0,Under,10.0,31.0,Bo Nix,Patrick Mahomes,Sean Payton,Andy Reid,2026_01_DEN_KC
+2026-09-20,Sunday,16:05,2026,REG,2,DEN,JAX,Home,0,Home,Empower Field at Mile High,outdoors,grass,6,-2.5,Covered,45.5,33.0,Under,20.0,13.0,Bo Nix,Trevor Lawrence,Sean Payton,Liam Coen,2026_02_JAX_DEN
+2026-09-27,Sunday,20:20,2026,REG,3,DEN,LA,Home,0,Home,Empower Field at Mile High,outdoors,grass,7,2.5,,44.5,,,,,Bo Nix,Matthew Stafford,Sean Payton,Sean McVay,2026_03_LA_DEN
+2026-10-04,Sunday,16:25,2026,REG,4,DEN,SF,Away,0,Home,Levi's Stadium,outdoors,grass,7,4.5,,45.5,,,,,Bo Nix,Brock Purdy,Sean Payton,Kyle Shanahan,2026_04_DEN_SF
+2026-10-11,Sunday,16:05,2026,REG,5,DEN,LAC,Away,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,,Sean Payton,Jim Harbaugh,2026_05_DEN_LAC
+2026-10-15,Thursday,20:15,2026,REG,6,DEN,SEA,Home,0,Home,Empower Field at Mile High,outdoors,grass,4,,,,,,,,,,Sean Payton,Mike Macdonald,2026_06_SEA_DEN
+2026-10-25,Sunday,16:05,2026,REG,7,DEN,ARI,Away,0,Home,State Farm Stadium,,grass,10,,,,,,,,,,Sean Payton,Jonathan Gannon,2026_07_DEN_ARI
+2026-11-01,Sunday,16:25,2026,REG,8,DEN,KC,Home,1,Home,Empower Field at Mile High,outdoors,grass,7,,,,,,,,,,Sean Payton,Andy Reid,2026_08_KC_DEN
+2026-11-08,Sunday,13:00,2026,REG,9,DEN,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,,Sean Payton,Dave Canales,2026_09_DEN_CAR
+2026-11-22,Sunday,16:25,2026,REG,11,DEN,LV,Home,1,Home,Empower Field at Mile High,outdoors,grass,14,,,,,,,,,,Sean Payton,Klint Kubliak,2026_11_LV_DEN
+2026-11-27,Friday,15:00,2026,REG,12,DEN,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,5,,,,,,,,,,Sean Payton,Mike McCarthy,2026_12_DEN_PIT
+2026-12-06,Sunday,16:05,2026,REG,13,DEN,MIA,Home,0,Home,Empower Field at Mile High,outdoors,grass,9,,,,,,,,,,Sean Payton,Jeff Hafley,2026_13_MIA_DEN
+2026-12-13,Sunday,13:00,2026,REG,14,DEN,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Sean Payton,Aaron Glenn,2026_14_DEN_NYJ
+2026-12-20,Sunday,16:25,2026,REG,15,DEN,LV,Away,1,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,,Sean Payton,Klint Kubliak,2026_15_DEN_LV
+2026-12-25,Friday,16:30,2026,REG,16,DEN,BUF,Home,0,Home,Empower Field at Mile High,outdoors,grass,5,,,,,,,,,,Sean Payton,Sean McDermott,2026_16_BUF_DEN
+2027-01-03,Sunday,13:00,2026,REG,17,DEN,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,9,,,,,,,,,,Sean Payton,Mike Vrabel,2026_17_DEN_NE
+2027-01-10,Sunday,13:00,2026,REG,18,DEN,LAC,Home,1,Home,Empower Field at Mile High,outdoors,grass,7,,,,,,,,,,Sean Payton,Jim Harbaugh,2026_18_LAC_DEN
+2026-09-13,Sunday,13:00,2026,REG,1,DET,NO,Home,0,Home,Ford Field,dome,fieldturf,7,-7.0,Not Covered,49.5,61.0,Over,31.0,30.0,Jared Goff,Tyler Shough,Dan Campbell,Kellen Moore,2026_01_NO_DET
+2026-09-17,Thursday,20:15,2026,REG,2,DET,BUF,Away,0,Home,Highmark Stadium,outdoors,grass,4,5.5,Not Covered,54.5,72.0,Over,31.0,41.0,Jared Goff,Josh Allen,Dan Campbell,Sean McDermott,2026_02_DET_BUF
+2026-09-27,Sunday,13:00,2026,REG,3,DET,NYJ,Home,0,Home,Ford Field,dome,fieldturf,10,-6.5,,47.5,,,,,Jared Goff,Geno Smith,Dan Campbell,Aaron Glenn,2026_03_NYJ_DET
+2026-10-04,Sunday,20:20,2026,REG,4,DET,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,7,-3.0,,49.5,,,,,Jared Goff,Bryce Young,Dan Campbell,Dave Canales,2026_04_DET_CAR
+2026-10-11,Sunday,16:25,2026,REG,5,DET,ARI,Away,0,Home,State Farm Stadium,,grass,7,,,,,,,,,,Dan Campbell,Jonathan Gannon,2026_05_DET_ARI
+2026-10-25,Sunday,16:25,2026,REG,7,DET,GB,Home,1,Home,Ford Field,dome,fieldturf,14,,,,,,,,,,Dan Campbell,Matt LaFleur,2026_07_GB_DET
+2026-11-01,Sunday,13:00,2026,REG,8,DET,MIN,Home,1,Home,Ford Field,dome,fieldturf,7,,,,,,,,,,Dan Campbell,Kevin O'Connell,2026_08_MIN_DET
+2026-11-08,Sunday,13:00,2026,REG,9,DET,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,,Dan Campbell,Jeff Hafley,2026_09_DET_MIA
+2026-11-15,Sunday,09:30,2026,REG,10,DET,NE,Home,0,Neutral,FC Bayern Munich Stadium,dome,fieldturf,7,,,,,,,,,,Dan Campbell,Mike Vrabel,2026_10_NE_DET
+2026-11-22,Sunday,13:00,2026,REG,11,DET,TB,Home,0,Home,Ford Field,dome,fieldturf,7,,,,,,,,,,Dan Campbell,Todd Bowles,2026_11_TB_DET
+2026-11-26,Thursday,13:00,2026,REG,12,DET,CHI,Home,1,Home,Ford Field,dome,fieldturf,4,,,,,,,,,,Dan Campbell,Ben Johnson,2026_12_CHI_DET
+2026-12-06,Sunday,13:00,2026,REG,13,DET,ATL,Away,0,Home,Mercedes-Benz Stadium,,fieldturf,10,,,,,,,,,,Dan Campbell,Raheem Morris,2026_13_DET_ATL
+2026-12-13,Sunday,13:00,2026,REG,14,DET,TEN,Home,0,Home,Ford Field,dome,fieldturf,7,,,,,,,,,,Dan Campbell,Robert Saleh,2026_14_TEN_DET
+2026-12-20,Sunday,20:20,2026,REG,15,DET,MIN,Away,1,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,,Dan Campbell,Kevin O'Connell,2026_15_DET_MIN
+2026-12-28,Monday,20:15,2026,REG,16,DET,NYG,Home,0,Home,Ford Field,dome,fieldturf,8,,,,,,,,,,Dan Campbell,John Harbaugh,2026_16_NYG_DET
+2027-01-03,Sunday,16:25,2026,REG,17,DET,CHI,Away,1,Home,Soldier Field,outdoors,grass,6,,,,,,,,,,Dan Campbell,Ben Johnson,2026_17_DET_CHI
+2027-01-10,Sunday,13:00,2026,REG,18,DET,GB,Away,1,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,,Dan Campbell,Matt LaFleur,2026_18_DET_GB
+2026-09-13,Sunday,16:25,2026,REG,1,GB,MIN,Away,1,Home,U.S. Bank Stadium,dome,sportturf,7,1.5,Not Covered,46.5,61.0,Over,22.0,39.0,Jordan Love,Kyler Murray,Matt LaFleur,Kevin O'Connell,2026_01_GB_MIN
+2026-09-20,Sunday,13:00,2026,REG,2,GB,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,-3.5,Not Covered,44.5,37.0,Under,20.0,17.0,Jordan Love,Geno Smith,Matt LaFleur,Aaron Glenn,2026_02_GB_NYJ
+2026-09-24,Thursday,20:15,2026,REG,3,GB,ATL,Home,0,Home,Lambeau Field,outdoors,grass,4,-5.5,,42.5,,,,,Jordan Love,Michael Penix Jr.,Matt LaFleur,Raheem Morris,2026_03_ATL_GB
+2026-10-04,Sunday,13:00,2026,REG,4,GB,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,10,-1.5,,45.5,,,,,Jordan Love,Baker Mayfield,Matt LaFleur,Todd Bowles,2026_04_GB_TB
+2026-10-11,Sunday,16:25,2026,REG,5,GB,CHI,Home,1,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,,Matt LaFleur,Ben Johnson,2026_05_CHI_GB
+2026-10-18,Sunday,20:20,2026,REG,6,GB,DAL,Home,0,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,,Matt LaFleur,Brian Schottenheimer,2026_06_DAL_GB
+2026-10-25,Sunday,16:25,2026,REG,7,GB,DET,Away,1,Home,Ford Field,dome,fieldturf,7,,,,,,,,,,Matt LaFleur,Dan Campbell,2026_07_GB_DET
+2026-10-29,Thursday,20:15,2026,REG,8,GB,CAR,Home,0,Home,Lambeau Field,outdoors,grass,4,,,,,,,,,,Matt LaFleur,Dave Canales,2026_08_CAR_GB
+2026-11-08,Sunday,16:25,2026,REG,9,GB,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,10,,,,,,,,,,Matt LaFleur,Mike Vrabel,2026_09_GB_NE
+2026-11-15,Sunday,13:00,2026,REG,10,GB,MIN,Home,1,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,,Matt LaFleur,Kevin O'Connell,2026_10_MIN_GB
+2026-11-25,Wednesday,20:00,2026,REG,12,GB,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,10,,,,,,,,,,Matt LaFleur,Sean McVay,2026_12_GB_LA
+2026-12-06,Sunday,13:00,2026,REG,13,GB,NO,Away,0,Home,Caesars Superdome,dome,sportturf,11,,,,,,,,,,Matt LaFleur,Kellen Moore,2026_13_GB_NO
+2026-12-13,Sunday,20:20,2026,REG,14,GB,BUF,Home,0,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,,Matt LaFleur,Sean McDermott,2026_14_BUF_GB
+2026-12-20,Sunday,13:00,2026,REG,15,GB,MIA,Home,0,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,,Matt LaFleur,Jeff Hafley,2026_15_MIA_GB
+2026-12-25,Friday,13:00,2026,REG,16,GB,CHI,Away,1,Home,Soldier Field,outdoors,grass,5,,,,,,,,,,Matt LaFleur,Ben Johnson,2026_16_GB_CHI
+2027-01-04,Monday,20:15,2026,REG,17,GB,HOU,Home,0,Home,Lambeau Field,outdoors,grass,10,,,,,,,,,,Matt LaFleur,DeMeco Ryans,2026_17_HOU_GB
+2027-01-10,Sunday,13:00,2026,REG,18,GB,DET,Home,1,Home,Lambeau Field,outdoors,grass,6,,,,,,,,,,Matt LaFleur,Dan Campbell,2026_18_DET_GB
+2026-09-13,Sunday,13:00,2026,REG,1,HOU,BUF,Home,0,Home,Reliant Stadium,closed,astroturf,7,1.5,Not Covered,44.5,67.0,Over,31.0,36.0,C.J. Stroud,Josh Allen,DeMeco Ryans,Sean McDermott,2026_01_BUF_HOU
+2026-09-20,Sunday,13:00,2026,REG,2,HOU,CIN,Home,0,Home,Reliant Stadium,closed,astroturf,7,-3.0,Not Covered,45.5,26.0,Under,6.0,20.0,C.J. Stroud,Joe Burrow,DeMeco Ryans,Zac Taylor,2026_02_CIN_HOU
+2026-09-27,Sunday,13:00,2026,REG,3,HOU,IND,Away,1,Home,Lucas Oil Stadium,,fieldturf,7,-2.5,,42.5,,,,,C.J. Stroud,Daniel Jones,DeMeco Ryans,Shane Steichen,2026_03_HOU_IND
+2026-10-04,Sunday,13:00,2026,REG,4,HOU,DAL,Home,0,Home,Reliant Stadium,,astroturf,7,-3.0,,47.5,,,,,C.J. Stroud,Dak Prescott,DeMeco Ryans,Brian Schottenheimer,2026_04_DAL_HOU
+2026-10-11,Sunday,13:00,2026,REG,5,HOU,TEN,Away,1,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,,DeMeco Ryans,Robert Saleh,2026_05_HOU_TEN
+2026-10-18,Sunday,09:30,2026,REG,6,HOU,JAX,Away,1,Neutral,Wembley Stadium,outdoors,grass,7,,,,,,,,,,DeMeco Ryans,Liam Coen,2026_06_HOU_JAX
+2026-10-25,Sunday,13:00,2026,REG,7,HOU,NYG,Home,0,Home,Reliant Stadium,,astroturf,7,,,,,,,,,,DeMeco Ryans,John Harbaugh,2026_07_NYG_HOU
+2026-11-08,Sunday,16:05,2026,REG,9,HOU,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,14,,,,,,,,,,DeMeco Ryans,Jim Harbaugh,2026_09_HOU_LAC
+2026-11-15,Sunday,13:00,2026,REG,10,HOU,CLE,Away,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,,DeMeco Ryans,Todd Monken,2026_10_HOU_CLE
+2026-11-19,Thursday,20:15,2026,REG,11,HOU,IND,Home,1,Home,Reliant Stadium,,astroturf,4,,,,,,,,,,DeMeco Ryans,Shane Steichen,2026_11_IND_HOU
+2026-11-29,Sunday,13:00,2026,REG,12,HOU,BAL,Home,0,Home,Reliant Stadium,,astroturf,10,,,,,,,,,,DeMeco Ryans,Jesse Minter,2026_12_BAL_HOU
+2026-12-06,Sunday,20:20,2026,REG,13,HOU,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,,DeMeco Ryans,Mike McCarthy,2026_13_HOU_PIT
+2026-12-13,Sunday,13:00,2026,REG,14,HOU,WAS,Away,0,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,,DeMeco Ryans,Dan Quinn,2026_14_HOU_WAS
+2026-12-20,Sunday,13:00,2026,REG,15,HOU,JAX,Home,1,Home,Reliant Stadium,,astroturf,7,,,,,,,,,,DeMeco Ryans,Liam Coen,2026_15_JAX_HOU
+2026-12-24,Thursday,20:15,2026,REG,16,HOU,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,4,,,,,,,,,,DeMeco Ryans,Nick Sirianni,2026_16_HOU_PHI
+2027-01-04,Monday,20:15,2026,REG,17,HOU,GB,Away,0,Home,Lambeau Field,outdoors,grass,11,,,,,,,,,,DeMeco Ryans,Matt LaFleur,2026_17_HOU_GB
+2027-01-10,Sunday,13:00,2026,REG,18,HOU,TEN,Home,1,Home,Reliant Stadium,,astroturf,6,,,,,,,,,,DeMeco Ryans,Robert Saleh,2026_18_TEN_HOU
+2026-09-13,Sunday,13:00,2026,REG,1,IND,BAL,Home,0,Home,Lucas Oil Stadium,closed,fieldturf,7,3.0,Not Covered,48.5,64.0,Over,23.0,41.0,Daniel Jones,Lamar Jackson,Shane Steichen,Jesse Minter,2026_01_BAL_IND
+2026-09-20,Sunday,20:20,2026,REG,2,IND,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,6.0,Covered,46.5,63.0,Over,30.0,33.0,Daniel Jones,Patrick Mahomes,Shane Steichen,Andy Reid,2026_02_IND_KC
+2026-09-27,Sunday,13:00,2026,REG,3,IND,HOU,Home,1,Home,Lucas Oil Stadium,,fieldturf,7,2.5,,42.5,,,,,Daniel Jones,C.J. Stroud,Shane Steichen,DeMeco Ryans,2026_03_HOU_IND
+2026-10-04,Sunday,09:30,2026,REG,4,IND,WAS,Away,0,Neutral,Tottenham Hotspur Stadium,outdoors,grass,7,-4.5,,46.5,,,,,Daniel Jones,Jayden Daniels,Shane Steichen,Dan Quinn,2026_04_IND_WAS
+2026-10-11,Sunday,13:00,2026,REG,5,IND,PIT,Away,0,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,,Shane Steichen,Mike McCarthy,2026_05_IND_PIT
+2026-10-18,Sunday,13:00,2026,REG,6,IND,TEN,Home,1,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,,Shane Steichen,Robert Saleh,2026_06_TEN_IND
+2026-10-25,Sunday,13:00,2026,REG,7,IND,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,,Shane Steichen,Kevin O'Connell,2026_07_IND_MIN
+2026-11-01,Sunday,13:00,2026,REG,8,IND,JAX,Away,1,Home,EverBank Stadium,outdoors,grass,7,,,,,,,,,,Shane Steichen,Liam Coen,2026_08_IND_JAX
+2026-11-08,Sunday,13:00,2026,REG,9,IND,DAL,Home,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,,Shane Steichen,Brian Schottenheimer,2026_09_DAL_IND
+2026-11-15,Sunday,13:00,2026,REG,10,IND,MIA,Home,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,,Shane Steichen,Jeff Hafley,2026_10_MIA_IND
+2026-11-19,Thursday,20:15,2026,REG,11,IND,HOU,Away,1,Home,Reliant Stadium,,astroturf,4,,,,,,,,,,Shane Steichen,DeMeco Ryans,2026_11_IND_HOU
+2026-11-29,Sunday,13:00,2026,REG,12,IND,NYG,Home,0,Home,Lucas Oil Stadium,,fieldturf,10,,,,,,,,,,Shane Steichen,John Harbaugh,2026_12_NYG_IND
+2026-12-13,Sunday,13:00,2026,REG,14,IND,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,14,,,,,,,,,,Shane Steichen,Nick Sirianni,2026_14_IND_PHI
+2026-12-20,Sunday,13:00,2026,REG,15,IND,TEN,Away,1,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,,Shane Steichen,Robert Saleh,2026_15_IND_TEN
+2026-12-27,Sunday,13:00,2026,REG,16,IND,CIN,Home,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,,Shane Steichen,Zac Taylor,2026_16_CIN_IND
+2027-01-03,Sunday,13:00,2026,REG,17,IND,CLE,Away,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,,Shane Steichen,Todd Monken,2026_17_IND_CLE
+2027-01-10,Sunday,13:00,2026,REG,18,IND,JAX,Home,1,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,,Shane Steichen,Liam Coen,2026_18_JAX_IND
+2026-09-13,Sunday,13:00,2026,REG,1,JAX,CLE,Home,0,Home,EverBank Stadium,outdoors,grass,7,-8.5,Covered,40.5,44.0,Over,34.0,10.0,Trevor Lawrence,Deshaun Watson,Liam Coen,Todd Monken,2026_01_CLE_JAX
+2026-09-20,Sunday,16:05,2026,REG,2,JAX,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,7,2.5,Not Covered,45.5,33.0,Under,13.0,20.0,Trevor Lawrence,Bo Nix,Liam Coen,Sean Payton,2026_02_JAX_DEN
+2026-09-27,Sunday,13:00,2026,REG,3,JAX,NE,Home,0,Home,EverBank Stadium,outdoors,grass,7,-3.0,,45.5,,,,,Trevor Lawrence,Drake Maye,Liam Coen,Mike Vrabel,2026_03_NE_JAX
+2026-10-04,Sunday,13:00,2026,REG,4,JAX,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,7,3.0,,49.5,,,,,Trevor Lawrence,Joe Burrow,Liam Coen,Zac Taylor,2026_04_JAX_CIN
+2026-10-11,Sunday,09:30,2026,REG,5,JAX,PHI,Home,0,Home,Tottenham Hotspur Stadium,outdoors,grass,7,,,,,,,,,,Liam Coen,Nick Sirianni,2026_05_PHI_JAX
+2026-10-18,Sunday,09:30,2026,REG,6,JAX,HOU,Home,1,Neutral,Wembley Stadium,outdoors,grass,7,,,,,,,,,,Liam Coen,DeMeco Ryans,2026_06_HOU_JAX
+2026-11-01,Sunday,13:00,2026,REG,8,JAX,IND,Home,1,Home,EverBank Stadium,outdoors,grass,14,,,,,,,,,,Liam Coen,Shane Steichen,2026_08_IND_JAX
+2026-11-05,Thursday,20:15,2026,REG,9,JAX,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,4,,,,,,,,,,Liam Coen,Jesse Minter,2026_09_JAX_BAL
+2026-11-15,Sunday,13:00,2026,REG,10,JAX,TEN,Away,1,Home,Nissan Stadium,outdoors,grass,10,,,,,,,,,,Liam Coen,Robert Saleh,2026_10_JAX_TEN
+2026-11-22,Sunday,13:00,2026,REG,11,JAX,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Liam Coen,John Harbaugh,2026_11_JAX_NYG
+2026-11-29,Sunday,16:05,2026,REG,12,JAX,TEN,Home,1,Home,EverBank Stadium,outdoors,grass,7,,,,,,,,,,Liam Coen,Robert Saleh,2026_12_TEN_JAX
+2026-12-06,Sunday,13:00,2026,REG,13,JAX,CHI,Away,0,Home,Soldier Field,outdoors,grass,7,,,,,,,,,,Liam Coen,Ben Johnson,2026_13_JAX_CHI
+2026-12-14,Monday,20:15,2026,REG,14,JAX,PIT,Home,0,Home,EverBank Stadium,outdoors,grass,8,,,,,,,,,,Liam Coen,Mike McCarthy,2026_14_PIT_JAX
+2026-12-20,Sunday,13:00,2026,REG,15,JAX,HOU,Away,1,Home,Reliant Stadium,,astroturf,6,,,,,,,,,,Liam Coen,DeMeco Ryans,2026_15_JAX_HOU
+2026-12-27,Sunday,20:20,2026,REG,16,JAX,DAL,Away,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,,Liam Coen,Brian Schottenheimer,2026_16_JAX_DAL
+2027-01-03,Sunday,13:00,2026,REG,17,JAX,WAS,Home,0,Home,EverBank Stadium,outdoors,grass,7,,,,,,,,,,Liam Coen,Dan Quinn,2026_17_WAS_JAX
+2027-01-10,Sunday,13:00,2026,REG,18,JAX,IND,Away,1,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,,Liam Coen,Shane Steichen,2026_18_JAX_IND
+2026-09-14,Monday,20:15,2026,REG,1,KC,DEN,Home,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,-2.5,Covered,42.5,41.0,Under,31.0,10.0,Patrick Mahomes,Bo Nix,Andy Reid,Sean Payton,2026_01_DEN_KC
+2026-09-20,Sunday,20:20,2026,REG,2,KC,IND,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,6,-6.0,Not Covered,46.5,63.0,Over,33.0,30.0,Patrick Mahomes,Daniel Jones,Andy Reid,Shane Steichen,2026_02_IND_KC
+2026-09-27,Sunday,13:00,2026,REG,3,KC,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,7,-11.5,,46.5,,,,,Patrick Mahomes,Malik Willis,Andy Reid,Jeff Hafley,2026_03_KC_MIA
+2026-10-04,Sunday,16:25,2026,REG,4,KC,LV,Away,1,Home,Allegiant Stadium,dome,grass,7,-6.0,,45.5,,,,,Patrick Mahomes,Kirk Cousins,Andy Reid,Klint Kubliak,2026_04_KC_LV
+2026-10-18,Sunday,16:25,2026,REG,6,KC,LAC,Home,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,14,,,,,,,,,,Andy Reid,Jim Harbaugh,2026_06_LAC_KC
+2026-10-25,Sunday,20:20,2026,REG,7,KC,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,7,,,,,,,,,,Andy Reid,Mike Macdonald,2026_07_KC_SEA
+2026-11-01,Sunday,16:25,2026,REG,8,KC,DEN,Away,1,Home,Empower Field at Mile High,outdoors,grass,7,,,,,,,,,,Andy Reid,Sean Payton,2026_08_KC_DEN
+2026-11-08,Sunday,13:00,2026,REG,9,KC,NYJ,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,,Andy Reid,Aaron Glenn,2026_09_NYJ_KC
+2026-11-15,Sunday,13:00,2026,REG,10,KC,ATL,Away,0,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,,Andy Reid,Raheem Morris,2026_10_KC_ATL
+2026-11-22,Sunday,13:00,2026,REG,11,KC,ARI,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,,Andy Reid,Jonathan Gannon,2026_11_ARI_KC
+2026-11-26,Thursday,20:20,2026,REG,12,KC,BUF,Away,0,Home,Highmark Stadium,outdoors,a_turf,4,,,,,,,,,,Andy Reid,Sean McDermott,2026_12_KC_BUF
+2026-12-03,Thursday,20:15,2026,REG,13,KC,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,,Andy Reid,Sean McVay,2026_13_KC_LA
+2026-12-13,Sunday,16:25,2026,REG,14,KC,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,10,,,,,,,,,,Andy Reid,Zac Taylor,2026_14_KC_CIN
+2026-12-21,Monday,20:15,2026,REG,15,KC,NE,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,8,,,,,,,,,,Andy Reid,Mike Vrabel,2026_15_NE_KC
+2026-12-27,Sunday,16:25,2026,REG,16,KC,SF,Home,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,6,,,,,,,,,,Andy Reid,Kyle Shanahan,2026_16_SF_KC
+2027-01-03,Sunday,13:00,2026,REG,17,KC,LAC,Away,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,,Andy Reid,Jim Harbaugh,2026_17_KC_LAC
+2027-01-10,Sunday,13:00,2026,REG,18,KC,LV,Home,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,,Andy Reid,Klint Kubliak,2026_18_LV_KC
+2026-09-10,Thursday,20:35,2026,REG,1,LA,SF,Home,1,Neutral,Melbourne Cricket Ground,dome,grass,7,-3.5,Not Covered,47.5,34.0,Under,7.0,27.0,Matthew Stafford,Brock Purdy,Sean McVay,Kyle Shanahan,2026_01_SF_LA
+2026-09-21,Monday,20:15,2026,REG,2,LA,NYG,Home,0,Home,SoFi Stadium,dome,matrixturf,11,-6.5,Covered,47.5,34.0,Under,28.0,6.0,Matthew Stafford,Jaxson Dart,Sean McVay,John Harbaugh,2026_02_NYG_LA
+2026-09-27,Sunday,20:20,2026,REG,3,LA,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,6,-2.5,,44.5,,,,,Matthew Stafford,Bo Nix,Sean McVay,Sean Payton,2026_03_LA_DEN
+2026-10-04,Sunday,13:00,2026,REG,4,LA,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,7,-2.5,,45.5,,,,,Matthew Stafford,Jalen Hurts,Sean McVay,Nick Sirianni,2026_04_LA_PHI
+2026-10-12,Monday,20:15,2026,REG,5,LA,BUF,Home,0,Home,SoFi Stadium,dome,matrixturf,8,,,,,,,,,,Sean McVay,Sean McDermott,2026_05_BUF_LA
+2026-10-18,Sunday,16:05,2026,REG,6,LA,ARI,Home,1,Home,SoFi Stadium,dome,matrixturf,6,,,,,,,,,,Sean McVay,Jonathan Gannon,2026_06_ARI_LA
+2026-10-25,Sunday,16:25,2026,REG,7,LA,LV,Away,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,,Sean McVay,Klint Kubliak,2026_07_LA_LV
+2026-11-01,Sunday,16:05,2026,REG,8,LA,LAC,Home,0,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,,Sean McVay,Jim Harbaugh,2026_08_LAC_LA
+2026-11-08,Sunday,13:00,2026,REG,9,LA,WAS,Away,0,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,,Sean McVay,Dan Quinn,2026_09_LA_WAS
+2026-11-15,Sunday,16:05,2026,REG,10,LA,ARI,Away,1,Home,State Farm Stadium,,grass,7,,,,,,,,,,Sean McVay,Jonathan Gannon,2026_10_LA_ARI
+2026-11-25,Wednesday,20:00,2026,REG,12,LA,GB,Home,0,Home,SoFi Stadium,dome,matrixturf,10,,,,,,,,,,Sean McVay,Matt LaFleur,2026_12_GB_LA
+2026-12-03,Thursday,20:15,2026,REG,13,LA,KC,Home,0,Home,SoFi Stadium,dome,matrixturf,8,,,,,,,,,,Sean McVay,Andy Reid,2026_13_KC_LA
+2026-12-13,Sunday,16:25,2026,REG,14,LA,SF,Away,1,Home,Levi's Stadium,outdoors,grass,10,,,,,,,,,,Sean McVay,Kyle Shanahan,2026_14_LA_SF
+2026-12-20,Sunday,16:25,2026,REG,15,LA,DAL,Home,0,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,,Sean McVay,Brian Schottenheimer,2026_15_DAL_LA
+2026-12-25,Friday,20:15,2026,REG,16,LA,SEA,Away,1,Home,Lumen Field,outdoors,fieldturf,5,,,,,,,,,,Sean McVay,Mike Macdonald,2026_16_LA_SEA
+2027-01-03,Sunday,13:00,2026,REG,17,LA,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,9,,,,,,,,,,Sean McVay,Todd Bowles,2026_17_LA_TB
+2027-01-10,Sunday,13:00,2026,REG,18,LA,SEA,Home,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,,Sean McVay,Mike Macdonald,2026_18_SEA_LA
+2026-09-13,Sunday,16:25,2026,REG,1,LAC,ARI,Home,0,Home,SoFi Stadium,dome,matrixturf,7,-8.5,Not Covered,47.5,40.0,Under,14.0,26.0,Justin Herbert,Jacoby Brissett,Jim Harbaugh,Jonathan Gannon,2026_01_ARI_LAC
+2026-09-20,Sunday,16:05,2026,REG,2,LAC,LV,Home,1,Home,SoFi Stadium,dome,matrixturf,7,-6.5,Not Covered,43.5,40.0,Under,14.0,26.0,Justin Herbert,Kirk Cousins,Jim Harbaugh,Klint Kubliak,2026_02_LV_LAC
+2026-09-27,Sunday,13:00,2026,REG,3,LAC,BUF,Away,0,Home,Highmark Stadium,outdoors,a_turf,7,7.0,,50.5,,,,,Justin Herbert,Josh Allen,Jim Harbaugh,Sean McDermott,2026_03_LAC_BUF
+2026-10-04,Sunday,16:25,2026,REG,4,LAC,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,7,6.5,,42.5,,,,,Justin Herbert,Drew Lock,Jim Harbaugh,Mike Macdonald,2026_04_LAC_SEA
+2026-10-11,Sunday,16:05,2026,REG,5,LAC,DEN,Home,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,,Jim Harbaugh,Sean Payton,2026_05_DEN_LAC
+2026-10-18,Sunday,16:25,2026,REG,6,LAC,KC,Away,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,,Jim Harbaugh,Andy Reid,2026_06_LAC_KC
+2026-11-01,Sunday,16:05,2026,REG,8,LAC,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,14,,,,,,,,,,Jim Harbaugh,Sean McVay,2026_08_LAC_LA
+2026-11-08,Sunday,16:05,2026,REG,9,LAC,HOU,Home,0,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,,Jim Harbaugh,DeMeco Ryans,2026_09_HOU_LAC
+2026-11-16,Monday,20:15,2026,REG,10,LAC,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,8,,,,,,,,,,Jim Harbaugh,Jesse Minter,2026_10_LAC_BAL
+2026-11-22,Sunday,16:05,2026,REG,11,LAC,NYJ,Home,0,Home,SoFi Stadium,dome,matrixturf,6,,,,,,,,,,Jim Harbaugh,Aaron Glenn,2026_11_NYJ_LAC
+2026-11-29,Sunday,20:20,2026,REG,12,LAC,NE,Home,0,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,,Jim Harbaugh,Mike Vrabel,2026_12_NE_LAC
+2026-12-06,Sunday,13:00,2026,REG,13,LAC,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,,Jim Harbaugh,Todd Bowles,2026_13_LAC_TB
+2026-12-13,Sunday,16:05,2026,REG,14,LAC,LV,Away,1,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,,Jim Harbaugh,Klint Kubliak,2026_14_LAC_LV
+2026-12-17,Thursday,20:15,2026,REG,15,LAC,SF,Home,0,Home,SoFi Stadium,dome,matrixturf,4,,,,,,,,,,Jim Harbaugh,Kyle Shanahan,2026_15_SF_LAC
+2026-12-27,Sunday,13:00,2026,REG,16,LAC,MIA,Away,0,Home,Hard Rock Stadium,outdoors,grass,10,,,,,,,,,,Jim Harbaugh,Jeff Hafley,2026_16_LAC_MIA
+2027-01-03,Sunday,13:00,2026,REG,17,LAC,KC,Home,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,,Jim Harbaugh,Andy Reid,2026_17_KC_LAC
+2027-01-10,Sunday,13:00,2026,REG,18,LAC,DEN,Away,1,Home,Empower Field at Mile High,outdoors,grass,7,,,,,,,,,,Jim Harbaugh,Sean Payton,2026_18_LAC_DEN
+2026-09-13,Sunday,16:25,2026,REG,1,LV,MIA,Home,0,Home,Allegiant Stadium,dome,grass,7,-3.0,Covered,40.5,40.0,Under,27.0,13.0,Kirk Cousins,Malik Willis,Klint Kubliak,Jeff Hafley,2026_01_MIA_LV
+2026-09-20,Sunday,16:05,2026,REG,2,LV,LAC,Away,1,Home,SoFi Stadium,dome,matrixturf,7,6.5,Covered,43.5,40.0,Under,26.0,14.0,Kirk Cousins,Justin Herbert,Klint Kubliak,Jim Harbaugh,2026_02_LV_LAC
+2026-09-27,Sunday,16:25,2026,REG,3,LV,NO,Away,0,Home,Caesars Superdome,dome,sportturf,7,3.0,,43.5,,,,,Kirk Cousins,Tyler Shough,Klint Kubliak,Kellen Moore,2026_03_LV_NO
+2026-10-04,Sunday,16:25,2026,REG,4,LV,KC,Home,1,Home,Allegiant Stadium,dome,grass,7,6.0,,45.5,,,,,Kirk Cousins,Patrick Mahomes,Klint Kubliak,Andy Reid,2026_04_KC_LV
+2026-10-11,Sunday,13:00,2026,REG,5,LV,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,,Klint Kubliak,Mike Vrabel,2026_05_LV_NE
+2026-10-18,Sunday,16:25,2026,REG,6,LV,BUF,Home,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,,Klint Kubliak,Sean McDermott,2026_06_BUF_LV
+2026-10-25,Sunday,16:25,2026,REG,7,LV,LA,Home,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,,Klint Kubliak,Sean McVay,2026_07_LA_LV
+2026-11-01,Sunday,13:00,2026,REG,8,LV,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Klint Kubliak,Aaron Glenn,2026_08_LV_NYJ
+2026-11-08,Sunday,16:05,2026,REG,9,LV,SF,Away,0,Home,Levi's Stadium,outdoors,grass,7,,,,,,,,,,Klint Kubliak,Kyle Shanahan,2026_09_LV_SF
+2026-11-15,Sunday,16:05,2026,REG,10,LV,SEA,Home,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,,Klint Kubliak,Mike Macdonald,2026_10_SEA_LV
+2026-11-22,Sunday,16:25,2026,REG,11,LV,DEN,Away,1,Home,Empower Field at Mile High,outdoors,grass,7,,,,,,,,,,Klint Kubliak,Sean Payton,2026_11_LV_DEN
+2026-11-29,Sunday,13:00,2026,REG,12,LV,CLE,Away,0,Home,Huntington Bank Field,outdoors,grass,7,,,,,,,,,,Klint Kubliak,Todd Monken,2026_12_LV_CLE
+2026-12-13,Sunday,16:05,2026,REG,14,LV,LAC,Home,1,Home,Allegiant Stadium,dome,grass,14,,,,,,,,,,Klint Kubliak,Jim Harbaugh,2026_14_LAC_LV
+2026-12-20,Sunday,16:25,2026,REG,15,LV,DEN,Home,1,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,,Klint Kubliak,Sean Payton,2026_15_DEN_LV
+2026-12-27,Sunday,16:05,2026,REG,16,LV,TEN,Home,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,,Klint Kubliak,Robert Saleh,2026_16_TEN_LV
+2027-01-03,Sunday,16:05,2026,REG,17,LV,ARI,Away,0,Home,State Farm Stadium,,grass,7,,,,,,,,,,Klint Kubliak,Jonathan Gannon,2026_17_LV_ARI
+2027-01-10,Sunday,13:00,2026,REG,18,LV,KC,Away,1,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,,Klint Kubliak,Andy Reid,2026_18_LV_KC
+2026-09-13,Sunday,16:25,2026,REG,1,MIA,LV,Away,0,Home,Allegiant Stadium,dome,grass,7,3.0,Not Covered,40.5,40.0,Under,13.0,27.0,Malik Willis,Kirk Cousins,Jeff Hafley,Klint Kubliak,2026_01_MIA_LV
+2026-09-20,Sunday,16:25,2026,REG,2,MIA,SF,Away,0,Home,Levi's Stadium,outdoors,grass,7,12.5,Not Covered,44.5,48.0,Over,13.0,35.0,Malik Willis,Brock Purdy,Jeff Hafley,Kyle Shanahan,2026_02_MIA_SF
+2026-09-27,Sunday,13:00,2026,REG,3,MIA,KC,Home,0,Home,Hard Rock Stadium,outdoors,grass,7,11.5,,46.5,,,,,Malik Willis,Patrick Mahomes,Jeff Hafley,Andy Reid,2026_03_KC_MIA
+2026-10-04,Sunday,16:05,2026,REG,4,MIA,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,7,10.5,,42.5,,,,,Malik Willis,Kyler Murray,Jeff Hafley,Kevin O'Connell,2026_04_MIA_MIN
+2026-10-11,Sunday,13:00,2026,REG,5,MIA,CIN,Home,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,,Jeff Hafley,Zac Taylor,2026_05_CIN_MIA
+2026-10-25,Sunday,13:00,2026,REG,7,MIA,NYJ,Away,1,Home,MetLife Stadium,outdoors,fieldturf,14,,,,,,,,,,Jeff Hafley,Aaron Glenn,2026_07_MIA_NYJ
+2026-11-01,Sunday,16:25,2026,REG,8,MIA,NE,Home,1,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,,Jeff Hafley,Mike Vrabel,2026_08_NE_MIA
+2026-11-08,Sunday,13:00,2026,REG,9,MIA,DET,Home,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,,Jeff Hafley,Dan Campbell,2026_09_DET_MIA
+2026-11-15,Sunday,13:00,2026,REG,10,MIA,IND,Away,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,,Jeff Hafley,Shane Steichen,2026_10_MIA_IND
+2026-11-22,Sunday,13:00,2026,REG,11,MIA,BUF,Away,1,Home,Highmark Stadium,outdoors,a_turf,7,,,,,,,,,,Jeff Hafley,Sean McDermott,2026_11_MIA_BUF
+2026-11-29,Sunday,13:00,2026,REG,12,MIA,NYJ,Home,1,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,,Jeff Hafley,Aaron Glenn,2026_12_NYJ_MIA
+2026-12-06,Sunday,16:05,2026,REG,13,MIA,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,7,,,,,,,,,,Jeff Hafley,Sean Payton,2026_13_MIA_DEN
+2026-12-13,Sunday,13:00,2026,REG,14,MIA,CHI,Home,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,,Jeff Hafley,Ben Johnson,2026_14_CHI_MIA
+2026-12-20,Sunday,13:00,2026,REG,15,MIA,GB,Away,0,Home,Lambeau Field,outdoors,grass,7,,,,,,,,,,Jeff Hafley,Matt LaFleur,2026_15_MIA_GB
+2026-12-27,Sunday,13:00,2026,REG,16,MIA,LAC,Home,0,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,,Jeff Hafley,Jim Harbaugh,2026_16_LAC_MIA
+2027-01-03,Sunday,13:00,2026,REG,17,MIA,BUF,Home,1,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,,Jeff Hafley,Sean McDermott,2026_17_BUF_MIA
+2027-01-10,Sunday,13:00,2026,REG,18,MIA,NE,Away,1,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,,Jeff Hafley,Mike Vrabel,2026_18_MIA_NE
+2026-09-13,Sunday,16:25,2026,REG,1,MIN,GB,Home,1,Home,U.S. Bank Stadium,dome,sportturf,7,-1.5,Covered,46.5,61.0,Over,39.0,22.0,Kyler Murray,Jordan Love,Kevin O'Connell,Matt LaFleur,2026_01_GB_MIN
+2026-09-20,Sunday,13:00,2026,REG,2,MIN,CHI,Away,1,Home,Soldier Field,outdoors,grass,7,4.5,Covered,46.5,12.0,Under,9.0,3.0,Carson Wentz,Caleb Williams,Kevin O'Connell,Ben Johnson,2026_02_MIN_CHI
+2026-09-27,Sunday,16:05,2026,REG,3,MIN,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,7,-1.5,,42.5,,,,,Kyler Murray,Baker Mayfield,Kevin O'Connell,Todd Bowles,2026_03_MIN_TB
+2026-10-04,Sunday,16:05,2026,REG,4,MIN,MIA,Home,0,Home,U.S. Bank Stadium,dome,sportturf,7,-10.5,,42.5,,,,,Kyler Murray,Malik Willis,Kevin O'Connell,Jeff Hafley,2026_04_MIA_MIN
+2026-10-11,Sunday,13:00,2026,REG,5,MIN,NO,Away,0,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,,Kevin O'Connell,Kellen Moore,2026_05_MIN_NO
+2026-10-25,Sunday,13:00,2026,REG,7,MIN,IND,Home,0,Home,U.S. Bank Stadium,dome,sportturf,14,,,,,,,,,,Kevin O'Connell,Shane Steichen,2026_07_IND_MIN
+2026-11-01,Sunday,13:00,2026,REG,8,MIN,DET,Away,1,Home,Ford Field,dome,fieldturf,7,,,,,,,,,,Kevin O'Connell,Dan Campbell,2026_08_MIN_DET
+2026-11-09,Monday,20:15,2026,REG,9,MIN,BUF,Home,0,Home,U.S. Bank Stadium,dome,sportturf,8,,,,,,,,,,Kevin O'Connell,Sean McDermott,2026_09_BUF_MIN
+2026-11-15,Sunday,13:00,2026,REG,10,MIN,GB,Away,1,Home,Lambeau Field,outdoors,grass,6,,,,,,,,,,Kevin O'Connell,Matt LaFleur,2026_10_MIN_GB
+2026-11-22,Sunday,20:20,2026,REG,11,MIN,SF,Away,0,Neutral,Estadio Banorte,outdoors,grass,7,,,,,,,,,,Kevin O'Connell,Kyle Shanahan,2026_11_MIN_SF
+2026-11-29,Sunday,13:00,2026,REG,12,MIN,ATL,Home,0,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,,Kevin O'Connell,Raheem Morris,2026_12_ATL_MIN
+2026-12-06,Sunday,16:25,2026,REG,13,MIN,CAR,Home,0,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,,Kevin O'Connell,Dave Canales,2026_13_CAR_MIN
+2026-12-10,Thursday,20:15,2026,REG,14,MIN,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,4,,,,,,,,,,Kevin O'Connell,Mike Vrabel,2026_14_MIN_NE
+2026-12-20,Sunday,20:20,2026,REG,15,MIN,DET,Home,1,Home,U.S. Bank Stadium,dome,sportturf,10,,,,,,,,,,Kevin O'Connell,Dan Campbell,2026_15_DET_MIN
+2026-12-27,Sunday,13:00,2026,REG,16,MIN,WAS,Home,0,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,,Kevin O'Connell,Dan Quinn,2026_16_WAS_MIN
+2027-01-03,Sunday,13:00,2026,REG,17,MIN,NYJ,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Kevin O'Connell,Aaron Glenn,2026_17_MIN_NYJ
+2027-01-10,Sunday,13:00,2026,REG,18,MIN,CHI,Home,1,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,,Kevin O'Connell,Ben Johnson,2026_18_CHI_MIN
+2026-09-09,Wednesday,20:20,2026,REG,1,NE,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,7,3.0,Push,44.5,23.0,Under,10.0,13.0,Drake Maye,Sam Darnold,Mike Vrabel,Mike Macdonald,2026_01_NE_SEA
+2026-09-20,Sunday,13:00,2026,REG,2,NE,PIT,Home,0,Home,Gillette Stadium,outdoors,fieldturf,11,-4.5,Covered,41.5,23.0,Under,20.0,3.0,Drake Maye,Aaron Rodgers,Mike Vrabel,Mike McCarthy,2026_02_PIT_NE
+2026-09-27,Sunday,13:00,2026,REG,3,NE,JAX,Away,0,Home,EverBank Stadium,outdoors,grass,7,3.0,,45.5,,,,,Drake Maye,Trevor Lawrence,Mike Vrabel,Liam Coen,2026_03_NE_JAX
+2026-10-04,Sunday,13:00,2026,REG,4,NE,BUF,Away,1,Home,Highmark Stadium,outdoors,a_turf,7,5.5,,49.5,,,,,Drake Maye,Josh Allen,Mike Vrabel,Sean McDermott,2026_04_NE_BUF
+2026-10-11,Sunday,13:00,2026,REG,5,NE,LV,Home,0,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,,Mike Vrabel,Klint Kubliak,2026_05_LV_NE
+2026-10-18,Sunday,13:00,2026,REG,6,NE,NYJ,Home,1,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,,Mike Vrabel,Aaron Glenn,2026_06_NYJ_NE
+2026-10-22,Thursday,20:15,2026,REG,7,NE,CHI,Away,0,Home,Soldier Field,outdoors,grass,4,,,,,,,,,,Mike Vrabel,Ben Johnson,2026_07_NE_CHI
+2026-11-01,Sunday,16:25,2026,REG,8,NE,MIA,Away,1,Home,Hard Rock Stadium,outdoors,grass,10,,,,,,,,,,Mike Vrabel,Jeff Hafley,2026_08_NE_MIA
+2026-11-08,Sunday,16:25,2026,REG,9,NE,GB,Home,0,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,,Mike Vrabel,Matt LaFleur,2026_09_GB_NE
+2026-11-15,Sunday,09:30,2026,REG,10,NE,DET,Away,0,Neutral,FC Bayern Munich Stadium,dome,fieldturf,7,,,,,,,,,,Mike Vrabel,Dan Campbell,2026_10_NE_DET
+2026-11-29,Sunday,20:20,2026,REG,12,NE,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,14,,,,,,,,,,Mike Vrabel,Jim Harbaugh,2026_12_NE_LAC
+2026-12-06,Sunday,16:25,2026,REG,13,NE,BUF,Home,1,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,,Mike Vrabel,Sean McDermott,2026_13_BUF_NE
+2026-12-10,Thursday,20:15,2026,REG,14,NE,MIN,Home,0,Home,Gillette Stadium,outdoors,fieldturf,4,,,,,,,,,,Mike Vrabel,Kevin O'Connell,2026_14_MIN_NE
+2026-12-21,Monday,20:15,2026,REG,15,NE,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,11,,,,,,,,,,Mike Vrabel,Andy Reid,2026_15_NE_KC
+2026-12-27,Sunday,13:00,2026,REG,16,NE,NYJ,Away,1,Home,MetLife Stadium,outdoors,fieldturf,6,,,,,,,,,,Mike Vrabel,Aaron Glenn,2026_16_NE_NYJ
+2027-01-03,Sunday,13:00,2026,REG,17,NE,DEN,Home,0,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,,Mike Vrabel,Sean Payton,2026_17_DEN_NE
+2027-01-10,Sunday,13:00,2026,REG,18,NE,MIA,Home,1,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,,Mike Vrabel,Jeff Hafley,2026_18_MIA_NE
+2026-09-13,Sunday,13:00,2026,REG,1,NO,DET,Away,0,Home,Ford Field,dome,fieldturf,7,7.0,Covered,49.5,61.0,Over,30.0,31.0,Tyler Shough,Jared Goff,Kellen Moore,Dan Campbell,2026_01_NO_DET
+2026-09-20,Sunday,13:00,2026,REG,2,NO,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,7,8.5,Covered,45.5,41.0,Under,24.0,17.0,Tyler Shough,Lamar Jackson,Kellen Moore,Jesse Minter,2026_02_NO_BAL
+2026-09-27,Sunday,16:25,2026,REG,3,NO,LV,Home,0,Home,Caesars Superdome,dome,sportturf,7,-3.0,,43.5,,,,,Tyler Shough,Kirk Cousins,Kellen Moore,Klint Kubliak,2026_03_LV_NO
+2026-10-05,Monday,20:15,2026,REG,4,NO,ATL,Home,1,Home,Caesars Superdome,dome,sportturf,8,-3.5,,45.5,,,,,Tyler Shough,Michael Penix Jr.,Kellen Moore,Raheem Morris,2026_04_ATL_NO
+2026-10-11,Sunday,13:00,2026,REG,5,NO,MIN,Home,0,Home,Caesars Superdome,dome,sportturf,6,,,,,,,,,,Kellen Moore,Kevin O'Connell,2026_05_MIN_NO
+2026-10-18,Sunday,13:00,2026,REG,6,NO,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Kellen Moore,John Harbaugh,2026_06_NO_NYG
+2026-10-25,Sunday,09:30,2026,REG,7,NO,PIT,Home,0,Neutral,Stade de France,dome,sportturf,7,,,,,,,,,,Kellen Moore,Mike McCarthy,2026_07_PIT_NO
+2026-11-08,Sunday,13:00,2026,REG,9,NO,CLE,Home,0,Home,Caesars Superdome,dome,sportturf,14,,,,,,,,,,Kellen Moore,Todd Monken,2026_09_CLE_NO
+2026-11-15,Sunday,13:00,2026,REG,10,NO,CAR,Home,1,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,,Kellen Moore,Dave Canales,2026_10_CAR_NO
+2026-11-22,Sunday,13:00,2026,REG,11,NO,CHI,Away,0,Home,Soldier Field,outdoors,grass,7,,,,,,,,,,Kellen Moore,Ben Johnson,2026_11_NO_CHI
+2026-11-29,Sunday,13:00,2026,REG,12,NO,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,,Kellen Moore,Zac Taylor,2026_12_NO_CIN
+2026-12-06,Sunday,13:00,2026,REG,13,NO,GB,Home,0,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,,Kellen Moore,Matt LaFleur,2026_13_GB_NO
+2026-12-13,Sunday,13:00,2026,REG,14,NO,CAR,Away,1,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,,Kellen Moore,Dave Canales,2026_14_NO_CAR
+2026-12-20,Sunday,13:00,2026,REG,15,NO,TB,Away,1,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,,Kellen Moore,Todd Bowles,2026_15_NO_TB
+2026-12-27,Sunday,13:00,2026,REG,16,NO,ARI,Home,0,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,,Kellen Moore,Jonathan Gannon,2026_16_ARI_NO
+2027-01-03,Sunday,13:00,2026,REG,17,NO,ATL,Away,1,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,,Kellen Moore,Raheem Morris,2026_17_NO_ATL
+2027-01-10,Sunday,13:00,2026,REG,18,NO,TB,Home,1,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,,Kellen Moore,Todd Bowles,2026_18_TB_NO
+2026-09-13,Sunday,20:20,2026,REG,1,NYG,DAL,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,3.0,Covered,47.5,48.0,Over,28.0,20.0,Jaxson Dart,Dak Prescott,John Harbaugh,Brian Schottenheimer,2026_01_DAL_NYG
+2026-09-21,Monday,20:15,2026,REG,2,NYG,LA,Away,0,Home,SoFi Stadium,dome,matrixturf,8,6.5,Not Covered,47.5,34.0,Under,6.0,28.0,Jaxson Dart,Matthew Stafford,John Harbaugh,Sean McVay,2026_02_NYG_LA
+2026-09-27,Sunday,13:00,2026,REG,3,NYG,TEN,Home,0,Home,MetLife Stadium,outdoors,fieldturf,6,-2.5,,39.5,,,,,Jameis Winston,Cam Ward,John Harbaugh,Robert Saleh,2026_03_TEN_NYG
+2026-10-04,Sunday,13:00,2026,REG,4,NYG,ARI,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,-2.5,,43.5,,,,,Jameis Winston,Jacoby Brissett,John Harbaugh,Jonathan Gannon,2026_04_ARI_NYG
+2026-10-11,Sunday,13:00,2026,REG,5,NYG,WAS,Away,1,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,,John Harbaugh,Dan Quinn,2026_05_NYG_WAS
+2026-10-18,Sunday,13:00,2026,REG,6,NYG,NO,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,John Harbaugh,Kellen Moore,2026_06_NO_NYG
+2026-10-25,Sunday,13:00,2026,REG,7,NYG,HOU,Away,0,Home,Reliant Stadium,,astroturf,7,,,,,,,,,,John Harbaugh,DeMeco Ryans,2026_07_NYG_HOU
+2026-11-08,Sunday,13:00,2026,REG,9,NYG,PHI,Away,1,Home,Lincoln Financial Field,outdoors,grass,14,,,,,,,,,,John Harbaugh,Nick Sirianni,2026_09_NYG_PHI
+2026-11-12,Thursday,20:15,2026,REG,10,NYG,WAS,Home,1,Home,MetLife Stadium,outdoors,fieldturf,4,,,,,,,,,,John Harbaugh,Dan Quinn,2026_10_WAS_NYG
+2026-11-22,Sunday,13:00,2026,REG,11,NYG,JAX,Home,0,Home,MetLife Stadium,outdoors,fieldturf,10,,,,,,,,,,John Harbaugh,Liam Coen,2026_11_JAX_NYG
+2026-11-29,Sunday,13:00,2026,REG,12,NYG,IND,Away,0,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,,John Harbaugh,Shane Steichen,2026_12_NYG_IND
+2026-12-06,Sunday,13:00,2026,REG,13,NYG,SF,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,John Harbaugh,Kyle Shanahan,2026_13_SF_NYG
+2026-12-13,Sunday,16:25,2026,REG,14,NYG,SEA,Away,0,Home,Lumen Field,outdoors,fieldturf,7,,,,,,,,,,John Harbaugh,Mike Macdonald,2026_14_NYG_SEA
+2026-12-20,Sunday,13:00,2026,REG,15,NYG,CLE,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,John Harbaugh,Todd Monken,2026_15_CLE_NYG
+2026-12-28,Monday,20:15,2026,REG,16,NYG,DET,Away,0,Home,Ford Field,dome,fieldturf,8,,,,,,,,,,John Harbaugh,Dan Campbell,2026_16_NYG_DET
+2027-01-03,Sunday,13:00,2026,REG,17,NYG,DAL,Away,1,Home,AT&T Stadium,,matrixturf,6,,,,,,,,,,John Harbaugh,Brian Schottenheimer,2026_17_NYG_DAL
+2027-01-10,Sunday,13:00,2026,REG,18,NYG,PHI,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,John Harbaugh,Nick Sirianni,2026_18_PHI_NYG
+2026-09-13,Sunday,13:00,2026,REG,1,NYJ,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,1.5,Covered,39.5,33.0,Under,23.0,10.0,Geno Smith,Cam Ward,Aaron Glenn,Robert Saleh,2026_01_NYJ_TEN
+2026-09-20,Sunday,13:00,2026,REG,2,NYJ,GB,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,3.5,Covered,44.5,37.0,Under,17.0,20.0,Geno Smith,Jordan Love,Aaron Glenn,Matt LaFleur,2026_02_GB_NYJ
+2026-09-27,Sunday,13:00,2026,REG,3,NYJ,DET,Away,0,Home,Ford Field,dome,fieldturf,7,6.5,,47.5,,,,,Geno Smith,Jared Goff,Aaron Glenn,Dan Campbell,2026_03_NYJ_DET
+2026-10-04,Sunday,13:00,2026,REG,4,NYJ,CHI,Away,0,Home,Soldier Field,outdoors,grass,7,3.5,,43.5,,,,,Geno Smith,Tyson Bagent,Aaron Glenn,Ben Johnson,2026_04_NYJ_CHI
+2026-10-11,Sunday,13:00,2026,REG,5,NYJ,CLE,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Aaron Glenn,Todd Monken,2026_05_CLE_NYJ
+2026-10-18,Sunday,13:00,2026,REG,6,NYJ,NE,Away,1,Home,Gillette Stadium,outdoors,fieldturf,7,,,,,,,,,,Aaron Glenn,Mike Vrabel,2026_06_NYJ_NE
+2026-10-25,Sunday,13:00,2026,REG,7,NYJ,MIA,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Aaron Glenn,Jeff Hafley,2026_07_MIA_NYJ
+2026-11-01,Sunday,13:00,2026,REG,8,NYJ,LV,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Aaron Glenn,Klint Kubliak,2026_08_LV_NYJ
+2026-11-08,Sunday,13:00,2026,REG,9,NYJ,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,7,,,,,,,,,,Aaron Glenn,Andy Reid,2026_09_NYJ_KC
+2026-11-15,Sunday,13:00,2026,REG,10,NYJ,BUF,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Aaron Glenn,Sean McDermott,2026_10_BUF_NYJ
+2026-11-22,Sunday,16:05,2026,REG,11,NYJ,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,,Aaron Glenn,Jim Harbaugh,2026_11_NYJ_LAC
+2026-11-29,Sunday,13:00,2026,REG,12,NYJ,MIA,Away,1,Home,Hard Rock Stadium,outdoors,grass,7,,,,,,,,,,Aaron Glenn,Jeff Hafley,2026_12_NYJ_MIA
+2026-12-13,Sunday,13:00,2026,REG,14,NYJ,DEN,Home,0,Home,MetLife Stadium,outdoors,fieldturf,14,,,,,,,,,,Aaron Glenn,Sean Payton,2026_14_DEN_NYJ
+2026-12-20,Sunday,16:05,2026,REG,15,NYJ,ARI,Away,0,Home,State Farm Stadium,,grass,7,,,,,,,,,,Aaron Glenn,Jonathan Gannon,2026_15_NYJ_ARI
+2026-12-27,Sunday,13:00,2026,REG,16,NYJ,NE,Home,1,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Aaron Glenn,Mike Vrabel,2026_16_NE_NYJ
+2027-01-03,Sunday,13:00,2026,REG,17,NYJ,MIN,Home,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Aaron Glenn,Kevin O'Connell,2026_17_MIN_NYJ
+2027-01-10,Sunday,13:00,2026,REG,18,NYJ,BUF,Away,1,Home,Highmark Stadium,outdoors,a_turf,7,,,,,,,,,,Aaron Glenn,Sean McDermott,2026_18_NYJ_BUF
+2026-09-13,Sunday,16:25,2026,REG,1,PHI,WAS,Home,1,Home,Lincoln Financial Field,outdoors,grass,7,-6.0,Not Covered,43.5,46.0,Over,24.0,22.0,Jalen Hurts,Jayden Daniels,Nick Sirianni,Dan Quinn,2026_01_WAS_PHI
+2026-09-20,Sunday,13:00,2026,REG,2,PHI,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,-7.0,Not Covered,39.5,44.0,Over,24.0,20.0,Jalen Hurts,Cam Ward,Nick Sirianni,Robert Saleh,2026_02_PHI_TEN
+2026-09-28,Monday,20:15,2026,REG,3,PHI,CHI,Away,0,Home,Soldier Field,outdoors,grass,8,-4.5,,41.5,,,,,Jalen Hurts,Case Keenum,Nick Sirianni,Ben Johnson,2026_03_PHI_CHI
+2026-10-04,Sunday,13:00,2026,REG,4,PHI,LA,Home,0,Home,Lincoln Financial Field,outdoors,grass,6,2.5,,45.5,,,,,Jalen Hurts,Matthew Stafford,Nick Sirianni,Sean McVay,2026_04_LA_PHI
+2026-10-11,Sunday,09:30,2026,REG,5,PHI,JAX,Away,0,Home,Tottenham Hotspur Stadium,outdoors,grass,7,,,,,,,,,,Nick Sirianni,Liam Coen,2026_05_PHI_JAX
+2026-10-18,Sunday,13:00,2026,REG,6,PHI,CAR,Home,0,Home,Lincoln Financial Field,outdoors,grass,7,,,,,,,,,,Nick Sirianni,Dave Canales,2026_06_CAR_PHI
+2026-10-26,Monday,20:15,2026,REG,7,PHI,DAL,Home,1,Home,Lincoln Financial Field,outdoors,grass,8,,,,,,,,,,Nick Sirianni,Brian Schottenheimer,2026_07_DAL_PHI
+2026-11-01,Sunday,20:20,2026,REG,8,PHI,WAS,Away,1,Home,Northwest Stadium,outdoors,grass,6,,,,,,,,,,Nick Sirianni,Dan Quinn,2026_08_PHI_WAS
+2026-11-08,Sunday,13:00,2026,REG,9,PHI,NYG,Home,1,Home,Lincoln Financial Field,outdoors,grass,7,,,,,,,,,,Nick Sirianni,John Harbaugh,2026_09_NYG_PHI
+2026-11-22,Sunday,16:25,2026,REG,11,PHI,PIT,Home,0,Home,Lincoln Financial Field,outdoors,grass,14,,,,,,,,,,Nick Sirianni,Mike McCarthy,2026_11_PIT_PHI
+2026-11-26,Thursday,16:30,2026,REG,12,PHI,DAL,Away,1,Home,AT&T Stadium,,matrixturf,4,,,,,,,,,,Nick Sirianni,Brian Schottenheimer,2026_12_PHI_DAL
+2026-12-06,Sunday,16:05,2026,REG,13,PHI,ARI,Away,0,Home,State Farm Stadium,,grass,10,,,,,,,,,,Nick Sirianni,Jonathan Gannon,2026_13_PHI_ARI
+2026-12-13,Sunday,13:00,2026,REG,14,PHI,IND,Home,0,Home,Lincoln Financial Field,outdoors,grass,7,,,,,,,,,,Nick Sirianni,Shane Steichen,2026_14_IND_PHI
+2026-12-19,Saturday,17:00,2026,REG,15,PHI,SEA,Home,0,Home,Lincoln Financial Field,outdoors,grass,6,,,,,,,,,,Nick Sirianni,Mike Macdonald,2026_15_SEA_PHI
+2026-12-24,Thursday,20:15,2026,REG,16,PHI,HOU,Home,0,Home,Lincoln Financial Field,outdoors,grass,5,,,,,,,,,,Nick Sirianni,DeMeco Ryans,2026_16_HOU_PHI
+2027-01-03,Sunday,20:20,2026,REG,17,PHI,SF,Away,0,Home,Levi's Stadium,outdoors,grass,10,,,,,,,,,,Nick Sirianni,Kyle Shanahan,2026_17_PHI_SF
+2027-01-10,Sunday,13:00,2026,REG,18,PHI,NYG,Away,1,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Nick Sirianni,John Harbaugh,2026_18_PHI_NYG
+2026-09-13,Sunday,13:00,2026,REG,1,PIT,ATL,Home,0,Home,Acrisure Stadium,outdoors,grass,7,-6.5,Covered,40.5,33.0,Under,20.0,13.0,Aaron Rodgers,Cooper Rush,Mike McCarthy,Raheem Morris,2026_01_ATL_PIT
+2026-09-20,Sunday,13:00,2026,REG,2,PIT,NE,Away,0,Home,Gillette Stadium,outdoors,fieldturf,7,4.5,Not Covered,41.5,23.0,Under,3.0,20.0,Aaron Rodgers,Drake Maye,Mike McCarthy,Mike Vrabel,2026_02_PIT_NE
+2026-09-27,Sunday,13:00,2026,REG,3,PIT,CIN,Home,1,Home,Acrisure Stadium,outdoors,grass,7,3.5,,42.5,,,,,Aaron Rodgers,Joe Burrow,Mike McCarthy,Zac Taylor,2026_03_CIN_PIT
+2026-10-01,Thursday,20:15,2026,REG,4,PIT,CLE,Away,1,Home,Huntington Bank Field,outdoors,grass,4,-3.0,,38.5,,,,,Aaron Rodgers,Deshaun Watson,Mike McCarthy,Todd Monken,2026_04_PIT_CLE
+2026-10-11,Sunday,13:00,2026,REG,5,PIT,IND,Home,0,Home,Acrisure Stadium,outdoors,grass,10,,,,,,,,,,Mike McCarthy,Shane Steichen,2026_05_IND_PIT
+2026-10-18,Sunday,13:00,2026,REG,6,PIT,TB,Away,0,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,,Mike McCarthy,Todd Bowles,2026_06_PIT_TB
+2026-10-25,Sunday,09:30,2026,REG,7,PIT,NO,Away,0,Neutral,Stade de France,dome,sportturf,7,,,,,,,,,,Mike McCarthy,Kellen Moore,2026_07_PIT_NO
+2026-11-01,Sunday,13:00,2026,REG,8,PIT,CLE,Home,1,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,,Mike McCarthy,Todd Monken,2026_08_CLE_PIT
+2026-11-15,Sunday,20:20,2026,REG,10,PIT,CIN,Away,1,Home,Paycor Stadium,outdoors,fieldturf,14,,,,,,,,,,Mike McCarthy,Zac Taylor,2026_10_PIT_CIN
+2026-11-22,Sunday,16:25,2026,REG,11,PIT,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,7,,,,,,,,,,Mike McCarthy,Nick Sirianni,2026_11_PIT_PHI
+2026-11-27,Friday,15:00,2026,REG,12,PIT,DEN,Home,0,Home,Acrisure Stadium,outdoors,grass,5,,,,,,,,,,Mike McCarthy,Sean Payton,2026_12_DEN_PIT
+2026-12-06,Sunday,20:20,2026,REG,13,PIT,HOU,Home,0,Home,Acrisure Stadium,outdoors,grass,9,,,,,,,,,,Mike McCarthy,DeMeco Ryans,2026_13_HOU_PIT
+2026-12-14,Monday,20:15,2026,REG,14,PIT,JAX,Away,0,Home,EverBank Stadium,outdoors,grass,8,,,,,,,,,,Mike McCarthy,Liam Coen,2026_14_PIT_JAX
+2026-12-20,Sunday,13:00,2026,REG,15,PIT,BAL,Home,1,Home,Acrisure Stadium,outdoors,grass,6,,,,,,,,,,Mike McCarthy,Jesse Minter,2026_15_BAL_PIT
+2026-12-27,Sunday,13:00,2026,REG,16,PIT,CAR,Home,0,Home,Acrisure Stadium,outdoors,grass,7,,,,,,,,,,Mike McCarthy,Dave Canales,2026_16_CAR_PIT
+2027-01-03,Sunday,13:00,2026,REG,17,PIT,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,,Mike McCarthy,Robert Saleh,2026_17_PIT_TEN
+2027-01-10,Sunday,13:00,2026,REG,18,PIT,BAL,Away,1,Home,M&T Bank Stadium,outdoors,grass,7,,,,,,,,,,Mike McCarthy,Jesse Minter,2026_18_PIT_BAL
+2026-09-09,Wednesday,20:20,2026,REG,1,SEA,NE,Home,0,Home,Lumen Field,outdoors,fieldturf,7,-3.0,Push,44.5,23.0,Under,13.0,10.0,Sam Darnold,Drake Maye,Mike Macdonald,Mike Vrabel,2026_01_NE_SEA
+2026-09-20,Sunday,16:25,2026,REG,2,SEA,ARI,Away,1,Home,State Farm Stadium,closed,grass,11,-3.5,Covered,40.5,38.0,Under,31.0,7.0,Drew Lock,Jacoby Brissett,Mike Macdonald,Jonathan Gannon,2026_02_SEA_ARI
+2026-09-27,Sunday,13:00,2026,REG,3,SEA,WAS,Away,0,Home,Northwest Stadium,outdoors,grass,7,-7.0,,40.5,,,,,Drew Lock,Jayden Daniels,Mike Macdonald,Dan Quinn,2026_03_SEA_WAS
+2026-10-04,Sunday,16:25,2026,REG,4,SEA,LAC,Home,0,Home,Lumen Field,outdoors,fieldturf,7,-6.5,,42.5,,,,,Drew Lock,Justin Herbert,Mike Macdonald,Jim Harbaugh,2026_04_LAC_SEA
+2026-10-11,Sunday,16:25,2026,REG,5,SEA,SF,Home,1,Home,Lumen Field,outdoors,fieldturf,7,,,,,,,,,,Mike Macdonald,Kyle Shanahan,2026_05_SF_SEA
+2026-10-15,Thursday,20:15,2026,REG,6,SEA,DEN,Away,0,Home,Empower Field at Mile High,outdoors,grass,4,,,,,,,,,,Mike Macdonald,Sean Payton,2026_06_SEA_DEN
+2026-10-25,Sunday,20:20,2026,REG,7,SEA,KC,Home,0,Home,Lumen Field,outdoors,fieldturf,10,,,,,,,,,,Mike Macdonald,Andy Reid,2026_07_KC_SEA
+2026-11-02,Monday,20:15,2026,REG,8,SEA,CHI,Home,0,Home,Lumen Field,outdoors,fieldturf,8,,,,,,,,,,Mike Macdonald,Ben Johnson,2026_08_CHI_SEA
+2026-11-08,Sunday,16:25,2026,REG,9,SEA,ARI,Home,1,Home,Lumen Field,outdoors,fieldturf,6,,,,,,,,,,Mike Macdonald,Jonathan Gannon,2026_09_ARI_SEA
+2026-11-15,Sunday,16:05,2026,REG,10,SEA,LV,Away,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,,Mike Macdonald,Klint Kubliak,2026_10_SEA_LV
+2026-11-29,Sunday,16:25,2026,REG,12,SEA,SF,Away,1,Home,Levi's Stadium,outdoors,grass,14,,,,,,,,,,Mike Macdonald,Kyle Shanahan,2026_12_SEA_SF
+2026-12-07,Monday,20:15,2026,REG,13,SEA,DAL,Home,0,Home,Lumen Field,outdoors,fieldturf,8,,,,,,,,,,Mike Macdonald,Brian Schottenheimer,2026_13_DAL_SEA
+2026-12-13,Sunday,16:25,2026,REG,14,SEA,NYG,Home,0,Home,Lumen Field,outdoors,fieldturf,6,,,,,,,,,,Mike Macdonald,John Harbaugh,2026_14_NYG_SEA
+2026-12-19,Saturday,17:00,2026,REG,15,SEA,PHI,Away,0,Home,Lincoln Financial Field,outdoors,grass,6,,,,,,,,,,Mike Macdonald,Nick Sirianni,2026_15_SEA_PHI
+2026-12-25,Friday,20:15,2026,REG,16,SEA,LA,Home,1,Home,Lumen Field,outdoors,fieldturf,6,,,,,,,,,,Mike Macdonald,Sean McVay,2026_16_LA_SEA
+2027-01-03,Sunday,13:00,2026,REG,17,SEA,CAR,Away,0,Home,Bank of America Stadium,outdoors,grass,9,,,,,,,,,,Mike Macdonald,Dave Canales,2026_17_SEA_CAR
+2027-01-10,Sunday,13:00,2026,REG,18,SEA,LA,Away,1,Home,SoFi Stadium,dome,matrixturf,7,,,,,,,,,,Mike Macdonald,Sean McVay,2026_18_SEA_LA
+2026-09-10,Thursday,20:35,2026,REG,1,SF,LA,Away,1,Neutral,Melbourne Cricket Ground,dome,grass,7,3.5,Covered,47.5,34.0,Under,27.0,7.0,Brock Purdy,Matthew Stafford,Kyle Shanahan,Sean McVay,2026_01_SF_LA
+2026-09-20,Sunday,16:25,2026,REG,2,SF,MIA,Home,0,Home,Levi's Stadium,outdoors,grass,10,-12.5,Covered,44.5,48.0,Over,35.0,13.0,Brock Purdy,Malik Willis,Kyle Shanahan,Jeff Hafley,2026_02_MIA_SF
+2026-09-27,Sunday,16:05,2026,REG,3,SF,ARI,Home,1,Home,Levi's Stadium,outdoors,grass,7,-8.5,,47.5,,,,,Brock Purdy,Jacoby Brissett,Kyle Shanahan,Jonathan Gannon,2026_03_ARI_SF
+2026-10-04,Sunday,16:25,2026,REG,4,SF,DEN,Home,0,Home,Levi's Stadium,outdoors,grass,7,-4.5,,45.5,,,,,Brock Purdy,Bo Nix,Kyle Shanahan,Sean Payton,2026_04_DEN_SF
+2026-10-11,Sunday,16:25,2026,REG,5,SF,SEA,Away,1,Home,Lumen Field,outdoors,fieldturf,7,,,,,,,,,,Kyle Shanahan,Mike Macdonald,2026_05_SF_SEA
+2026-10-19,Monday,20:15,2026,REG,6,SF,WAS,Home,0,Home,Levi's Stadium,outdoors,grass,8,,,,,,,,,,Kyle Shanahan,Dan Quinn,2026_06_WAS_SF
+2026-10-25,Sunday,13:00,2026,REG,7,SF,ATL,Away,0,Home,Mercedes-Benz Stadium,,fieldturf,6,,,,,,,,,,Kyle Shanahan,Raheem Morris,2026_07_SF_ATL
+2026-11-08,Sunday,16:05,2026,REG,9,SF,LV,Home,0,Home,Levi's Stadium,outdoors,grass,14,,,,,,,,,,Kyle Shanahan,Klint Kubliak,2026_09_LV_SF
+2026-11-15,Sunday,16:25,2026,REG,10,SF,DAL,Away,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,,Kyle Shanahan,Brian Schottenheimer,2026_10_SF_DAL
+2026-11-22,Sunday,20:20,2026,REG,11,SF,MIN,Home,0,Neutral,Estadio Banorte,outdoors,grass,7,,,,,,,,,,Kyle Shanahan,Kevin O'Connell,2026_11_MIN_SF
+2026-11-29,Sunday,16:25,2026,REG,12,SF,SEA,Home,1,Home,Levi's Stadium,outdoors,grass,7,,,,,,,,,,Kyle Shanahan,Mike Macdonald,2026_12_SEA_SF
+2026-12-06,Sunday,13:00,2026,REG,13,SF,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,,,,,,,,,,Kyle Shanahan,John Harbaugh,2026_13_SF_NYG
+2026-12-13,Sunday,16:25,2026,REG,14,SF,LA,Home,1,Home,Levi's Stadium,outdoors,grass,7,,,,,,,,,,Kyle Shanahan,Sean McVay,2026_14_LA_SF
+2026-12-17,Thursday,20:15,2026,REG,15,SF,LAC,Away,0,Home,SoFi Stadium,dome,matrixturf,4,,,,,,,,,,Kyle Shanahan,Jim Harbaugh,2026_15_SF_LAC
+2026-12-27,Sunday,16:25,2026,REG,16,SF,KC,Away,0,Home,GEHA Field at Arrowhead Stadium,outdoors,grass,10,,,,,,,,,,Kyle Shanahan,Andy Reid,2026_16_SF_KC
+2027-01-03,Sunday,20:20,2026,REG,17,SF,PHI,Home,0,Home,Levi's Stadium,outdoors,grass,7,,,,,,,,,,Kyle Shanahan,Nick Sirianni,2026_17_PHI_SF
+2027-01-10,Sunday,13:00,2026,REG,18,SF,ARI,Away,1,Home,State Farm Stadium,,grass,7,,,,,,,,,,Kyle Shanahan,Jonathan Gannon,2026_18_SF_ARI
+2026-09-13,Sunday,13:00,2026,REG,1,TB,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,7,3.5,Not Covered,50.5,60.0,Over,27.0,33.0,Baker Mayfield,Joe Burrow,Todd Bowles,Zac Taylor,2026_01_TB_CIN
+2026-09-20,Sunday,13:00,2026,REG,2,TB,CLE,Home,0,Home,Raymond James Stadium,outdoors,grass,7,-8.5,Not Covered,41.5,42.0,Over,19.0,23.0,Baker Mayfield,Deshaun Watson,Todd Bowles,Todd Monken,2026_02_CLE_TB
+2026-09-27,Sunday,16:05,2026,REG,3,TB,MIN,Home,0,Home,Raymond James Stadium,outdoors,grass,7,1.5,,42.5,,,,,Baker Mayfield,Kyler Murray,Todd Bowles,Kevin O'Connell,2026_03_MIN_TB
+2026-10-04,Sunday,13:00,2026,REG,4,TB,GB,Home,0,Home,Raymond James Stadium,outdoors,grass,7,1.5,,45.5,,,,,Baker Mayfield,Jordan Love,Todd Bowles,Matt LaFleur,2026_04_GB_TB
+2026-10-08,Thursday,20:15,2026,REG,5,TB,DAL,Away,0,Home,AT&T Stadium,,matrixturf,4,,,,,,,,,,Todd Bowles,Brian Schottenheimer,2026_05_TB_DAL
+2026-10-18,Sunday,13:00,2026,REG,6,TB,PIT,Home,0,Home,Raymond James Stadium,outdoors,grass,10,,,,,,,,,,Todd Bowles,Mike McCarthy,2026_06_PIT_TB
+2026-10-25,Sunday,13:00,2026,REG,7,TB,CAR,Away,1,Home,Bank of America Stadium,outdoors,grass,7,,,,,,,,,,Todd Bowles,Dave Canales,2026_07_TB_CAR
+2026-11-01,Sunday,13:00,2026,REG,8,TB,ATL,Home,1,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,,Todd Bowles,Raheem Morris,2026_08_ATL_TB
+2026-11-08,Sunday,20:20,2026,REG,9,TB,CHI,Away,0,Home,Soldier Field,outdoors,grass,7,,,,,,,,,,Todd Bowles,Ben Johnson,2026_09_TB_CHI
+2026-11-22,Sunday,13:00,2026,REG,11,TB,DET,Away,0,Home,Ford Field,dome,fieldturf,14,,,,,,,,,,Todd Bowles,Dan Campbell,2026_11_TB_DET
+2026-11-30,Monday,20:15,2026,REG,12,TB,CAR,Home,1,Home,Raymond James Stadium,outdoors,grass,8,,,,,,,,,,Todd Bowles,Dave Canales,2026_12_CAR_TB
+2026-12-06,Sunday,13:00,2026,REG,13,TB,LAC,Home,0,Home,Raymond James Stadium,outdoors,grass,6,,,,,,,,,,Todd Bowles,Jim Harbaugh,2026_13_LAC_TB
+2026-12-13,Sunday,13:00,2026,REG,14,TB,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,7,,,,,,,,,,Todd Bowles,Jesse Minter,2026_14_TB_BAL
+2026-12-20,Sunday,13:00,2026,REG,15,TB,NO,Home,1,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,,Todd Bowles,Kellen Moore,2026_15_NO_TB
+2026-12-27,Sunday,13:00,2026,REG,16,TB,ATL,Away,1,Home,Mercedes-Benz Stadium,,fieldturf,7,,,,,,,,,,Todd Bowles,Raheem Morris,2026_16_TB_ATL
+2027-01-03,Sunday,13:00,2026,REG,17,TB,LA,Home,0,Home,Raymond James Stadium,outdoors,grass,7,,,,,,,,,,Todd Bowles,Sean McVay,2026_17_LA_TB
+2027-01-10,Sunday,13:00,2026,REG,18,TB,NO,Away,1,Home,Caesars Superdome,dome,sportturf,7,,,,,,,,,,Todd Bowles,Kellen Moore,2026_18_TB_NO
+2026-09-13,Sunday,13:00,2026,REG,1,TEN,NYJ,Home,0,Home,Nissan Stadium,outdoors,grass,7,-1.5,Not Covered,39.5,33.0,Under,10.0,23.0,Cam Ward,Geno Smith,Robert Saleh,Aaron Glenn,2026_01_NYJ_TEN
+2026-09-20,Sunday,13:00,2026,REG,2,TEN,PHI,Home,0,Home,Nissan Stadium,outdoors,grass,7,7.0,Covered,39.5,44.0,Over,20.0,24.0,Cam Ward,Jalen Hurts,Robert Saleh,Nick Sirianni,2026_02_PHI_TEN
+2026-09-27,Sunday,13:00,2026,REG,3,TEN,NYG,Away,0,Home,MetLife Stadium,outdoors,fieldturf,7,2.5,,39.5,,,,,Cam Ward,Jameis Winston,Robert Saleh,John Harbaugh,2026_03_TEN_NYG
+2026-10-04,Sunday,13:00,2026,REG,4,TEN,BAL,Away,0,Home,M&T Bank Stadium,outdoors,grass,7,10.5,,44.5,,,,,Cam Ward,Lamar Jackson,Robert Saleh,Jesse Minter,2026_04_TEN_BAL
+2026-10-11,Sunday,13:00,2026,REG,5,TEN,HOU,Home,1,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,,Robert Saleh,DeMeco Ryans,2026_05_HOU_TEN
+2026-10-18,Sunday,13:00,2026,REG,6,TEN,IND,Away,1,Home,Lucas Oil Stadium,,fieldturf,7,,,,,,,,,,Robert Saleh,Shane Steichen,2026_06_TEN_IND
+2026-10-25,Sunday,13:00,2026,REG,7,TEN,CLE,Home,0,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,,Robert Saleh,Todd Monken,2026_07_CLE_TEN
+2026-11-01,Sunday,13:00,2026,REG,8,TEN,CIN,Away,0,Home,Paycor Stadium,outdoors,fieldturf,7,,,,,,,,,,Robert Saleh,Zac Taylor,2026_08_TEN_CIN
+2026-11-15,Sunday,13:00,2026,REG,10,TEN,JAX,Home,1,Home,Nissan Stadium,outdoors,grass,14,,,,,,,,,,Robert Saleh,Liam Coen,2026_10_JAX_TEN
+2026-11-22,Sunday,13:00,2026,REG,11,TEN,DAL,Away,0,Home,AT&T Stadium,,matrixturf,7,,,,,,,,,,Robert Saleh,Brian Schottenheimer,2026_11_TEN_DAL
+2026-11-29,Sunday,16:05,2026,REG,12,TEN,JAX,Away,1,Home,EverBank Stadium,outdoors,grass,7,,,,,,,,,,Robert Saleh,Liam Coen,2026_12_TEN_JAX
+2026-12-06,Sunday,13:00,2026,REG,13,TEN,WAS,Home,0,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,,Robert Saleh,Dan Quinn,2026_13_WAS_TEN
+2026-12-13,Sunday,13:00,2026,REG,14,TEN,DET,Away,0,Home,Ford Field,dome,fieldturf,7,,,,,,,,,,Robert Saleh,Dan Campbell,2026_14_TEN_DET
+2026-12-20,Sunday,13:00,2026,REG,15,TEN,IND,Home,1,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,,Robert Saleh,Shane Steichen,2026_15_IND_TEN
+2026-12-27,Sunday,16:05,2026,REG,16,TEN,LV,Away,0,Home,Allegiant Stadium,dome,grass,7,,,,,,,,,,Robert Saleh,Klint Kubliak,2026_16_TEN_LV
+2027-01-03,Sunday,13:00,2026,REG,17,TEN,PIT,Home,0,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,,Robert Saleh,Mike McCarthy,2026_17_PIT_TEN
+2027-01-10,Sunday,13:00,2026,REG,18,TEN,HOU,Away,1,Home,Reliant Stadium,,astroturf,7,,,,,,,,,,Robert Saleh,DeMeco Ryans,2026_18_TEN_HOU
+2026-09-13,Sunday,16:25,2026,REG,1,WAS,PHI,Away,1,Home,Lincoln Financial Field,outdoors,grass,7,6.0,Covered,43.5,46.0,Over,22.0,24.0,Jayden Daniels,Jalen Hurts,Dan Quinn,Nick Sirianni,2026_01_WAS_PHI
+2026-09-20,Sunday,16:25,2026,REG,2,WAS,DAL,Away,1,Home,AT&T Stadium,closed,matrixturf,7,3.5,Not Covered,51.5,57.0,Over,20.0,37.0,Jayden Daniels,Dak Prescott,Dan Quinn,Brian Schottenheimer,2026_02_WAS_DAL
+2026-09-27,Sunday,13:00,2026,REG,3,WAS,SEA,Home,0,Home,Northwest Stadium,outdoors,grass,7,7.0,,40.5,,,,,Jayden Daniels,Drew Lock,Dan Quinn,Mike Macdonald,2026_03_SEA_WAS
+2026-10-04,Sunday,09:30,2026,REG,4,WAS,IND,Home,0,Neutral,Tottenham Hotspur Stadium,outdoors,grass,7,4.5,,46.5,,,,,Jayden Daniels,Daniel Jones,Dan Quinn,Shane Steichen,2026_04_IND_WAS
+2026-10-11,Sunday,13:00,2026,REG,5,WAS,NYG,Home,1,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,,Dan Quinn,John Harbaugh,2026_05_NYG_WAS
+2026-10-19,Monday,20:15,2026,REG,6,WAS,SF,Away,0,Home,Levi's Stadium,outdoors,grass,8,,,,,,,,,,Dan Quinn,Kyle Shanahan,2026_06_WAS_SF
+2026-11-01,Sunday,20:20,2026,REG,8,WAS,PHI,Home,1,Home,Northwest Stadium,outdoors,grass,13,,,,,,,,,,Dan Quinn,Nick Sirianni,2026_08_PHI_WAS
+2026-11-08,Sunday,13:00,2026,REG,9,WAS,LA,Home,0,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,,Dan Quinn,Sean McVay,2026_09_LA_WAS
+2026-11-12,Thursday,20:15,2026,REG,10,WAS,NYG,Away,1,Home,MetLife Stadium,outdoors,fieldturf,4,,,,,,,,,,Dan Quinn,John Harbaugh,2026_10_WAS_NYG
+2026-11-23,Monday,20:15,2026,REG,11,WAS,CIN,Home,0,Home,Northwest Stadium,outdoors,grass,11,,,,,,,,,,Dan Quinn,Zac Taylor,2026_11_CIN_WAS
+2026-11-29,Sunday,16:25,2026,REG,12,WAS,ARI,Away,0,Home,State Farm Stadium,,grass,6,,,,,,,,,,Dan Quinn,Jonathan Gannon,2026_12_WAS_ARI
+2026-12-06,Sunday,13:00,2026,REG,13,WAS,TEN,Away,0,Home,Nissan Stadium,outdoors,grass,7,,,,,,,,,,Dan Quinn,Robert Saleh,2026_13_WAS_TEN
+2026-12-13,Sunday,13:00,2026,REG,14,WAS,HOU,Home,0,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,,Dan Quinn,DeMeco Ryans,2026_14_HOU_WAS
+2026-12-20,Sunday,13:00,2026,REG,15,WAS,ATL,Home,0,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,,Dan Quinn,Raheem Morris,2026_15_ATL_WAS
+2026-12-27,Sunday,13:00,2026,REG,16,WAS,MIN,Away,0,Home,U.S. Bank Stadium,dome,sportturf,7,,,,,,,,,,Dan Quinn,Kevin O'Connell,2026_16_WAS_MIN
+2027-01-03,Sunday,13:00,2026,REG,17,WAS,JAX,Away,0,Home,EverBank Stadium,outdoors,grass,7,,,,,,,,,,Dan Quinn,Liam Coen,2026_17_WAS_JAX
+2027-01-10,Sunday,13:00,2026,REG,18,WAS,DAL,Home,1,Home,Northwest Stadium,outdoors,grass,7,,,,,,,,,,Dan Quinn,Brian Schottenheimer,2026_18_DAL_WAS

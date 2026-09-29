@@ -28,6 +28,7 @@ OUTPUT_COLUMNS = [
     "surface",
     "team_rest",
     "team_spread",
+    "ats",
     "total_line",
     "total_points",
     "over_under",
@@ -97,6 +98,29 @@ def _add_total_points_and_over_under(team_schedules: pd.DataFrame) -> pd.DataFra
     return team_schedules
 
 
+def _add_ats(team_schedules: pd.DataFrame) -> pd.DataFrame:
+    """Derive whether each team covered the spread (ATS)."""
+    team_schedules = team_schedules.copy()
+    margin = team_schedules["team_score"] - team_schedules["opponent_score"]
+    ats_margin = margin + team_schedules["team_spread"]
+
+    has_result = (
+        team_schedules["team_score"].notna()
+        & team_schedules["opponent_score"].notna()
+        & team_schedules["team_spread"].notna()
+    )
+    covered = has_result & (ats_margin > 0)
+    not_covered = has_result & (ats_margin < 0)
+    push = has_result & (ats_margin == 0)
+
+    team_schedules["ats"] = pd.NA
+    team_schedules.loc[covered, "ats"] = "Covered"
+    team_schedules.loc[not_covered, "ats"] = "Not Covered"
+    team_schedules.loc[push, "ats"] = "Push"
+
+    return team_schedules
+
+
 def build_team_schedules(season: int) -> pd.DataFrame:
     """Fetch the season schedule and stack home/away views for every team."""
     schedule = nfl.import_schedules([season])
@@ -106,6 +130,7 @@ def build_team_schedules(season: int) -> pd.DataFrame:
     )
     team_schedules["gameday"] = pd.to_datetime(team_schedules["gameday"])
     team_schedules = _add_total_points_and_over_under(team_schedules)
+    team_schedules = _add_ats(team_schedules)
 
     available = [col for col in OUTPUT_COLUMNS if col in team_schedules.columns]
     sort_cols = ["team", "gameday", "gametime"]

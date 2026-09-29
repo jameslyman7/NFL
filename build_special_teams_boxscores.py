@@ -2,19 +2,22 @@
 
 from __future__ import annotations
 
-import win_ssl  # noqa: F401 — must run before nfl_data_py (HTTPS downloads)
+import win_ssl  # noqa: F401 — must run before pandas HTTPS downloads
 
 import subprocess
 import sys
 from pathlib import Path
 
-import nfl_data_py as nfl
 import pandas as pd
 
-SEASON = 2025
+SEASON = 2026
 STATS_PLAYER_URL = (
     "https://github.com/nflverse/nflverse-data/releases/download/stats_player/"
     "stats_player_week_{season}.parquet"
+)
+PBP_URL = (
+    "https://github.com/nflverse/nflverse-data/releases/download/pbp/"
+    "play_by_play_{season}.parquet"
 )
 
 BOXSCORE_COLUMNS = {
@@ -101,7 +104,10 @@ PUNTER_PBP_COLUMNS = [
 
 def load_punter_weekly_stats(season: int) -> pd.DataFrame:
     """Aggregate punting stats from play-by-play (not in weekly player stats file)."""
-    pbp = nfl.import_pbp_data([season], columns=PUNTER_PBP_COLUMNS, downcast=True)
+    # Load PBP directly — nfl_data_py also pulls participation files that may 404
+    # early in a season and then crashes on a NameError in its except handler.
+    url = PBP_URL.format(season=season)
+    pbp = pd.read_parquet(url, columns=PUNTER_PBP_COLUMNS, engine="auto")
     punts = pbp[pbp["punt_attempt"] == 1].copy()
     punts["punt_inside_twenty"] = punts["punt_inside_twenty"].fillna(0)
     punts["punt_blocked"] = punts["punt_blocked"].fillna(0)

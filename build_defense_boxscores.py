@@ -15,7 +15,7 @@ if sys.platform == "win32":
 
 import pandas as pd
 
-SEASON = 2025
+SEASON = 2026
 STATS_PLAYER_URL = (
     "https://github.com/nflverse/nflverse-data/releases/download/stats_player/"
     "stats_player_week_{season}.parquet"

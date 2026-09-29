@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pandas as pd
 
-SEASON = 2025
+SEASON = 2026
 STATS_TEAM_URL = (
     "https://github.com/nflverse/nflverse-data/releases/download/stats_team/"
     "stats_team_week_{season}.parquet"
