@@ -83,33 +83,36 @@ Run concat alone if weekly CSVs already exist:
 .\.venv\Scripts\python.exe concat_team_boxscores.py
 ```
 
-### Single-week defense only
+### Single-week boxscores
 
-Writes **only** that week’s archive files (does not overwrite other weeks or `{season}_defense_combined.csv`):
+Each week script writes **only** that week’s files (does not overwrite other weeks or the season `{season}_*_combined.csv`). Default `WEEK` is `3`. Add `--skip-concat` to write the weekly file and skip the week concat. Replace `3` with the week you want.
+
+Run all four for one week:
 
 ```powershell
-# Default WEEK=3, SEASON from build_defense_boxscores.py
-.\.venv\Scripts\python.exe build_defense_week_boxscores.py
-
-# Explicit week / season
 .\.venv\Scripts\python.exe build_defense_week_boxscores.py --week 3
-.\.venv\Scripts\python.exe build_defense_week_boxscores.py --week 3 --season 2026
-
-# Weekly file only (skip week concat)
-.\.venv\Scripts\python.exe build_defense_week_boxscores.py --week 3 --skip-concat
+.\.venv\Scripts\python.exe build_offense_week_boxscores.py --week 3
+.\.venv\Scripts\python.exe build_special_teams_week_boxscores.py --week 3
+.\.venv\Scripts\python.exe build_team_week_boxscores.py --week 3
 ```
 
-Week concat (all teams for that week, with game dates):
+Week concat alone (all teams for that week, with game dates):
 
 ```powershell
 .\.venv\Scripts\python.exe concat_defense_week_boxscores.py --week 3
-.\.venv\Scripts\python.exe concat_defense_week_boxscores.py --week 3 --season 2026
+.\.venv\Scripts\python.exe concat_offense_week_boxscores.py --week 3
+.\.venv\Scripts\python.exe concat_special_teams_week_boxscores.py --week 3
+.\.venv\Scripts\python.exe concat_team_week_boxscores.py --week 3
 ```
 
 Outputs:
 
-- `archive/{season}/defense/week_XX_defense_boxscore.csv`
-- `archive/{season}/defense/week_XX_defense_combined.csv`
+- `archive/{season}/defense/week_XX_defense_boxscore.csv` and `week_XX_defense_combined.csv`
+- `archive/{season}/offense/week_XX_offense_boxscore.csv` and `week_XX_offense_combined.csv`
+- `archive/{season}/special_teams/week_XX_special_teams_boxscore.csv` and `week_XX_special_teams_combined.csv`
+- `archive/{season}/team/week_XX_team_boxscore.csv` and `week_XX_team_combined.csv`
+
+Team week ratings use any earlier `week_XX_team_boxscore.csv` files already in the archive so the last-4-game window can include prior weeks. Those earlier files are read only.
 
 ### Team schedules
 
@@ -164,10 +167,10 @@ Loads a sample schedule / weekly / PBP pull for the `SEASON` set in `main.py` (s
 ## Suggested weekly refresh order
 
 1. `build_team_schedules.py` — scores, lines, ATS / O-U  
-2. `build_defense_boxscores.py` (or `build_defense_week_boxscores.py --week N` for one week)  
-3. `build_offense_boxscores.py`  
-4. `build_special_teams_boxscores.py` (also refreshes team boxscores via daisy-chain)  
-5. `build_injuries.py`  
+2. `build_defense_boxscores.py` (or `build_defense_week_boxscores.py --week N` for one week)
+3. `build_offense_boxscores.py` (or `build_offense_week_boxscores.py --week N`)
+4. `build_special_teams_boxscores.py` (also refreshes team boxscores via daisy-chain), or `build_special_teams_week_boxscores.py --week N` and `build_team_week_boxscores.py --week N` for one week
+5. `build_injuries.py`
 6. `matchups.py` — upcoming slate  
 
 If special teams is skipped, run `build_team_boxscores.py` on its own.

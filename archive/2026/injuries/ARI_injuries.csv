@@ -1,14 +1,12 @@
 ﻿season,team,position,player_display_name,injury,status,return_date,comment,player_id,source,scraped_at
-2026,ARI,CB,Garrett Williams,,Questionable,Sep 27,,,espn,2026-09-23 21:40:11 UTC
-2026,ARI,CB,Max Melton,toe,Questionable,Sep 27,"Sep 21: Melton (toe) is considered to be day-to-day ahead of Week 3, Howard Balzer of USA Today reports.",,espn,2026-09-23 21:40:11 UTC
-2026,ARI,CB,Will Johnson,,Injured Reserve,Feb 15,,,espn,2026-09-23 21:40:11 UTC
-2026,ARI,DT,Andrew Billings,,Questionable,Sep 27,,,espn,2026-09-23 21:40:11 UTC
-2026,ARI,DT,Kaleb Proctor,,Injured Reserve,Feb 15,,,espn,2026-09-23 21:40:11 UTC
-2026,ARI,DT,Zachary Carter,knee,Injured Reserve,Oct 11,"Aug 31: The Cardinals placed Carter (knee) on injured reserve Sunday with a designation to return, Darren Urban of the team's official site reports.",,espn,2026-09-23 21:40:11 UTC
-2026,ARI,G,Chase Bisontis,,Injured Reserve,Feb 15,,,espn,2026-09-23 21:40:11 UTC
-2026,ARI,RB,James Conner,foot,Injured Reserve,Oct 11,"Aug 30: The Cardinals are placing Conner (foot) on injured reserve with a designation to return, John Gambadoro of Arizona Sports 98.7 FM Phoenix reports.",,espn,2026-09-23 21:40:11 UTC
-2026,ARI,RB,Trey Benson,knee,Injured Reserve,Feb 15,"Aug 25: Benson (knee) reverted to the Cardinals' injured reserve list Tuesday, David Furones of the South Florida Sun Sentinel reports.",,espn,2026-09-23 21:40:11 UTC
-2026,ARI,S,Joey Blount,,Injured Reserve,Feb 15,,,espn,2026-09-23 21:40:11 UTC
-2026,ARI,S,Kitan Crawford,ankle,Injured Reserve,Oct 18,"Sep 16: The Cardinals placed Crawford (ankle) on their injured reserve list Wednesday, Ian Rapoport of NFL Network reports.",,espn,2026-09-23 21:40:11 UTC
-2026,ARI,TE,Jameson Geers,,Injured Reserve,Feb 15,,,espn,2026-09-23 21:40:11 UTC
-2026,ARI,TE,Tip Reiman,ankle,Out,Oct 11,"Aug 30: The Cardinals moved Reiman (ankle) from the active/PUP list to the reserve/PUP list Sunday, Darren Urban of the team's official site reports.",,espn,2026-09-23 21:40:11 UTC
+2026,ARI,CB,Will Johnson,neck,Injured Reserve,Feb 15,"Sep 23: The Cardinals placed Johnson (neck) on injured reserve  Wednesday, Darren Urban of the team's official site reports.",,espn,2026-09-29 23:17:29 UTC
+2026,ARI,DT,Kaleb Proctor,,Injured Reserve,Feb 15,,,espn,2026-09-29 23:17:29 UTC
+2026,ARI,DT,Zachary Carter,knee,Injured Reserve,Oct 11,"Aug 31: The Cardinals placed Carter (knee) on injured reserve Sunday with a designation to return, Darren Urban of the team's official site reports.",,espn,2026-09-29 23:17:29 UTC
+2026,ARI,G,Chase Bisontis,,Injured Reserve,Feb 15,,,espn,2026-09-29 23:17:29 UTC
+2026,ARI,RB,James Conner,foot,Injured Reserve,Oct 11,"Aug 30: The Cardinals are placing Conner (foot) on injured reserve with a designation to return, John Gambadoro of Arizona Sports 98.7 FM Phoenix reports.",,espn,2026-09-29 23:17:29 UTC
+2026,ARI,RB,Trey Benson,knee,Injured Reserve,Feb 15,"Aug 25: Benson (knee) reverted to the Cardinals' injured reserve list Tuesday, David Furones of the South Florida Sun Sentinel reports.",,espn,2026-09-29 23:17:29 UTC
+2026,ARI,S,Dadrion Taylor-Demerson,,Questionable,Oct 4,,,espn,2026-09-29 23:17:29 UTC
+2026,ARI,S,Joey Blount,,Injured Reserve,Feb 15,,,espn,2026-09-29 23:17:29 UTC
+2026,ARI,S,Kitan Crawford,ankle,Injured Reserve,Oct 18,"Sep 16: The Cardinals placed Crawford (ankle) on their injured reserve list Wednesday, Ian Rapoport of NFL Network reports.",,espn,2026-09-29 23:17:29 UTC
+2026,ARI,TE,Jameson Geers,,Injured Reserve,Feb 15,,,espn,2026-09-29 23:17:29 UTC
+2026,ARI,TE,Tip Reiman,ankle,Out,Oct 11,"Aug 30: The Cardinals moved Reiman (ankle) from the active/PUP list to the reserve/PUP list Sunday, Darren Urban of the team's official site reports.",,espn,2026-09-29 23:17:29 UTC

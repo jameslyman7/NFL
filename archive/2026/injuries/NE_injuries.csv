@@ -1,19 +1,18 @@
 ﻿season,team,position,player_display_name,injury,status,return_date,comment,player_id,source,scraped_at
-2026,NE,DE,Dre'Mont Jones,shoulder,Questionable,Sep 27,Sep 20: Jones (shoulder) has been ruled out for the remainder of Sunday's game against the Steelers.,,espn,2026-09-23 21:40:11 UTC
-2026,NE,FB,Reggie Gilliam,,Questionable,Sep 27,,,espn,2026-09-23 21:40:11 UTC
-2026,NE,G,Mike Onwenu,ankle,Injured Reserve,Oct 22,Sep 22: The Patriots placed Onwenu (ankle) on injured reserve Tuesday.,,espn,2026-09-23 21:40:11 UTC
-2026,NE,LB,Harold Landry III,undisclosed,Out,Oct 11,Aug 31: Landry (undisclosed) was moved to the reserve/PUP list by the Patriots on Sunday.,,espn,2026-09-23 21:40:11 UTC
-2026,NE,LB,Khalil Jacobs,undisclosed,Injured Reserve,Oct 11,Sep 1: The Patriots placed Jacobs (undisclosed) on injured reserve Monday.,,espn,2026-09-23 21:40:11 UTC
-2026,NE,LB,Quintayvious Hutchins,,Questionable,Sep 27,,,espn,2026-09-23 21:40:11 UTC
-2026,NE,OT,Dametrious Crownover,,Questionable,Sep 27,,,espn,2026-09-23 21:40:11 UTC
-2026,NE,OT,Marcus Bryant,ankle,Injured Reserve,Oct 11,Aug 31: The Patriots placed Bryant (ankle) on injured reserve with a designation to return Sunday.,,espn,2026-09-23 21:40:11 UTC
-2026,NE,OT,Morgan Moses,,Questionable,Sep 27,,,espn,2026-09-23 21:40:11 UTC
-2026,NE,P,Bryce Baringer,undisclosed,Injured Reserve,Oct 11,Sep 1: The Patriots placed Baringer (undisclosed) on injured reserve Monday.,,espn,2026-09-23 21:40:11 UTC
-2026,NE,RB,Myles Montgomery,,Injured Reserve,Feb 15,,,espn,2026-09-23 21:40:11 UTC
-2026,NE,S,Brenden Schooler,,Out,Oct 11,Sep 8: nfi-r,,espn,2026-09-23 21:40:11 UTC
-2026,NE,S,Craig Woodson,shoulder,Questionable,Sep 27,Sep 20: Woodson (shoulder) has been ruled out for the rest of Sunday's game against the Steelers.,,espn,2026-09-23 21:40:11 UTC
-2026,NE,S,Dell Pettus,,Injured Reserve,Oct 22,,,espn,2026-09-23 21:40:11 UTC
-2026,NE,TE,Eli Raridon,thigh,Questionable,Sep 27,Sep 20: Raridon (thigh) has been ruled out for the remainder of Sunday's game against the Steelers.,,espn,2026-09-23 21:40:11 UTC
-2026,NE,TE,Julian Hill,knee,Injured Reserve,Feb 15,"Jun 1: The Patriots placed Hill (knee) on IR on Monday, Evan Lazar of the team's official site reports.",,espn,2026-09-23 21:40:11 UTC
-2026,NE,WR,A.J. Brown,,Injured Reserve,Nov 1,"Sep 13: Brown, who was officially placed on injured reserve Saturday, is expected to miss about six weeks due to a right high-ankle sprain, Ian Rapoport of NFL Network reports.",,espn,2026-09-23 21:40:11 UTC
-2026,NE,WR,Jeremiah Webb,arm,Injured Reserve,Feb 15,"Jul 26: The Patriots placed Webb (arm) on injured reserve Sunday, Evan Lazar of the team's official site reports.",,espn,2026-09-23 21:40:11 UTC
+2026,NE,DE,Dre'Mont Jones,,Questionable,Oct 4,,,espn,2026-09-29 23:17:29 UTC
+2026,NE,DT,Christian Barmore,shoulder,Questionable,Oct 4,Sep 27: Barmore (shoulder) is questionable to return to Sunday's game against Jacksonville.,,espn,2026-09-29 23:17:29 UTC
+2026,NE,G,Greg Van Roten,,Injured Reserve,Nov 1,,,espn,2026-09-29 23:17:29 UTC
+2026,NE,G,Mike Onwenu,ankle,Injured Reserve,Oct 22,Sep 22: The Patriots placed Onwenu (ankle) on injured reserve Tuesday.,,espn,2026-09-29 23:17:29 UTC
+2026,NE,LB,Harold Landry III,undisclosed,Out,Oct 11,Aug 31: Landry (undisclosed) was moved to the reserve/PUP list by the Patriots on Sunday.,,espn,2026-09-29 23:17:29 UTC
+2026,NE,LB,Khalil Jacobs,undisclosed,Injured Reserve,Oct 11,Sep 1: The Patriots placed Jacobs (undisclosed) on injured reserve Monday.,,espn,2026-09-29 23:17:29 UTC
+2026,NE,LB,Quintayvious Hutchins,knee,Injured Reserve,Oct 22,Sep 25: Hutchins (knee) was placed on injured reserve Friday.,,espn,2026-09-29 23:17:29 UTC
+2026,NE,OT,Marcus Bryant,ankle,Injured Reserve,Oct 11,Aug 31: The Patriots placed Bryant (ankle) on injured reserve with a designation to return Sunday.,,espn,2026-09-29 23:17:29 UTC
+2026,NE,P,Bryce Baringer,undisclosed,Injured Reserve,Oct 11,Sep 1: The Patriots placed Baringer (undisclosed) on injured reserve Monday.,,espn,2026-09-29 23:17:29 UTC
+2026,NE,RB,Myles Montgomery,,Injured Reserve,Feb 15,,,espn,2026-09-29 23:17:29 UTC
+2026,NE,S,Brenden Schooler,back,Out,Oct 11,Sep 23: The Patriots opened the 21-day practice window for Schooler (back) on Wednesday.,,espn,2026-09-29 23:17:29 UTC
+2026,NE,S,Craig Woodson,,Questionable,Oct 4,,,espn,2026-09-29 23:17:29 UTC
+2026,NE,S,Dell Pettus,ankle,Injured Reserve,Oct 22,Sep 23: The Patriots placed Pettus (ankle) on injured reserve Wednesday.,,espn,2026-09-29 23:17:29 UTC
+2026,NE,TE,Eli Raridon,,Questionable,Oct 4,,,espn,2026-09-29 23:17:29 UTC
+2026,NE,TE,Julian Hill,knee,Injured Reserve,Feb 15,"Jun 1: The Patriots placed Hill (knee) on IR on Monday, Evan Lazar of the team's official site reports.",,espn,2026-09-29 23:17:29 UTC
+2026,NE,WR,A.J. Brown,,Injured Reserve,Nov 1,"Sep 28: Brown was spotted Monday in the Patriots' locker room walking without a limp and wearing a small wrap on his injured right ankle, Taylor Kyles of CLNSMedia.com reports.",,espn,2026-09-29 23:17:29 UTC
+2026,NE,WR,Jeremiah Webb,arm,Injured Reserve,Feb 15,"Jul 26: The Patriots placed Webb (arm) on injured reserve Sunday, Evan Lazar of the team's official site reports.",,espn,2026-09-29 23:17:29 UTC
