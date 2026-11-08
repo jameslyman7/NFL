@@ -67,7 +67,6 @@ Each **build** downloads nflverse data, writes weekly CSVs, then runs its **conc
 .\.venv\Scripts\python.exe build_offense_boxscores.py
 
 # Special teams (player) — weekly files + season combined
-# Also daisy-chains build_team_boxscores.py after concat
 .\.venv\Scripts\python.exe build_special_teams_boxscores.py
 
 # Team boxscores — weekly files + season combined
@@ -144,10 +143,12 @@ Edit `SEASON` at the top of `build_injuries.py` for a different year.
 Scrapes VegasInsider matchups (`https://www.vegasinsider.com/nfl/matchups/`) into `matchup_data.csv`.
 
 ```powershell
-.\.venv\Scripts\python.exe matchups.py
+.\.venv\Scripts\python.exe matchups.py --week 10
 ```
 
-Configure week in `matchups.py`:
+`--week N` scrapes regular-season week N (`--season` defaults to the year in `WEEK_PARAM`). Matchups are the upcoming slate, so after week 9 is final, scrape week 10. FootballUpdater's Python Runner passes the week for you.
+
+Without `--week`, the script uses `WEEK_PARAM` in `matchups.py`:
 
 ```python
 WEEK_PARAM = ""            # current/upcoming week on the page
@@ -169,16 +170,18 @@ Loads a sample schedule / weekly / PBP pull for the `SEASON` set in `main.py` (s
 1. `build_team_schedules.py` — scores, lines, ATS / O-U  
 2. `build_defense_boxscores.py` (or `build_defense_week_boxscores.py --week N` for one week)
 3. `build_offense_boxscores.py` (or `build_offense_week_boxscores.py --week N`)
-4. `build_special_teams_boxscores.py` (also refreshes team boxscores via daisy-chain), or `build_special_teams_week_boxscores.py --week N` and `build_team_week_boxscores.py --week N` for one week
-5. `build_injuries.py`
-6. `matchups.py` — upcoming slate  
+4. `build_special_teams_boxscores.py` (or `build_special_teams_week_boxscores.py --week N`)
+5. `build_team_boxscores.py` (or `build_team_week_boxscores.py --week N`)
+6. `build_injuries.py`
+7. `matchups.py --week N+1` — upcoming slate  
 
-If special teams is skipped, run `build_team_boxscores.py` on its own.
+Each step is run on its own; no script starts another dataset's build.
 
 ## Notes
 
 - **Idempotent overwrites**: re-running a build replaces the files it owns for that season/week.
 - **Week availability**: nflverse uploads lag live games; a week file only appears once that week exists in the parquet.
-- **Daisy-chains**: build scripts call their concat partners. Special teams concat currently also starts `build_team_boxscores.py`.
+- **Build → concat**: each build script runs its own concat partner (same dataset) to write the combined file. No script starts a different dataset's build.
+- **Download timeout**: `win_ssl.py` sets a 120-second socket timeout, so a download that receives nothing for 2 minutes fails instead of hanging. A large download that keeps receiving data is not affected.
 - **Scrapers**: Edge must be installed and Selenium Manager must be able to fetch a matching driver. ESPN may show a brief browser window while clearing bot checks.
 - **Excel**: CSVs use `utf-8-sig` so Excel opens them cleanly. Combined files are meant to be filtered/sorted by `gameday`, `team`, or `player_display_name`.

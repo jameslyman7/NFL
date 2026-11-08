@@ -3,10 +3,19 @@
 from __future__ import annotations
 
 import os
+import socket
 import sys
+
+# Seconds a download may go without receiving any data before it fails.
+# Without this, a stalled GitHub/nflverse connection waits forever. It limits
+# each read, not the whole download, so a large file that keeps arriving is
+# fine. Code that passes its own timeout (e.g. urlopen(..., timeout=45)) keeps it.
+DOWNLOAD_TIMEOUT_SECONDS = 120
 
 
 def configure() -> None:
+    socket.setdefaulttimeout(DOWNLOAD_TIMEOUT_SECONDS)
+
     if sys.platform != "win32":
         return
 

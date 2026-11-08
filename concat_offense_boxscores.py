@@ -4,8 +4,6 @@ from __future__ import annotations
 
 import win_ssl  # noqa: F401 — must run before nfl_data_py (HTTPS downloads)
 
-import subprocess
-import sys
 from pathlib import Path
 
 import nfl_data_py as nfl
@@ -91,9 +89,6 @@ def main() -> None:
     print(f"  date range: {combined['gameday'].min().date()} to {combined['gameday'].max().date()}\n")
     print(f"Saved combined file:\n  {output_file.resolve()}")
     print("\nSort in Excel by gameday, then group/filter by player_display_name and team.")
-
-    # print("\nRunning build_special_teams_boxscores.py...")
-    # subprocess.run([sys.executable, "build_special_teams_boxscores.py"], check=True)
 
 
 if __name__ == "__main__":

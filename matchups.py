@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import re
 import time
 from datetime import datetime
@@ -15,7 +16,8 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.edge.options import Options
 
 MATCHUPS_URL = "https://www.vegasinsider.com/nfl/matchups/"
-# Empty uses the page's current/upcoming week. Examples: 2026-reg-3, 2026-pre-1
+# Used when no --week is given. Empty uses the page's current/upcoming week.
+# Examples: 2026-reg-3, 2026-pre-1
 WEEK_PARAM = ""
 OUTPUT_CSV = Path("matchup_data.csv")
 LOCAL_TZ = ZoneInfo("America/Los_Angeles")
@@ -355,18 +357,49 @@ def parse_matchups_table(html: str, week_param: str) -> pd.DataFrame:
     )
 
 
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="Scrape VegasInsider NFL matchups into matchup_data.csv."
+    )
+    parser.add_argument(
+        "--week",
+        type=int,
+        help="Regular-season week to scrape (e.g. 10). Default: WEEK_PARAM in this file.",
+    )
+    parser.add_argument(
+        "--season",
+        type=int,
+        help="Season year, used with --week (default: the year in WEEK_PARAM, else this year).",
+    )
+    return parser.parse_args()
+
+
+def resolve_week_param(week: int | None, season: int | None) -> str:
+    """--week/--season win over WEEK_PARAM; with neither, WEEK_PARAM is used as is."""
+    if week is None:
+        if season is not None:
+            raise SystemExit("--season needs --week as well.")
+        return WEEK_PARAM
+    if season is None:
+        param_season, _, _ = parse_week_param(WEEK_PARAM)
+        season = param_season or datetime.now().year
+    return f"{season}-reg-{week}"
+
+
 def main() -> None:
-    target = WEEK_PARAM or "current week"
+    args = parse_args()
+    week_param = resolve_week_param(args.week, args.season)
+    target = week_param or "current week"
     print(f"Scraping VegasInsider matchups ({target})...\n")
     driver = build_driver()
     try:
-        html = load_matchups_page(driver, WEEK_PARAM)
-        df = parse_matchups_table(html, WEEK_PARAM)
+        html = load_matchups_page(driver, week_param)
+        df = parse_matchups_table(html, week_param)
     finally:
         driver.quit()
 
     if df.empty:
-        raise RuntimeError("No matchups were parsed. Check the matchups page or WEEK_PARAM.")
+        raise RuntimeError("No matchups were parsed. Check the matchups page or the week.")
 
     df.to_csv(OUTPUT_CSV, index=False, encoding="utf-8-sig")
     print(df.to_string(index=False))
