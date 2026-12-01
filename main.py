@@ -3,6 +3,7 @@
 import win_ssl  # noqa: F401 — must run before nfl_data_py (HTTPS downloads)
 
 import nfl_data_py as nfl
+import nflverse_schedules
 SEASON = 2025
 
 
@@ -11,7 +12,7 @@ def main() -> None:
 
     # 1. Schedules — small, fast, good sanity check
     print("Loading schedule...")
-    schedule = nfl.import_schedules([SEASON])
+    schedule = nflverse_schedules.import_schedules([SEASON])
     print(f"  {len(schedule):,} games")
     print(schedule[["week", "gameday", "away_team", "home_team", "away_score", "home_score"]].head(3))
     print()

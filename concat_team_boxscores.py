@@ -7,6 +7,7 @@ import win_ssl  # noqa: F401 — must run before nfl_data_py (HTTPS downloads)
 from pathlib import Path
 
 import nfl_data_py as nfl
+import nflverse_schedules
 import pandas as pd
 
 from build_team_boxscores import SEASON
@@ -55,7 +56,7 @@ def _schedule_team_view(schedule: pd.DataFrame, side: str) -> pd.DataFrame:
 
 def add_game_context(boxscores: pd.DataFrame, season: int) -> pd.DataFrame:
     """Attach gameday, scores, and betting context from the nflverse schedule."""
-    schedule = nfl.import_schedules([season])
+    schedule = nflverse_schedules.import_schedules([season])
     schedule_cols = [
         "season",
         "week",

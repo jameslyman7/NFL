@@ -8,5 +8,6 @@ dependencies = [
     "nfl-data-py>=0.3.2",
     "pandas>=3.0.3",
     "pip-system-certs>=5.3",
+    "pyarrow==23.0.1",  # parquet reader; newer pyarrow and fastparquet 2026.5.0 are blocked by Smart App Control
     "selenium>=4.44.0",
 ]

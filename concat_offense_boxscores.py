@@ -7,6 +7,7 @@ import win_ssl  # noqa: F401 — must run before nfl_data_py (HTTPS downloads)
 from pathlib import Path
 
 import nfl_data_py as nfl
+import nflverse_schedules
 import pandas as pd
 
 from build_offense_boxscores import SEASON
@@ -32,7 +33,7 @@ def load_weekly_boxscore_files(season: int) -> pd.DataFrame:
 
 def add_game_dates(boxscores: pd.DataFrame, season: int) -> pd.DataFrame:
     """Attach gameday/gametime from the nflverse schedule for date sorting."""
-    schedule = nfl.import_schedules([season])
+    schedule = nflverse_schedules.import_schedules([season])
     game_dates = schedule[
         ["season", "week", "gameday", "weekday", "gametime", "home_team", "away_team"]
     ]

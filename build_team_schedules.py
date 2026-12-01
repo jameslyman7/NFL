@@ -7,6 +7,7 @@ import win_ssl  # noqa: F401 — must run before nfl_data_py (HTTPS downloads)
 from pathlib import Path
 
 import nfl_data_py as nfl
+import nflverse_schedules
 import pandas as pd
 
 SEASON = 2026
@@ -123,7 +124,7 @@ def _add_ats(team_schedules: pd.DataFrame) -> pd.DataFrame:
 
 def build_team_schedules(season: int) -> pd.DataFrame:
     """Fetch the season schedule and stack home/away views for every team."""
-    schedule = nfl.import_schedules([season])
+    schedule = nflverse_schedules.import_schedules([season])
     team_schedules = pd.concat(
         [_team_view(schedule, "home"), _team_view(schedule, "away")],
         ignore_index=True,
